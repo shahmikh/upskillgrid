@@ -39,7 +39,7 @@
   {
    "id": "claude",
    "h2": "What is Claude best for?",
-   "html": "<p>Claude is strong at reading long texts carefully and giving specific feedback. Paste in your essay draft and ask it to point out weak arguments, unclear sentences and missing evidence, without rewriting anything. Paste in code and ask it to explain an error line by line. Because the free plan has a message cap, save it for these higher-value tasks.</p><p>Ask for feedback, not replacement text. 'Tell me the three weakest paragraphs and why' teaches you more than 'improve this essay', and it keeps the work your own.</p>"
+   "html": "<p>Claude is strong at reading long texts carefully and giving specific feedback. Paste in your essay draft and ask it to point out weak arguments, unclear sentences and missing evidence, without rewriting anything. Paste in code and ask it to explain an error line by line. Because the free plan has a message cap, save it for these higher-value tasks.</p><p>Ask for feedback, not replacement text. 'Tell me the three weakest paragraphs and why' teaches you more than 'improve this essay', and it keeps the work your own.</p><p>Writing code? Verified students can also get GitHub Copilot free; see <a href=\"blog-github-copilot-free-for-students\">how students get GitHub Copilot free</a>.</p>"
   },
   {
    "id": "rules",

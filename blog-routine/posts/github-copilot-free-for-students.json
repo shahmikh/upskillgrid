@@ -1,0 +1,106 @@
+{
+ "slug": "github-copilot-free-for-students",
+ "category": "ai-tools",
+ "title": "How Students Get GitHub Copilot Free, and the Rules",
+ "h1": "How Students Get GitHub Copilot Free, and the Rules That Apply",
+ "description": "Verified students get GitHub Copilot Student free. Here is how to apply, what the plan includes, how it differs from Copilot Free, and the rules to know.",
+ "published": "2026-12-01",
+ "modified": "2026-12-01",
+ "read_min": 7,
+ "pin": 1,
+ "card_summary": "How to verify with GitHub Education, activate Copilot Student, what you get compared with Copilot Free and Pro, and the eligibility rules that can end access.",
+ "lead": "Students get GitHub Copilot free by verifying with GitHub Education and then activating the Copilot Student plan from their education benefits page. Copilot Student costs nothing, gives unlimited code completions and a monthly allowance of AI Credits, but limits you to automatic model selection and is rechecked every month. Approval and activation are separate steps, so a verified account does not always mean Copilot is switched on.",
+ "takeaways": [
+  "Copilot Student is a free plan for students verified through GitHub Education.",
+  "You need to be 13 or older, enrolled in a degree or diploma-granting course, with a school email or dated proof of enrollment.",
+  "Copilot Student includes unlimited code completions and 200 AI Credits a month, while Copilot Free caps completions at 2,000 a month.",
+  "Students cannot pick a model; access is through auto model selection only, and third-party agents are excluded.",
+  "GitHub reevaluates student eligibility every month, so keep your verification details current."
+ ],
+ "sections": [
+  {
+   "id": "overview",
+   "h2": "Is GitHub Copilot free for students?",
+   "html": "<p>Yes. Verified students get the GitHub Copilot Student plan at no cost. The <a href=\"https://docs.github.com/en/copilot/get-started/plans\" rel=\"noopener\">Copilot plans page in GitHub Docs</a> lists Copilot Student as free and \"available to verified students\", and the <a href=\"https://github.com/education/students\" rel=\"noopener\">GitHub Education students page</a> describes it as available for free to verified students, teachers and open-source maintainers.</p><p>The plan has changed a lot in 2026, which is why older guides are confusing. In March, GitHub moved students from free Copilot Pro access to a separate Student plan. The <a href=\"https://github.com/orgs/community/discussions/189268\" rel=\"noopener\">GitHub announcement in the community forum</a> says the change started on 12 March 2026 and that verification status did not change. Later updates in the same post added a monthly AI Credits allowance and made automatic model selection the only option.</p>"
+  },
+  {
+   "id": "eligibility",
+   "h2": "Who is eligible for Copilot Student?",
+   "html": "<p>You are eligible if you are at least 13 and enrolled in a degree or diploma-granting course of study. That is the rule on the <a href=\"https://github.com/education/students\" rel=\"noopener\">GitHub Education students page</a>, which says you need \"a school-issued email address and/or official, dated proof of enrollment\".</p><p>In practice that covers university students and many school students taking courses such as GCSE, IGCSE, A Level, IB or AP, as long as the school can be verified. The proof must clearly show your name, your school and a current date. A student ID card, an enrollment letter or a timetable from your school portal are the usual options.</p><p>One rule catches people out: the <a href=\"https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students\" rel=\"noopener\">student setup guide</a> says \"GitHub reevaluates your eligibility every month.\" If your school email expires or your proof goes out of date, you can lose the benefit, so treat verification as something you maintain, not a one-off task.</p>"
+  },
+  {
+   "id": "steps",
+   "h2": "How do you get Copilot Student, step by step?",
+   "html": "<p>Apply to GitHub Education, wait for approval, then activate Copilot Student. These steps follow the <a href=\"https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students\" rel=\"noopener\">official setup guide</a>.</p><ol><li><strong>Prepare your GitHub account.</strong> Add your school email to your account and verify it, and fill in your profile with your real name. A name that matches your proof makes review easier.</li><li><strong>Open the benefits page.</strong> Go to github.com/settings/education/benefits. If you are not yet verified, click <strong>Start an application</strong>.</li><li><strong>Submit your proof.</strong> Choose your school, then upload a clear, dated document showing your name and school.</li><li><strong>Wait for approval.</strong> The guide says the student benefit \"can take several days to finish applying after verification.\"</li><li><strong>Activate Copilot.</strong> Back on the benefits page, under \"Free GitHub developer resources for students and teachers\", click <strong>Learn more</strong> and follow the prompts to activate Copilot Student.</li><li><strong>Install the extension.</strong> Sign in to Copilot in VS Code or another supported editor with the same GitHub account.</li></ol><p>If you only see paid plans, do not buy one. The setup guide's advice is to wait a few days and try again, because approval and activation are separate steps.</p><p>Sign-ups also paused across Copilot's individual plans in mid 2026. GitHub's <a href=\"https://github.blog/changelog/2026-06-17-copilot-individual-plan-sign-ups-are-reopening/\" rel=\"noopener\">changelog of 17 June 2026</a> said Student, Pro, Pro+ and Max sign-ups would reopen gradually, so if activation is unavailable, check back rather than paying.</p>"
+  },
+  {
+   "id": "compare",
+   "h2": "What do you get with Copilot Student compared with Free and Pro?",
+   "html": "<p>Copilot Student sits between Copilot Free and Copilot Pro. It removes the completions cap that limits Free, but it does not give you Pro's model choice. The table below uses GitHub's own pages, checked on 1 December 2026.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Feature</th><th>Copilot Free</th><th>Copilot Student</th><th>Copilot Pro</th></tr></thead><tbody><tr><th>Price</th><td>$0</td><td>$0 for verified students</td><td>$10 a month</td></tr><tr><th>Code completions</th><td>2,000 a month</td><td>Unlimited</td><td>Unlimited</td></tr><tr><th>Monthly AI Credits</th><td>Limited allowance</td><td>200 credits</td><td>$15 of credits</td></tr><tr><th>Choosing a model</th><td>Auto selection only</td><td>Auto selection only</td><td>Yes</td></tr><tr><th>Third-party agents</th><td>Not listed</td><td>Excluded</td><td>Claude Code and Codex</td></tr></tbody></table></div><p>Sources: completions, prices and Pro credits are from the <a href=\"https://github.com/features/copilot/plans\" rel=\"noopener\">Copilot plans and pricing page</a>; the 200 credits and unlimited completions for students are from the <a href=\"https://github.com/orgs/community/discussions/189268\" rel=\"noopener\">GitHub announcement</a>; model selection and the third-party agent exclusion are from the <a href=\"https://docs.github.com/en/copilot/get-started/plans\" rel=\"noopener\">plans page in GitHub Docs</a>.</p><p>AI Credits pay for chat and agent use. GitHub's pricing FAQ values one credit at $0.01, so 200 credits is a modest allowance. Code completions, the inline suggestions as you type, stay unlimited on the Student plan.</p>"
+  },
+  {
+   "id": "models",
+   "h2": "Can students choose Claude or GPT models in Copilot?",
+   "html": "<p>No. On the Student plan you cannot pick a model yourself. The <a href=\"https://docs.github.com/en/copilot/get-started/plans\" rel=\"noopener\">GitHub Docs plans page</a> says that on Copilot Free and Copilot Student, \"access to models is available through auto model selection only.\"</p><p>Auto selection still routes your requests to models from several providers. GitHub's <a href=\"https://github.com/orgs/community/discussions/189268\" rel=\"noopener\">March announcement</a> says auto mode keeps access to models \"from providers such as OpenAI, Anthropic, and Google\", while premium models such as Claude Opus and Sonnet were removed from self-selection. If you need a specific model, the same post says students can upgrade to Pro or Pro+ and keep their other Student Developer Pack benefits.</p>"
+  },
+  {
+   "id": "use",
+   "h2": "Should you use Copilot for school coursework?",
+   "html": "<p>Use it for learning and personal projects, but check your course rules before using it on anything that is assessed. This is my view as a computer science tutor: Copilot is excellent at finishing code, and that is exactly the problem when the point of the task is to show you can write the code yourself.</p><p>A sensible split for students:</p><ul><li><strong>Good uses:</strong> explaining an error message, suggesting test cases, reading unfamiliar code, and speeding up boilerplate in your own side projects.</li><li><strong>Check first:</strong> coursework, internal assessments and programming projects that count toward a grade. Schools and exam boards often require you to declare AI help, and some do not allow it at all.</li><li><strong>Avoid:</strong> accepting completions you cannot explain line by line. In a written exam there is no autocomplete.</li></ul><p>For beginners, a practical habit is to turn inline suggestions off while doing practice problems and use chat only to ask why something fails. If you are learning Python from scratch, our guide on <a href=\"blog-how-to-learn-python-fast\">how to learn Python fast</a> covers a study routine that works with or without AI help.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do I need a school email to get Copilot Student?",
+   "a": "Not always. GitHub Education asks for a school-issued email address and/or official, dated proof of enrollment, so a dated student ID or enrollment letter can work if your school email is not accepted."
+  },
+  {
+   "q": "What happens to Copilot Student when I graduate?",
+   "a": "GitHub reevaluates student eligibility every month, so access depends on staying verified. GitHub's setup guide does not describe a grace period, so plan to move to Copilot Free or a paid plan when you are no longer a student."
+  },
+  {
+   "q": "Is Copilot Student the same as Copilot Pro?",
+   "a": "No. Since March 2026 students get a separate Copilot Student plan. It has unlimited completions like Pro but uses auto model selection only and a smaller credit allowance, and students can upgrade to Pro if they need more."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Plans for GitHub Copilot, GitHub Docs",
+   "url": "https://docs.github.com/en/copilot/get-started/plans"
+  },
+  {
+   "title": "Access GitHub Copilot for free as a student, GitHub Docs",
+   "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students"
+  },
+  {
+   "title": "Important updates to GitHub Copilot for Students, GitHub Community",
+   "url": "https://github.com/orgs/community/discussions/189268"
+  },
+  {
+   "title": "GitHub Copilot plans and pricing, GitHub",
+   "url": "https://github.com/features/copilot/plans"
+  },
+  {
+   "title": "Copilot individual plan sign-ups are reopening, GitHub Changelog",
+   "url": "https://github.blog/changelog/2026-06-17-copilot-individual-plan-sign-ups-are-reopening/"
+  },
+  {
+   "title": "GitHub Education for students, GitHub",
+   "url": "https://github.com/education/students"
+  }
+ ],
+ "related": [
+  {
+   "href": "blog-best-free-ai-tools-for-students",
+   "title": "Best free AI tools for students"
+  },
+  {
+   "href": "blog-chatgpt-vs-gemini-vs-claude-free-plans",
+   "title": "ChatGPT vs Gemini vs Claude free plans"
+  },
+  {
+   "href": "blog#ai-tools",
+   "title": "More AI tools guides"
+  }
+ ]
+}
