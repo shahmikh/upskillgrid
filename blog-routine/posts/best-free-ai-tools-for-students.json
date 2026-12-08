@@ -5,7 +5,7 @@
  "h1": "Best Free AI Tools for Students in 2026 (and How to Use Them Well)",
  "description": "The best free AI tools for students in 2026: ChatGPT study mode, NotebookLM, Gemini and Claude. See what each is best for, the free limits and how to use them.",
  "published": "2026-11-11",
- "modified": "2026-11-11",
+ "modified": "2026-12-08",
  "read_min": 7,
  "card_summary": "Four free AI tools cover most study needs. See what each does best, the limits, and how to use them without cheating.",
  "lead": "The best free AI tools for students are ChatGPT with study mode for guided practice, NotebookLM for revising from your own notes, Gemini for research inside Google's tools, and Claude for careful feedback on essays and code. All four have free plans that are enough for school and university study. Use them to explain, quiz and plan, not to write your assignments for you.",
@@ -25,6 +25,16 @@
    "id": "chatgpt",
    "h2": "How should students use ChatGPT?",
    "html": "<p>Switch on study mode. In this mode ChatGPT stops handing out answers and starts asking what you think the next step is. <a href=\"https://www.implicator.ai/openai-unveils-study-mode-to-curb-cheating-and-reclaim-trust-in-the-classroom/\" rel=\"noopener\">Implicator's coverage</a> confirms it is free for all users, including the free tier. Use it for maths and science problems, for testing yourself before an exam, and for explaining a mark scheme.</p><p>A full walkthrough, with prompts, is in <a href=\"blog-chatgpt-study-mode-guide\">how to use ChatGPT study mode</a>.</p>"
+  },
+  {
+   "id": "notebook-limits",
+   "h2": "What are NotebookLM's free limits?",
+   "html": "<p>Google's help pages now call the tool Gemini Notebook, and the free plan is generous for revision. Google's <a href=\"https://support.google.com/notebooklm/answer/16206866?hl=en\" rel=\"noopener\">upgrade page</a> lists 50 sources per notebook and 50 chats a day on the standard level, with daily quotas resetting after 24 hours. Its <a href=\"https://support.google.com/notebooklm/answer/16269187?hl=en\" rel=\"noopener\">FAQ</a> says each source can be up to 500,000 words or 200MB for uploads.</p><p>For most students that is plenty: one notebook per subject, with your class notes, slides and past paper mark schemes as sources.</p>"
+  },
+  {
+   "id": "weekly-routine",
+   "h2": "What does a simple weekly AI study routine look like?",
+   "html": "<ol><li><strong>Monday:</strong> add the week's notes to your subject notebook and ask for a short summary of the key ideas.</li><li><strong>Wednesday:</strong> ask ChatGPT study mode or Claude to quiz you on those ideas, one question at a time.</li><li><strong>Friday:</strong> try a past paper question on your own, then ask the AI to check your answer and explain any mistake.</li><li><strong>Weekend:</strong> make flashcards for anything you got wrong.</li></ol><p>Two tools used regularly beat five tools used once. Pick the pair that fits how you study and stick with them for a month.</p>"
   },
   {
    "id": "notebooklm",
@@ -72,16 +82,16 @@
    "url": "https://www.implicator.ai/openai-unveils-study-mode-to-curb-cheating-and-reclaim-trust-in-the-classroom/"
   },
   {
-   "title": "Is NotebookLM free?, NLM Tools",
-   "url": "https://www.nlmtools.com/blog/is-notebooklm-free"
-  },
-  {
-   "title": "AI study modes compared, Glasp",
-   "url": "https://glasp.ai/articles/ai-study-modes-compared"
-  },
-  {
    "title": "Best free AI chatbots tested, Tom's Guide",
    "url": "https://www.tomsguide.com/ai/i-tested-the-best-free-ai-chatbots-these-are-the-ones-you-should-sign-up-for"
+  },
+  {
+   "title": "Gemini Notebook Help: Upgrade and usage limits",
+   "url": "https://support.google.com/notebooklm/answer/16206866?hl=en"
+  },
+  {
+   "title": "Gemini Notebook Help: FAQ",
+   "url": "https://support.google.com/notebooklm/answer/16269187?hl=en"
   }
  ],
  "related": [

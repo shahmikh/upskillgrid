@@ -5,7 +5,7 @@
  "h1": "Google IT Support Certificate vs CompTIA A+: Which Is Better for Beginners?",
  "description": "Google IT Support Certificate or CompTIA A+? Compare cost, time, exams and how employers see each one, and learn why many beginners end up doing both in order.",
  "published": "2026-08-17",
- "modified": "2026-08-17",
+ "modified": "2026-12-08",
  "read_min": 7,
  "card_summary": "One is a guided course with no exam; the other is a proctored certification. See which suits your budget and goal.",
  "lead": "The Google IT Support Certificate is a guided online course, while CompTIA A+ is a proctored certification that employers list in job adverts. Google's certificate is cheaper and easier to start: about US$49 a month on Coursera, with no final exam. A+ needs two exams and more self-study, but it carries more weight on a CV. Many beginners take the Google course to learn, then sit A+ to prove it.",
@@ -25,6 +25,16 @@
    "id": "google",
    "h2": "What does the Google IT Support Certificate involve?",
    "html": "<p>According to <a href=\"https://onlinecerthub.com/google-it-support-certificate-jobs/\" rel=\"noopener\">Online Cert Hub's 2026 review</a>, the programme costs US$49 a month on Coursera in the US and Canada after a seven-day free trial, and Coursera's suggested pace of 10 hours a week finishes it in about three months. It covers troubleshooting, networking, operating systems, system administration and security, plus a short course on job searching.</p><p>Because you pay monthly, your speed decides the price. <a href=\"https://meritamerica.org/blog/google-it-support-certificate-worth-it/\" rel=\"noopener\">Merit America</a> points out that Coursera's own 2023 learner report found only 14% of US users complete a professional certificate, so set a weekly schedule before you subscribe. Coursera also offers financial aid on request.</p>"
+  },
+  {
+   "id": "aplus-official",
+   "h2": "What does the current A+ exam look like?",
+   "html": "<p>A+ is two exams, Core 1 (220-1201) and Core 2 (220-1202), and you must pass both. CompTIA's <a href=\"https://www.comptia.org/en-us/certifications/a/core-1-and-2-v15/\" rel=\"noopener\">A+ page</a> lists a maximum of 90 questions per exam, including multiple choice, drag-and-drop and performance-based questions, and the <a href=\"https://www.comptia.org/en-za/certifications/a/core-1-and-2-v15/\" rel=\"noopener\">exam details</a> give 90 minutes per exam with passing scores of 675 for Core 1 and 700 for Core 2, both on a scale of 900.</p><p>Core 1 focuses on hardware, mobile devices, networking and troubleshooting. Core 2 focuses on operating systems, security, software troubleshooting and operational procedures.</p>"
+  },
+  {
+   "id": "free-aplus-prep",
+   "h2": "How can you prepare for A+ with free resources?",
+   "html": "<ul><li><strong>Download the official exam objectives</strong> from CompTIA and use them as your checklist.</li><li><strong>Practice performance-based tasks</strong> on a real or virtual machine: installing an OS, using command-line tools, configuring a home network.</li><li><strong>Learn the troubleshooting order</strong> step by step, because scenario questions test it repeatedly.</li><li><strong>Sit Core 1 first</strong>, then Core 2 while the shared networking and troubleshooting ideas are fresh.</li></ul><p>If you already finished the Google IT Support course, much of Core 1 will feel familiar. Spend your extra time on Core 2 security and operating system topics.</p>"
   },
   {
    "id": "aplus",
@@ -63,16 +73,20 @@
  ],
  "sources": [
   {
-   "title": "Google IT Support Professional Certificate review, Online Cert Hub",
-   "url": "https://onlinecerthub.com/google-it-support-certificate-jobs/"
-  },
-  {
    "title": "Is the Google IT Support Certificate worth it?, Merit America",
    "url": "https://meritamerica.org/blog/google-it-support-certificate-worth-it/"
   },
   {
    "title": "Google IT Support Certificate vs CompTIA A+, Dreambound",
    "url": "https://dreambound.com/blog/google-it-support-certificate-vs-comptia-a-plus"
+  },
+  {
+   "title": "CompTIA A+ Core 1 and 2 (V15)",
+   "url": "https://www.comptia.org/en-us/certifications/a/core-1-and-2-v15/"
+  },
+  {
+   "title": "CompTIA A+ exam details",
+   "url": "https://www.comptia.org/en-za/certifications/a/core-1-and-2-v15/"
   }
  ],
  "related": [

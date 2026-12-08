@@ -5,7 +5,7 @@
  "h1": "How to Get Coursera Courses for Free in 2026 (Preview, Financial Aid and More)",
  "description": "Coursera replaced free auditing with course previews. Learn what is still free in 2026, how financial aid works step by step, and the best free alternatives.",
  "published": "2026-09-12",
- "modified": "2026-09-12",
+ "modified": "2026-12-08",
  "read_min": 7,
  "card_summary": "Auditing has gone, but financial aid still gives full access and a certificate. Here is how to use it properly.",
  "lead": "You can still study on Coursera for free, but not the old way. Coursera has replaced the audit option with a preview that lets you try the first module of most courses. To finish a course and earn the certificate without paying, you need financial aid, which Coursera still offers on most courses if you apply and qualify. A free trial, your university's licence or a different free platform are the other routes.",
@@ -20,6 +20,11 @@
    "id": "changed",
    "h2": "What changed with free Coursera courses?",
    "html": "<p>For years you could click Audit and watch almost every Coursera course for free, without a certificate. That option has gone. In its announcement of the <a href=\"https://blog.coursera.org/introducing-courseras-new-course-preview-experience\" rel=\"noopener\">new course preview experience</a>, Coursera says the new model replaces auditing and lets learners preview the first module of nearly every course for free.</p><p>According to <a href=\"https://learnwithpath.com/blog/coursera-alternatives-for-self-learners-2026\" rel=\"noopener\">Learn With Path's 2026 review</a> of Coursera's help pages, a free account now gets the first module only for most courses, including its assessments, with later modules locked and no certificate. A smaller set of selected courses still gives full access to the material without a certificate.</p><p>So if an older article or video tells you to look for the Audit link, it is out of date.</p>"
+  },
+  {
+   "id": "aid-steps",
+   "h2": "How do you apply for Coursera financial aid, step by step?",
+   "html": "<p>You apply from the course page, write a short application, and wait for a decision. Coursera's <a href=\"https://www.coursera.support/s/article/learner-000001455\" rel=\"noopener\">help article</a> lists the steps: next to Financial aid available, click Learn more, continue to the application, then fill it out and submit it. The application asks about your educational background, career goals and financial circumstances, and it has a minimum word count of 150 words.</p><p>Coursera's <a href=\"https://www.coursera.support/s/article/learner-000001158?language=en_US\" rel=\"noopener\">troubleshooting article</a> says the review can take up to 16 days, and that you can submit a new application after a free trial or subscription has been cancelled. If you are approved, you can access all of the course content and earn the certificate.</p><ul><li><strong>Be specific.</strong> Name the course and say exactly how it fits your study or job plan.</li><li><strong>Be honest about money.</strong> Explain your situation plainly; you do not need to exaggerate.</li><li><strong>Plan for the wait.</strong> Use the free preview while you wait, so you are ready to move quickly when you are approved.</li></ul>"
   },
   {
    "id": "aid",
@@ -62,12 +67,16 @@
    "url": "https://blog.coursera.org/introducing-courseras-new-course-preview-experience"
   },
   {
-   "title": "Coursera alternatives for self-learners 2026, Learn With Path",
-   "url": "https://learnwithpath.com/blog/coursera-alternatives-for-self-learners-2026"
-  },
-  {
    "title": "Massive list of free certificates and badges, Class Central",
    "url": "https://www.classcentral.com/report/free-certificates/"
+  },
+  {
+   "title": "Coursera Help: Apply for financial aid",
+   "url": "https://www.coursera.support/s/article/learner-000001455"
+  },
+  {
+   "title": "Coursera Help: Solve problems with financial aid",
+   "url": "https://www.coursera.support/s/article/learner-000001158?language=en_US"
   }
  ],
  "related": [

@@ -27,6 +27,11 @@
    "html": "<p>ISC2 confirms on its <a href=\"https://www.isc2.org/1MCC\" rel=\"noopener\">programme page</a> that One Million Certified in Cybersecurity is ending because it passed its goal of enrolling more than one million people in the free course and exam. The same page says that anyone who was issued a CC exam code through the programme, and whose code has not expired, may schedule and sit the exam by 31 December 2026.</p><p><a href=\"https://www.examcert.app/blog/isc2-cc-worth-it/\" rel=\"noopener\">ExamCert's cost breakdown</a> reports that the programme closed to new participants on 20 May 2026. Many older blog posts and social media lists still call CC a free certification, so check the date of anything you read.</p>"
   },
   {
+   "id": "old-code",
+   "h2": "What should you do if you still have a free CC exam code?",
+   "html": "<p>Book and sit the exam before 31 December 2026, because unused codes stop being useful after that date. ISC2's <a href=\"https://www.isc2.org/landing/1mcc\" rel=\"noopener\">programme page</a> confirms that if you were issued a CC exam code through the programme and it has not expired, you may schedule and sit the exam by December 31, 2026. ISC2's <a href=\"https://www.isc2.org/Insights/2026/04/one-million-certified-cyber-conclusion\" rel=\"noopener\">announcement</a> adds that completing the course is not required to sit the exam.</p><ol><li>Find your exam code in your ISC2 account or in the email you received when you enrolled.</li><li>Check that the code has not already expired.</li><li>Schedule the exam with Pearson VUE as soon as you can. Slots near the end of December may fill up.</li><li>Use the weeks before your date for practice questions on the five domains.</li></ol><p>The ISC2 <a href=\"https://www.isc2.org/exams/schedule-exam\" rel=\"noopener\">scheduling page</a> also says that people sitting the CC exam for the first time through the programme by December 31, 2026 do not pay fees for rescheduling.</p>"
+  },
+  {
    "id": "cost",
    "h2": "How much does the ISC2 CC cost now?",
    "html": "<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Item</th><th>Cost</th></tr></thead><tbody><tr><td>Exam fee</td><td>US$199</td></tr><tr><td>Annual maintenance fee</td><td>US$50 a year</td></tr><tr><td>First-year total if you self-study</td><td>About US$249</td></tr></tbody></table></div><p>These figures come from <a href=\"https://trainingcamp.com/articles/isc2-cc-certification-guide-2026-exam-domains-cost-and-what-its-worth/\" rel=\"noopener\">Training Camp's 2026 CC guide</a> and match <a href=\"https://open-exam-prep.com/study-guides/isc2-cc/introduction/official-2026-cc-exam-facts\" rel=\"noopener\">Open Exam Prep's exam facts</a>. Prices and tax vary by region. ISC2's <a href=\"https://www.isc2.org/100k\" rel=\"noopener\">own page</a> confirms that after passing you complete an application and pay the US$50 annual maintenance fee to hold the certification.</p><p>To keep CC active you also need 45 continuing professional education credits over each three-year cycle.</p>"
@@ -63,14 +68,6 @@
  ],
  "sources": [
   {
-   "title": "One Million Certified in Cybersecurity FAQ, ISC2",
-   "url": "https://www.isc2.org/1MCC"
-  },
-  {
-   "title": "One Million Certified in Cybersecurity has concluded, ISC2",
-   "url": "https://www.isc2.org/100k"
-  },
-  {
    "title": "Is ISC2 CC worth it in 2026?, ExamCert",
    "url": "https://www.examcert.app/blog/isc2-cc-worth-it/"
   },
@@ -79,8 +76,16 @@
    "url": "https://open-exam-prep.com/study-guides/isc2-cc/introduction/official-2026-cc-exam-facts"
   },
   {
-   "title": "ISC2 CC certification guide 2026, Training Camp",
-   "url": "https://trainingcamp.com/articles/isc2-cc-certification-guide-2026-exam-domains-cost-and-what-its-worth/"
+   "title": "ISC2: One Million Certified in Cybersecurity has concluded",
+   "url": "https://www.isc2.org/landing/1mcc"
+  },
+  {
+   "title": "ISC2 announcement, April 2026",
+   "url": "https://www.isc2.org/Insights/2026/04/one-million-certified-cyber-conclusion"
+  },
+  {
+   "title": "ISC2: Register and schedule your exam",
+   "url": "https://www.isc2.org/exams/schedule-exam"
   }
  ],
  "related": [

@@ -5,7 +5,7 @@
  "h1": "Free Data Analytics Courses With Certificates: What Is Really Free in 2026",
  "description": "Find data analytics courses that are free including the certificate: Kaggle Learn, Cisco Data Analytics Essentials and freeCodeCamp, plus a 12-week study plan.",
  "published": "2026-08-19",
- "modified": "2026-08-19",
+ "modified": "2026-12-08",
  "read_min": 7,
  "card_summary": "Kaggle, Cisco and freeCodeCamp give free data certificates. See what each teaches and follow a 12-week beginner plan.",
  "lead": "The best free data analytics courses that include a certificate are Kaggle Learn's short courses, Cisco Networking Academy's Data Analytics Essentials and freeCodeCamp's Data Analysis with Python. All three are free from start to finish. The well-known Google Data Analytics Certificate is not free by default: it runs on Coursera, where you need a subscription or approved financial aid to earn the certificate.",
@@ -25,6 +25,16 @@
    "id": "kaggle",
    "h2": "What do you learn on Kaggle Learn?",
    "html": "<p>Kaggle is a data science community owned by Google. Its Learn section has short, practical courses that run in your browser, where you write code in notebooks from the first lesson. The AutoApplyMax guide lists Python, Pandas, Intro to SQL, Advanced SQL, Data Visualization, Data Cleaning and Intro to Machine Learning among them, each taking a few hours and each giving a free certificate of completion.</p><p>These certificates are small, so group them on one line of your CV. Their real value is speed: in a weekend you can learn enough pandas to open a spreadsheet of real data and answer questions about it. Kaggle also hosts thousands of free datasets to practise on.</p>"
+  },
+  {
+   "id": "kaggle-cert",
+   "h2": "How do you get your Kaggle Learn certificate?",
+   "html": "<p>You finish every lesson and exercise in a course while signed in, then download the certificate from your completed courses. Kaggle states on its <a href=\"https://www.kaggle.com/learn\" rel=\"noopener\">Learn page</a> that the courses are provided at no cost and that you can earn certificates. Each course page lists an estimated time; <a href=\"https://www.kaggle.com/learn/intro-to-machine-learning\" rel=\"noopener\">Intro to Machine Learning</a>, for example, shows about 3 hours to earn the certificate.</p><p>Kaggle's longer Learn Guides are different: Kaggle says only the Learn Courses give certificates, not the guides. So if a certificate matters to you, pick from the course list.</p>"
+  },
+  {
+   "id": "portfolio",
+   "h2": "What portfolio project should you build with free courses?",
+   "html": "<p>Build one small project that answers a real question with a public dataset, and publish it as a Kaggle notebook or on GitHub. A single finished project shows an employer more than a row of course certificates.</p><ol><li><strong>Pick a question you care about</strong>, such as which factors relate to house prices in a public dataset.</li><li><strong>Clean the data</strong> with pandas and write down every change you make.</li><li><strong>Make three or four clear charts</strong> and explain each one in a sentence.</li><li><strong>Finish with a short summary</strong>: what you found, what the data cannot tell you, and what you would check next.</li></ol><p>Keep the scope small. A tidy notebook that someone can read in five minutes is more useful than a large one you never finish.</p>"
   },
   {
    "id": "cisco",
@@ -67,12 +77,16 @@
    "url": "https://www.autoapplymax.com/blog/best-free-data-analytics-certifications-2026"
   },
   {
-   "title": "Best free data analytics courses in 2026, Skillset Master",
-   "url": "https://skillsetmaster.com/data-analytics-free-course"
-  },
-  {
    "title": "Top 7 free data analytics courses with certificates, Analytics Vidhya",
    "url": "https://www.analyticsvidhya.com/blog/2026/03/free-data-analytics-courses-with-certificates/"
+  },
+  {
+   "title": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn"
+  },
+  {
+   "title": "Kaggle: Intro to Machine Learning course",
+   "url": "https://www.kaggle.com/learn/intro-to-machine-learning"
   }
  ],
  "related": [

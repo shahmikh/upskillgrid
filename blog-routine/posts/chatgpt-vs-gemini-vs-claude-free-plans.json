@@ -5,7 +5,7 @@
  "h1": "ChatGPT vs Gemini vs Claude: What You Get on the Free Plans",
  "description": "ChatGPT, Gemini and Claude all have free plans, but they limit you in different ways. Compare models, message caps, ads, images and which suits students best.",
  "published": "2026-11-15",
- "modified": "2026-11-15",
+ "modified": "2026-12-08",
  "read_min": 7,
  "card_summary": "The three big free AI chatbots limit you differently. See the caps, the catches and which to use for study.",
  "lead": "All three are free to use, but each rations you differently. ChatGPT's free plan allows unlimited everyday text chat on a smaller model and now shows ads. Claude's free plan uses a stronger model with no ads, but caps messages in five-hour windows. Gemini's free plan is tied to your Google account and limited by a usage allowance on Google's lighter models. For most students the best answer is to use two of them.",
@@ -35,6 +35,11 @@
    "id": "gemini",
    "h2": "What do you get with Gemini for free?",
    "html": "<p>Gemini's free plan comes with any Google account. Google does not publish a simple message count. ScriptByAI explains that Gemini calculates usage from prompt complexity, model choice, conversation length and features used, with the allowance refreshing every five hours until a weekly limit is reached. SSD Nodes reports that from 9 October 2026 the free plan was limited to Flash-Lite, Google's lightest model.</p><p>Gemini's advantage is the Google ecosystem. It searches with Google, works alongside Docs and Gmail, and sits next to NotebookLM, a free study tool that answers questions from your own notes. See <a href=\"blog-how-to-use-notebooklm-for-studying\">how to use NotebookLM for studying</a>.</p>"
+  },
+  {
+   "id": "stretch-limits",
+   "h2": "How can you make free AI limits last longer?",
+   "html": "<p>Write fewer, better messages. Every free plan rations you by messages or usage, so one clear request does more than five vague ones.</p><ul><li><strong>Give context once.</strong> Start with your level, your course and what you need, for example: I am an IGCSE student, explain recursion with one short Python example.</li><li><strong>Ask for the format you want.</strong> A table, five bullet points or a single worked example saves follow-up messages.</li><li><strong>Batch related questions</strong> into one message instead of sending them one at a time.</li><li><strong>Spread work across tools.</strong> If you hit a limit on one chatbot, move the next task to another free plan instead of waiting.</li><li><strong>Start a new chat for a new topic.</strong> Long chats carry old context and can use your allowance faster on some plans.</li></ul><p>Most importantly, try the problem yourself before you ask. Students who use AI to check their own attempt learn more and use fewer messages than students who ask for the answer first.</p>"
   },
   {
    "id": "students",

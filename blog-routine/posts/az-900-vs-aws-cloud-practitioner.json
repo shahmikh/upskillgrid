@@ -5,7 +5,7 @@
  "h1": "AZ-900 vs AWS Cloud Practitioner: Which Cloud Certification Should You Take First?",
  "description": "AZ-900 or AWS Cloud Practitioner? Compare exam length, cost, pass marks, expiry and difficulty to choose your first cloud certification with confidence.",
  "published": "2026-08-25",
- "modified": "2026-08-25",
+ "modified": "2026-12-08",
  "read_min": 7,
  "card_summary": "Two beginner cloud exams compared on time, cost, expiry and difficulty, with a simple way to choose.",
  "lead": "Pick AZ-900 if you want the quicker, slightly easier exam or you expect to work with Microsoft products, and pick AWS Cloud Practitioner if the jobs you want mention AWS. Both are beginner exams with a pass mark of 700 out of 1000 and a fee of about US$100. The biggest practical difference is that AZ-900 is 45 minutes and never expires, while the AWS exam is 90 minutes and lasts three years.",
@@ -30,6 +30,16 @@
    "id": "aws",
    "h2": "What does AWS Cloud Practitioner cover?",
    "html": "<p>CLF-C02 has four domains: cloud concepts, security and compliance, cloud technology and services, and billing, pricing and support. It asks about more individual services than AZ-900 does, including compute, storage, databases and networking, and it puts more weight on security and billing.</p><p>AWS suggests up to six months of exposure to AWS, but it is not required. The exam is multiple choice and multiple response.</p>"
+  },
+  {
+   "id": "official-facts",
+   "h2": "What do the official exam guides say?",
+   "html": "<p>Both vendors publish what each exam covers, and the weightings show where to spend your time. Microsoft's <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900\" rel=\"noopener\">AZ-900 study guide</a> splits the exam into cloud concepts (25 to 30%), Azure architecture and services (35 to 40%), and Azure management and governance (30 to 35%). AWS's <a href=\"https://aws.amazon.com/certification/certified-cloud-practitioner/\" rel=\"noopener\">Cloud Practitioner page</a> lists a 90-minute exam with 65 multiple choice or multiple response questions.</p><p>The AWS <a href=\"https://docs.aws.amazon.com/aws-certification/latest/examguides/cloud-practitioner-02.html\" rel=\"noopener\">CLF-C02 exam guide</a> adds that 50 of those questions are scored and 15 are unscored and not marked, and that unanswered questions count as wrong with no penalty for guessing. Its domains are cloud concepts (24%), security and compliance (30%), cloud technology and services (34%), and billing, pricing and support (12%).</p><table><thead><tr><th>Biggest area</th><th>AZ-900</th><th>AWS Cloud Practitioner</th></tr></thead><tbody><tr><td>Largest domain</td><td>Architecture and services, 35 to 40%</td><td>Technology and services, 34%</td></tr><tr><td>Second largest</td><td>Management and governance, 30 to 35%</td><td>Security and compliance, 30%</td></tr><tr><td>Smallest</td><td>Cloud concepts, 25 to 30%</td><td>Billing, pricing and support, 12%</td></tr></tbody></table>"
+  },
+  {
+   "id": "four-weeks",
+   "h2": "What does a four-week study plan look like?",
+   "html": "<p>Four weeks of about an hour a day is enough for most beginners. Use the weightings above to decide where your hours go.</p><ol><li><strong>Week 1:</strong> cloud concepts, shared responsibility and pricing models. These ideas appear on both exams.</li><li><strong>Week 2:</strong> the core services: compute, storage, networking and databases. Make a one-page list that matches each service to a use case.</li><li><strong>Week 3:</strong> security, identity, governance and cost tools, with free sandbox or free tier practice where you can.</li><li><strong>Week 4:</strong> practice questions, then revise only the topics you keep missing. Book the exam when your practice scores are steady.</li></ol><p>Because every unanswered AWS question is marked wrong, always answer every question, even when you are unsure.</p>"
   },
   {
    "id": "harder",
@@ -71,8 +81,16 @@
    "url": "https://trainingcamp.com/what-is-aws-cloud-practitioner/"
   },
   {
-   "title": "AWS Cloud Practitioner vs Azure Fundamentals, ExamCert",
-   "url": "https://www.examcert.app/blog/aws-cloud-practitioner-vs-azure-fundamentals/"
+   "title": "Microsoft Learn: AZ-900 study guide",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900"
+  },
+  {
+   "title": "AWS Certified Cloud Practitioner",
+   "url": "https://aws.amazon.com/certification/certified-cloud-practitioner/"
+  },
+  {
+   "title": "AWS CLF-C02 exam guide",
+   "url": "https://docs.aws.amazon.com/aws-certification/latest/examguides/cloud-practitioner-02.html"
   }
  ],
  "related": [

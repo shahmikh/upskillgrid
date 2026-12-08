@@ -27,6 +27,11 @@
    "html": "<p><a href=\"https://www.netacad.com/courses/cybersecurity/introduction-cybersecurity\" rel=\"noopener\">Introduction to Cybersecurity</a> is Cisco's beginner course. It explains common threats, how attacks work, how to protect your own devices and data, and what security jobs involve. It needs no prior knowledge and is self-paced.</p><p><a href=\"https://app.stationx.net/articles/free-cyber-security-certifications\" rel=\"noopener\">StationX's review of free certifications</a> checked the badge rules and found that you need a passing score on the course's final exam, not just to watch the lessons. That is a good thing: it makes the badge mean something.</p><p>If you enjoy it, <a href=\"https://learn.org/articles/free_online_cybersecurity_certificate.html\" rel=\"noopener\">Learn.org</a> highlights Cisco's Junior Cybersecurity Analyst pathway as the natural next step. It strings several free courses together, including networking basics and threat management.</p>"
   },
   {
+   "id": "fortinet-fcf",
+   "h2": "How do you earn Fortinet's free FCF certification?",
+   "html": "<p>You pass two free self-paced courses on Fortinet's training site. Fortinet's <a href=\"https://training.fortinet.com/local/staticpage/view.php?page=fcf_cybersecurity\" rel=\"noopener\">FCF in Cybersecurity page</a> says you must complete Introduction to the Threat Landscape and either Getting Started in Cybersecurity or Technical Introduction to Cybersecurity within two years. Fortinet's <a href=\"https://www.fortinet.com/training-certification\" rel=\"noopener\">training page</a> states that all self-paced courses are open free of charge.</p><p>Choose the technical option if you want an IT or security job; Fortinet recommends Getting Started in Cybersecurity mainly for sales and non-technical roles. The same page notes that Fortinet's certification program changed its levels in July 2026, so check the current requirements before you start.</p>"
+  },
+  {
    "id": "fortinet",
    "h2": "What other free options are worth your time?",
    "html": "<p>Fortinet, a major firewall vendor, runs a free <a href=\"https://training.fortinet.com\" rel=\"noopener\">training institute</a> with self-paced fundamentals courses on the threat landscape and core security ideas, each with a badge. These are short and work well alongside Cisco's course.</p><p>IBM SkillsBuild and Microsoft Learn also publish free security learning paths. Microsoft's material maps to its SC-900 exam, where the content is free but the exam is paid. For hands-on practice, free tiers of lab sites let you try real tools, which matters more to employers than a long list of badges.</p>"
@@ -75,8 +80,12 @@
    "url": "https://training.fortinet.com"
   },
   {
-   "title": "Free cybersecurity courses and certificates 2026, Learn.org",
-   "url": "https://learn.org/articles/free_online_cybersecurity_certificate.html"
+   "title": "Fortinet: FCF in Cybersecurity",
+   "url": "https://training.fortinet.com/local/staticpage/view.php?page=fcf_cybersecurity"
+  },
+  {
+   "title": "Fortinet: Training and certification",
+   "url": "https://www.fortinet.com/training-certification"
   }
  ],
  "related": [

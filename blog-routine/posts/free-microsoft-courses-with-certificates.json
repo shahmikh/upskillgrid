@@ -5,7 +5,7 @@
  "h1": "Free Microsoft Courses and Certificates: What Students Can Get for Free",
  "description": "Microsoft Learn training is free, and Applied Skills credentials cost nothing. See which certificates are free, which exams are paid and how to pay less.",
  "published": "2026-08-27",
- "modified": "2026-08-27",
+ "modified": "2026-12-08",
  "read_min": 7,
  "card_summary": "Microsoft Learn is free and so are Applied Skills credentials. Certification exams are paid, but students can cut the cost.",
  "lead": "All training on Microsoft Learn is free, and Microsoft Applied Skills credentials are free to earn. Microsoft Certifications such as Azure Fundamentals are different: the study material is free, but the exam is paid. Students can lower that cost through academic pricing, Virtual Training Days and occasional voucher offers. So the honest answer is that Microsoft courses are free, some credentials are free, and certifications usually are not.",
@@ -30,6 +30,16 @@
    "id": "applied",
    "h2": "What are Microsoft Applied Skills?",
    "html": "<p>Applied Skills are smaller credentials that test one practical task, such as building an AI agent or configuring a service. You complete a lab in a real environment instead of answering multiple-choice questions. A student who earned one describes the process on <a href=\"https://dev.to/gracelee087/i-got-a-microsoft-certification-for-free-heres-how-applied-skills-review-5cf9\" rel=\"noopener\">DEV Community</a>: when you pass, you get a shareable badge and an online-verifiable certificate, and the assessment is free.</p><p>Microsoft also runs promotions around them. Its <a href=\"https://learn.microsoft.com/en-us/credentials/support/microsoft-credentials-ai-challenge-sweepstakes-frequently-asked-questions\" rel=\"noopener\">Credentials AI Challenge FAQ</a> describes three free AI-focused Applied Skills credentials offered in early 2026, with a draw for half-price exam vouchers. Offers like this come and go, so check Microsoft Learn's credentials pages for what is open now.</p><p>For a student CV, an Applied Skills credential is a strong free option because it proves you did something hands-on.</p>"
+  },
+  {
+   "id": "student-price",
+   "h2": "How do you get the Microsoft student exam price, step by step?",
+   "html": "<p>You set yourself up as a student in your Microsoft Learn profile and verify your academic status before you book. Microsoft's <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/student-discounts\" rel=\"noopener\">student discounts page</a> says academic pricing is offered in most countries and regions, except India and China, and that the discount appears when you register for an exam once you are verified.</p><ol><li>Sign in to Microsoft Learn and open your profile.</li><li>Start the interest survey, choose <strong>Career Paths</strong>, then choose <strong>Student</strong>.</li><li>Finish the survey and complete the academic verification when you are asked for it.</li><li>Go back to the exam page, for example AZ-900, and check that the student price shows before you pay.</li></ol><p>Two things trip students up. First, the order matters: Microsoft's <a href=\"https://learn.microsoft.com/en-us/training/student-hub/credentials\" rel=\"noopener\">Student Hub</a> lists creating the student profile and verifying your status as the steps before you book, so verify first. Second, finishing learning paths on its own does not give you a discount. Free or cheaper exam offers usually come through events such as Virtual Training Days, not through completing modules.</p>"
+  },
+  {
+   "id": "mistakes",
+   "h2": "What mistakes should you avoid with free Microsoft training?",
+   "html": "<p>The biggest mistake is treating a module badge like a certification. Learn modules and learning paths give you progress badges, Applied Skills gives you a scenario-based credential, and only a passed exam gives you a Microsoft Certification. Put each one on your CV under the right name.</p><ul><li><strong>Booking too early.</strong> Do the free practice assessment for your exam first and book only when you score well on it more than once.</li><li><strong>Skipping hands-on work.</strong> Use the sandbox exercises in the modules. Reading alone rarely sticks.</li><li><strong>Paying full price without checking.</strong> Check the student price and any current Virtual Training Day offer before you pay.</li></ul>"
   },
   {
    "id": "exams",
@@ -58,20 +68,20 @@
  ],
  "sources": [
   {
-   "title": "Free Microsoft AI courses and certifications, the 2026 guide, Pasquale Pillitteri",
-   "url": "https://pasqualepillitteri.it/en/news/25070/free-microsoft-ai-courses-certifications-guide"
-  },
-  {
-   "title": "Is Microsoft 365 Fundamentals certification free?, Crucial Exams",
-   "url": "https://crucialexams.com/posts/blog/is-microsoft-365-fundamentals-certification-free"
-  },
-  {
    "title": "Applied Skills review, DEV Community",
    "url": "https://dev.to/gracelee087/i-got-a-microsoft-certification-for-free-heres-how-applied-skills-review-5cf9"
   },
   {
    "title": "Microsoft Credentials AI Challenge FAQ, Microsoft Learn",
    "url": "https://learn.microsoft.com/en-us/credentials/support/microsoft-credentials-ai-challenge-sweepstakes-frequently-asked-questions"
+  },
+  {
+   "title": "Microsoft Learn: Student discounts",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/student-discounts"
+  },
+  {
+   "title": "Microsoft Learn Student Hub: Credentials",
+   "url": "https://learn.microsoft.com/en-us/training/student-hub/credentials"
   }
  ],
  "related": [

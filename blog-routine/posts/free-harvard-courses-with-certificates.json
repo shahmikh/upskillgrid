@@ -27,6 +27,11 @@
    "html": "<p>The <a href=\"https://cs50.harvard.edu/x/2025/faqs/\" rel=\"noopener\">CS50x FAQ</a> explains the two options. A verified certificate is bought from edX and involves identity verification. A CS50 Certificate is a free certificate from CS50 itself. You can earn both, and you must register with edX in either case, even though the free route needs no payment.</p><ol><li>Open the course from cs50.harvard.edu, not from an edX advert.</li><li>Create a free edX account and a GitHub account, which CS50 uses for submitting work.</li><li>Watch each lecture and complete every problem set and the final project.</li><li>Score at least 70% on each assignment. Work is checked automatically and for originality.</li><li>Your free certificate appears in your CS50 gradebook once everything is marked.</li></ol><p>If edX asks you to pay when you enrol, choose the free option. Payment is only for the verified certificate, and CS50's FAQ covers this exact situation.</p><p>For the full process, including the final project checklist, deadlines and what to do if the certificate does not appear, see <a href=\"blog-how-to-get-cs50-certificate\">how to get the free CS50 certificate, step by step</a>.</p>"
   },
   {
+   "id": "after-cs50x",
+   "h2": "Which CS50 course should you take after CS50x?",
+   "html": "<p>Pick the follow-up course that matches what you want to build. CS50's own <a href=\"https://cs50.harvard.edu/x/courses/\" rel=\"noopener\">courses page</a> describes CS50 AI as a follow-up to CS50x, CS50 Web as the course that goes deeper into web apps with Python, JavaScript and SQL, and the games courses as picking up where CS50x leaves off.</p><table><thead><tr><th>Your goal</th><th>Course to take next</th></tr></thead><tbody><tr><td>Build websites and web apps</td><td>CS50 Web</td></tr><tr><td>Learn how AI and search algorithms work</td><td>CS50 AI</td></tr><tr><td>Make your own games</td><td>CS50's game development course</td></tr><tr><td>Get comfortable with Python first</td><td>CS50 Python</td></tr></tbody></table><p>Keep in mind what the certificates are and are not. The <a href=\"https://cs50.harvard.edu/x/2025/faqs/\" rel=\"noopener\">CS50x FAQs</a> state that the free and verified certificates are not accredited academic offerings from Harvard, and are offered for self-education and vocational purposes.</p>"
+  },
+  {
    "id": "first",
    "h2": "Which CS50 course should you take first?",
    "html": "<p>CS50's own guidance is that you can take CS50 Python before, during or after CS50x, but for an introduction to computer science itself you should still take CS50x. From teaching beginners, I would put it this way:</p><ul><li><strong>Never coded before and short on time:</strong> start with CS50P. It is shorter and uses one friendly language.</li><li><strong>Want a strong foundation for a degree or career:</strong> take CS50x. It is harder and covers C, Python, SQL and web basics.</li><li><strong>Interested in AI:</strong> do CS50P or CS50x first, then CS50 AI, which needs Python.</li><li><strong>Not planning to code:</strong> CS50 Cybersecurity or CS50 Business teaches the ideas without heavy programming.</li></ul><p>We compare CS50P with other beginner options in <a href=\"blog-free-python-courses-with-certificates\">free Python courses with certificates</a>, and CS50 AI appears in <a href=\"blog-free-ai-courses-with-certificates\">free AI courses with certificates</a>.</p>"
@@ -70,8 +75,8 @@
    "url": "https://classcentral.com/report/?p=71534"
   },
   {
-   "title": "Best Harvard online courses in 2026, SchoolMaker",
-   "url": "https://schoolmaker.com/blog/harvard-online-courses"
+   "title": "CS50x: Courses",
+   "url": "https://cs50.harvard.edu/x/courses/"
   }
  ],
  "related": [
