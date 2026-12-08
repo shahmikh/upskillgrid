@@ -5,7 +5,7 @@
  "h1": "Which IT Certification Should You Get First: A+, Network+, Security+ or CCNA?",
  "description": "A+, Network+, Security+ or CCNA first? Compare what each covers, the experience recommended, and which to start with for help desk, networking or security.",
  "published": "2026-11-05",
- "modified": "2026-11-11",
+ "modified": "2026-12-08",
  "read_min": 9,
  "card_summary": "A simple way to choose your first IT certification based on the job you want, plus the CCNA change coming on February 3, 2027.",
  "lead": "If you are new to IT, start with CompTIA A+ if you want a help desk or IT support job, and with CCNA if you already know you want networking and can study hard for a few months. Security+ is usually not the best first step for a complete beginner, because CompTIA itself recommends Network+ and two years of IT experience before it. The right choice depends on the job you want, not on which certificate sounds most impressive.",
@@ -89,5 +89,6 @@
    "title": "Free AI courses with certificates: which ones are really free",
    "href": "blog-free-ai-courses-with-certificates"
   }
- ]
+ ],
+ "tutor_tip": "Choose your first certification by the job you want next, not by popularity. Read three real job adverts for that role and see which certifications keep appearing."
 }

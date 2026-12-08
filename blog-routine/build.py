@@ -17,6 +17,11 @@ import pathlib
 import re
 import sys
 
+IMG_SIZES = {}
+_isz = pathlib.Path(__file__).resolve().parent / "image_sizes.json"
+if _isz.exists():
+    IMG_SIZES = json.loads(_isz.read_text())
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUB = ROOT / "public"
 POSTS = ROOT / "blog-routine" / "posts"
@@ -95,7 +100,7 @@ FOOTER = """<footer class="site-footer">
 """.replace("{year}", str(datetime.date.today().year))
 
 
-def head(title, desc, path, og_type="website", extra="", ld=None, noindex=False):
+def head(title, desc, path, og_type="website", extra="", ld=None, noindex=False, image="og-image.png"):
     url = SITE + ("/" + path if path else "/")
     ld_html = ""
     if ld:
@@ -121,21 +126,21 @@ def head(title, desc, path, og_type="website", extra="", ld=None, noindex=False)
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{site}/og-image.png">
+<meta property="og:image" content="{site}/{image}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
-<meta name="twitter:image" content="{site}/og-image.png">
+<meta name="twitter:image" content="{site}/{image}">
 <meta name="google-adsense-account" content="ca-pub-3418475253510402">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3418475253510402" crossorigin="anonymous"></script>
 {extra}{ld}</head>
 <body>
 """.format(title=esc(title), desc=esc(desc), url=url, og_type=og_type, site=SITE, extra=extra, ld=ld_html,
-           robots=robots)
+           robots=robots, image=image)
 
 
-def page(title, desc, path, body, active="", og_type="website", extra="", ld=None, noindex=False):
-    return head(title, desc, path, og_type, extra, ld, noindex) + header(active) + '<main id="main">\n' + body + \
+def page(title, desc, path, body, active="", og_type="website", extra="", ld=None, noindex=False, image="og-image.png"):
+    return head(title, desc, path, og_type, extra, ld, noindex, image) + header(active) + '<main id="main">\n' + body + \
         "\n</main>\n" + FOOTER + "</body>\n</html>\n"
 
 
@@ -247,6 +252,16 @@ def validate(p, slugs):
     return errs, warns, words
 
 
+def has_img(slug):
+    return (slug + "-cover") in IMG_SIZES and (PUB / "img" / (slug + "-cover.webp")).exists()
+
+
+def img_tag(slug, kind, alt, cls, lazy=True):
+    w, h = IMG_SIZES[slug + "-" + kind]
+    return '<img src="img/%s-%s.webp" alt="%s" width="%d" height="%d" class="%s"%s decoding="async">' % (
+        slug, kind, esc(alt), w, h, cls, ' loading="lazy"' if lazy else ' fetchpriority="high"')
+
+
 def render_post(p):
     slug = p["slug"]
     path = "blog-" + slug
@@ -254,7 +269,18 @@ def render_post(p):
     cat = CAT[p["category"]]
     toc = "".join('<li><a href="#%s">%s</a></li>' % (s["id"], esc(s["h2"])) for s in p["sections"])
     toc += '<li><a href="#faq">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li>'
-    sections = "".join('\n    <h2 id="%s">%s</h2>\n    %s\n' % (s["id"], esc(s["h2"]), s["html"]) for s in p["sections"])
+    parts = []
+    for i, s in enumerate(p["sections"]):
+        parts.append('\n    <h2 id="%s">%s</h2>\n    %s\n' % (s["id"], esc(s["h2"]), s["html"]))
+        if i == 0 and p.get("tutor_tip"):
+            parts.append('\n    <aside class="tutor-tip"><p class="tutor-tip-h"><img src="headshot.jpg" alt="" width="40" height="40" loading="lazy">Tutor\'s tip from Shahmikh</p><p>%s</p></aside>\n' % p["tutor_tip"])
+        if i == 1 and has_img(slug):
+            parts.append('\n    <figure class="post-figure">%s<figcaption>The key points of this guide in one image.</figcaption></figure>\n' % img_tag(
+                slug, "glance", "At a glance: " + "; ".join(plain(t) for t in p["takeaways"]), "glance"))
+    sections = "".join(parts)
+    cover = ""
+    if has_img(slug):
+        cover = '<figure class="post-cover">%s</figure>' % img_tag(slug, "cover", "Cover image for the guide: " + p["h1"], "cover", lazy=False)
     faq = "".join('\n      <details class="faq-item"><summary>%s</summary><p>%s</p></details>' % (esc(f["q"]), f["a"])
                   for f in p["faq"])
     sources = "".join('<li><a href="%s" rel="noopener">%s</a></li>' % (esc(s["url"]), esc(s["title"])) for s in p["sources"])
@@ -263,7 +289,7 @@ def render_post(p):
     ld = [
         PERSON, ORG,
         {"@type": "BlogPosting", "headline": p["title"], "description": p["description"],
-         "image": [SITE + "/og-image.png"], "datePublished": p["published"], "dateModified": p["modified"],
+         "image": [SITE + ("/img/%s-cover.jpg" % slug if has_img(slug) else "/og-image.png")], "datePublished": p["published"], "dateModified": p["modified"],
          "author": {"@id": PERSON_ID}, "publisher": {"@id": ORG_ID}, "inLanguage": "en",
          "articleSection": cat[1], "mainEntityOfPage": {"@type": "WebPage", "@id": url},
          "citation": [s["url"] for s in p["sources"]]},
@@ -286,6 +312,7 @@ def render_post(p):
 </section>
 <article class="container">
   <div class="prose">
+    {cover}
     <p class="post-lead">{lead}</p>
     <div class="takeaways"><h2>Key takeaways</h2><ul>{takeaways}</ul></div>
     <nav class="toc" aria-label="Contents"><p class="toc-title">In this guide</p><ol>{toc}</ol></nav>
@@ -309,8 +336,10 @@ def render_post(p):
 </section>""".format(catid=cat[0], catname=esc(cat[1]), mins=p["read_min"], h1=esc(p["h1"]),
                      pubh=human_date(p["published"]), modh=human_date(p["modified"]), lead=p["lead"],
                      takeaways=takeaways, toc=toc, sections=sections, faq=faq, sources=sources, related=related,
-                     author=AUTHOR_BOX)
-    return page(p["title"], p["description"], path, body, active=p["category"], og_type="article", extra=extra, ld=ld)
+                     author=AUTHOR_BOX, cover=cover)
+    image = ("img/%s-cover.jpg" % slug) if has_img(slug) else "og-image.png"
+    return page(p["title"], p["description"], path, body, active=p["category"], og_type="article", extra=extra, ld=ld,
+                image=image)
 
 
 def human_date(iso):
@@ -320,9 +349,10 @@ def human_date(iso):
 
 def card(p):
     cat = CAT[p["category"]]
-    return """<a href="blog-{slug}" class="card"><span class="pill">{cat}</span><h3>{h1}</h3><p>{summary}</p><span class="meta">{mins} min read · {date}</span></a>""".format(
+    thumb = img_tag(p["slug"], "cover", "", "card-thumb") if has_img(p["slug"]) else ""
+    return """<a href="blog-{slug}" class="card">{thumb}<span class="pill">{cat}</span><h3>{h1}</h3><p>{summary}</p><span class="meta">{mins} min read · {date}</span></a>""".format(
         slug=p["slug"], cat=esc(cat[1]), h1=esc(p["h1"]), summary=esc(p["card_summary"]), mins=p["read_min"],
-        date=human_date(p["modified"]))
+        date=human_date(p["modified"]), thumb=thumb)
 
 
 # ---------------------------------------------------------------- tools

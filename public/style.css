@@ -331,3 +331,15 @@ a.th-card:hover .tc-go span{display:inline-block;transform:translateX(4px);trans
 .ib-target select{background:#1E293B;color:#fff;border-color:#334155}
 @media (max-width:760px){.ibc .calc-body{grid-template-columns:1fr}.ib-row{grid-template-columns:24px 1fr auto auto;gap:8px}.ib-group{font-size:.85rem}}
 .prose pre{background:var(--ink);color:#E2E8F0;border-radius:var(--r-md);padding:18px 20px;overflow-x:auto;margin:0 0 1.4rem;font-size:.9rem;line-height:1.6;white-space:pre-wrap}.prose pre code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:none;color:inherit;padding:0}
+
+/* post images and tutor tips */
+.post-cover{margin:0 0 28px}
+.post-cover img{width:100%;height:auto;border-radius:var(--r-md);display:block;box-shadow:var(--shadow)}
+.post-figure{margin:28px 0}
+.post-figure img{width:100%;height:auto;border-radius:var(--r-md);border:1px solid var(--line);display:block}
+.post-figure figcaption{font-size:.88rem;color:var(--slate-2);margin-top:8px;text-align:center}
+.card-thumb{width:calc(100% + 44px);max-width:none;height:auto;margin:-22px -22px 16px;border-radius:var(--r-md) var(--r-md) 0 0;display:block;aspect-ratio:1200/630;object-fit:cover}
+.tutor-tip{background:var(--green-soft);border-left:5px solid var(--green);border-radius:var(--r-sm);padding:16px 20px;margin:24px 0}
+.tutor-tip p{margin:0}
+.tutor-tip .tutor-tip-h{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;color:var(--ink);margin-bottom:8px}
+.tutor-tip-h img{border-radius:50%;width:40px;height:40px}

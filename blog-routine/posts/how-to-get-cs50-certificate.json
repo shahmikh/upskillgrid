@@ -5,7 +5,7 @@
  "h1": "How to Get the Free Harvard CS50 Certificate, Step by Step",
  "description": "Earn the free Harvard CS50x certificate: enroll in the gradebook, pass every problem set with 70%, submit the final project and claim it before the deadline.",
  "published": "2026-11-20",
- "modified": "2026-11-20",
+ "modified": "2026-12-08",
  "read_min": 7,
  "pin": 1,
  "card_summary": "The exact steps to earn the free CS50x certificate, the 70% rule, the final project checklist and what to do if your certificate does not appear.",
@@ -91,5 +91,6 @@
    "href": "blog-free-ai-courses-with-certificates",
    "title": "Free AI courses with certificates"
   }
- ]
+ ],
+ "tutor_tip": "Do the problem sets in order and do not skip the harder versions when you feel ready. Most of the real learning in CS50 happens while you debug, so give yourself time to get stuck."
 }

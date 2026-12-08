@@ -5,7 +5,7 @@
  "h1": "AP Computer Science A vs Principles: which should you take?",
  "description": "AP CSA vs AP CSP compared by a computer science tutor: language, content, exam format, 2027 dates, 2026 results and which one fits your plans.",
  "published": "2026-11-08",
- "modified": "2026-11-11",
+ "modified": "2026-12-08",
  "read_min": 8,
  "card_summary": "AP CSA teaches Java programming in depth, AP CSP covers the breadth of computing. Here is how to choose, from someone who teaches both.",
  "lead": "Take AP Computer Science A if you want to study computer science, engineering or another technical subject at university: it is a Java programming course equivalent to a first-semester college CS class. Take AP Computer Science Principles if you want a broad introduction to computing, from data and the internet to the impact of technology, without committing to one language. Many students take CSP first and CSA later, and you can take both.",
@@ -101,5 +101,6 @@
    "href": "blog-how-to-use-ai-to-make-a-study-plan",
    "title": "How to use AI to make a study plan"
   }
- ]
+ ],
+ "tutor_tip": "If you already enjoy writing code, CSA is usually the better fit. If you are new to programming and want a broad view of computing first, CSP is the gentler start. Pick by how you like to learn, not by which one sounds harder."
 }

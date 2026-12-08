@@ -1,0 +1,306 @@
+{
+ "ai-900-retired-ai-901-guide-cover": [
+  1200,
+  630
+ ],
+ "ai-900-retired-ai-901-guide-glance": [
+  1200,
+  1053
+ ],
+ "anki-spaced-repetition-computer-science-cover": [
+  1200,
+  630
+ ],
+ "anki-spaced-repetition-computer-science-glance": [
+  1200,
+  1053
+ ],
+ "ap-computer-science-a-frq-guide-cover": [
+  1200,
+  630
+ ],
+ "ap-computer-science-a-frq-guide-glance": [
+  1200,
+  882
+ ],
+ "ap-computer-science-a-vs-principles-cover": [
+  1200,
+  630
+ ],
+ "ap-computer-science-a-vs-principles-glance": [
+  1200,
+  996
+ ],
+ "ap-csp-create-task-guide-cover": [
+  1200,
+  630
+ ],
+ "ap-csp-create-task-guide-glance": [
+  1200,
+  911
+ ],
+ "az-900-vs-aws-cloud-practitioner-cover": [
+  1200,
+  630
+ ],
+ "az-900-vs-aws-cloud-practitioner-glance": [
+  1200,
+  882
+ ],
+ "best-free-ai-tools-for-students-cover": [
+  1200,
+  630
+ ],
+ "best-free-ai-tools-for-students-glance": [
+  1200,
+  825
+ ],
+ "ccna-vs-network-plus-cover": [
+  1200,
+  630
+ ],
+ "ccna-vs-network-plus-glance": [
+  1200,
+  911
+ ],
+ "chatgpt-study-mode-guide-cover": [
+  1200,
+  630
+ ],
+ "chatgpt-study-mode-guide-glance": [
+  1200,
+  797
+ ],
+ "chatgpt-vs-gemini-vs-claude-free-plans-cover": [
+  1200,
+  630
+ ],
+ "chatgpt-vs-gemini-vs-claude-free-plans-glance": [
+  1200,
+  911
+ ],
+ "cisco-it-essentials-vs-comptia-a-plus-cover": [
+  1200,
+  630
+ ],
+ "cisco-it-essentials-vs-comptia-a-plus-glance": [
+  1200,
+  1025
+ ],
+ "comptia-a-plus-vs-network-plus-cover": [
+  1200,
+  630
+ ],
+ "comptia-a-plus-vs-network-plus-glance": [
+  1200,
+  968
+ ],
+ "do-ai-detectors-work-cover": [
+  1200,
+  630
+ ],
+ "do-ai-detectors-work-glance": [
+  1200,
+  911
+ ],
+ "free-ai-courses-with-certificates-cover": [
+  1200,
+  630
+ ],
+ "free-ai-courses-with-certificates-glance": [
+  1200,
+  1053
+ ],
+ "free-ai-image-tools-usage-limits-cover": [
+  1200,
+  630
+ ],
+ "free-ai-image-tools-usage-limits-glance": [
+  1200,
+  1025
+ ],
+ "free-cybersecurity-courses-with-certificates-cover": [
+  1200,
+  630
+ ],
+ "free-cybersecurity-courses-with-certificates-glance": [
+  1200,
+  854
+ ],
+ "free-data-analytics-courses-with-certificates-cover": [
+  1200,
+  630
+ ],
+ "free-data-analytics-courses-with-certificates-glance": [
+  1200,
+  854
+ ],
+ "free-google-courses-with-certificates-cover": [
+  1200,
+  630
+ ],
+ "free-google-courses-with-certificates-glance": [
+  1200,
+  882
+ ],
+ "free-harvard-courses-with-certificates-cover": [
+  1200,
+  630
+ ],
+ "free-harvard-courses-with-certificates-glance": [
+  1200,
+  882
+ ],
+ "free-microsoft-courses-with-certificates-cover": [
+  1200,
+  630
+ ],
+ "free-microsoft-courses-with-certificates-glance": [
+  1200,
+  825
+ ],
+ "free-python-courses-with-certificates-cover": [
+  1200,
+  630
+ ],
+ "free-python-courses-with-certificates-glance": [
+  1200,
+  1053
+ ],
+ "free-web-development-courses-with-certificates-cover": [
+  1200,
+  630
+ ],
+ "free-web-development-courses-with-certificates-glance": [
+  1200,
+  882
+ ],
+ "github-copilot-free-for-students-cover": [
+  1200,
+  630
+ ],
+ "github-copilot-free-for-students-glance": [
+  1200,
+  1025
+ ],
+ "google-it-support-certificate-vs-comptia-a-plus-cover": [
+  1200,
+  630
+ ],
+ "google-it-support-certificate-vs-comptia-a-plus-glance": [
+  1200,
+  882
+ ],
+ "how-to-get-coursera-courses-free-cover": [
+  1200,
+  630
+ ],
+ "how-to-get-coursera-courses-free-glance": [
+  1200,
+  854
+ ],
+ "how-to-get-cs50-certificate-cover": [
+  1200,
+  630
+ ],
+ "how-to-get-cs50-certificate-glance": [
+  1200,
+  1053
+ ],
+ "how-to-learn-python-fast-cover": [
+  1200,
+  630
+ ],
+ "how-to-learn-python-fast-glance": [
+  1200,
+  854
+ ],
+ "how-to-make-a-video-with-free-ai-tools-cover": [
+  1200,
+  630
+ ],
+ "how-to-make-a-video-with-free-ai-tools-glance": [
+  1200,
+  1053
+ ],
+ "how-to-use-ai-to-make-a-study-plan-cover": [
+  1200,
+  630
+ ],
+ "how-to-use-ai-to-make-a-study-plan-glance": [
+  1200,
+  911
+ ],
+ "how-to-use-notebooklm-for-studying-cover": [
+  1200,
+  630
+ ],
+ "how-to-use-notebooklm-for-studying-glance": [
+  1200,
+  854
+ ],
+ "ib-computer-science-new-syllabus-2027-cover": [
+  1200,
+  630
+ ],
+ "ib-computer-science-new-syllabus-2027-glance": [
+  1200,
+  825
+ ],
+ "igcse-computer-science-paper-2-pseudocode-guide-cover": [
+  1200,
+  630
+ ],
+ "igcse-computer-science-paper-2-pseudocode-guide-glance": [
+  1200,
+  882
+ ],
+ "is-isc2-cc-still-free-cover": [
+  1200,
+  630
+ ],
+ "is-isc2-cc-still-free-glance": [
+  1200,
+  882
+ ],
+ "prompt-writing-basics-cover": [
+  1200,
+  630
+ ],
+ "prompt-writing-basics-glance": [
+  1200,
+  1053
+ ],
+ "security-plus-sy0-801-vs-sy0-701-cover": [
+  1200,
+  630
+ ],
+ "security-plus-sy0-801-vs-sy0-701-glance": [
+  1200,
+  882
+ ],
+ "security-plus-vs-network-plus-cover": [
+  1200,
+  630
+ ],
+ "security-plus-vs-network-plus-glance": [
+  1200,
+  911
+ ],
+ "ucas-tariff-points-explained-cover": [
+  1200,
+  630
+ ],
+ "ucas-tariff-points-explained-glance": [
+  1200,
+  854
+ ],
+ "which-it-certification-first-cover": [
+  1200,
+  630
+ ],
+ "which-it-certification-first-glance": [
+  1200,
+  1053
+ ]
+}

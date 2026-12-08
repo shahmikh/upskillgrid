@@ -5,7 +5,7 @@
  "h1": "CompTIA A+ vs Network+: which should you take first?",
  "description": "CompTIA A+ vs Network+ compared: exams, pass marks, recommended experience and which jobs each leads to, plus the order most beginners should follow.",
  "published": "2026-11-09",
- "modified": "2026-11-11",
+ "modified": "2026-12-08",
  "read_min": 7,
  "card_summary": "A+ covers IT support, Network+ covers networks. Here is how they compare and which order makes sense for beginners.",
  "lead": "If you are new to IT, take CompTIA A+ first and Network+ second. A+ proves you can support computers, devices and users, which is what help desk jobs ask for. Network+ goes deeper into how networks are built and fixed, and CompTIA recommends having A+ and 9 to 12 months of hands-on experience before you take it. Network+ has no formal prerequisite, so if you already work in IT support or know networking well, you can go straight to it.",
@@ -101,5 +101,6 @@
    "href": "blog-how-to-use-ai-to-make-a-study-plan",
    "title": "How to use AI to make a study plan"
   }
- ]
+ ],
+ "tutor_tip": "Use the official exam objectives as your checklist. Tick off each objective only when you can explain it out loud without notes."
 }

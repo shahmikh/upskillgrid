@@ -107,5 +107,6 @@
    "title": "More how-to guides"
   }
  ],
- "pin": 1
+ "pin": 1,
+ "tutor_tip": "Make cards for things that need recall, like definitions, keywords and complexity facts. Do not try to learn full algorithms from cards; practice writing those out instead."
 }

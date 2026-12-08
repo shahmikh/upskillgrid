@@ -17,15 +17,15 @@
 <meta property="og:title" content="Prompt Writing Basics: 6 Patterns That Work in Any AI">
 <meta property="og:description" content="Six prompt patterns recommended by OpenAI, Google and Anthropic that work in ChatGPT, Gemini and Claude, with copy-and-paste examples for students.">
 <meta property="og:url" content="https://upskillgrid.com/blog-prompt-writing-basics">
-<meta property="og:image" content="https://upskillgrid.com/og-image.png">
+<meta property="og:image" content="https://upskillgrid.com/img/prompt-writing-basics-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Prompt Writing Basics: 6 Patterns That Work in Any AI">
 <meta name="twitter:description" content="Six prompt patterns recommended by OpenAI, Google and Anthropic that work in ChatGPT, Gemini and Claude, with copy-and-paste examples for students.">
-<meta name="twitter:image" content="https://upskillgrid.com/og-image.png">
+<meta name="twitter:image" content="https://upskillgrid.com/img/prompt-writing-basics-cover.jpg">
 <meta name="google-adsense-account" content="ca-pub-3418475253510402">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3418475253510402" crossorigin="anonymous"></script>
 <meta property="article:published_time" content="2026-11-07">
-<meta property="article:modified_time" content="2026-11-11">
+<meta property="article:modified_time" content="2026-12-08">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -69,10 +69,10 @@
       "headline": "Prompt Writing Basics: 6 Patterns That Work in Any AI",
       "description": "Six prompt patterns recommended by OpenAI, Google and Anthropic that work in ChatGPT, Gemini and Claude, with copy-and-paste examples for students.",
       "image": [
-        "https://upskillgrid.com/og-image.png"
+        "https://upskillgrid.com/img/prompt-writing-basics-cover.jpg"
       ],
       "datePublished": "2026-11-07",
-      "dateModified": "2026-11-11",
+      "dateModified": "2026-12-08",
       "author": {
         "@id": "https://upskillgrid.com/about#person"
       },
@@ -165,11 +165,12 @@
     <p class="crumbs"><a href="/">Home</a> / <a href="blog#how-to">How-To Guides</a></p>
     <p class="eyebrow">How-To Guides · 7 min read</p>
     <h1>Prompt writing basics: 6 patterns that work in any AI chatbot</h1>
-    <p class="post-byline">By <a href="about">Syed Shahmikh Ali</a> · Published 7 November 2026 · Updated 11 November 2026</p>
+    <p class="post-byline">By <a href="about">Syed Shahmikh Ali</a> · Published 7 November 2026 · Updated 8 December 2026</p>
   </div>
 </section>
 <article class="container">
   <div class="prose">
+    <figure class="post-cover"><img src="img/prompt-writing-basics-cover.webp" alt="Cover image for the guide: Prompt writing basics: 6 patterns that work in any AI chatbot" width="1200" height="630" class="cover" fetchpriority="high" decoding="async"></figure>
     <p class="post-lead">The six prompt patterns that work in almost any AI chatbot are: be specific about the task and your situation, give the AI a role, show an example of the answer you want, state the format and length, paste the reference text you want it to use, and ask it to work step by step. OpenAI, Google and Anthropic all recommend versions of these in their official prompting guides. Each pattern below has a copy-and-paste example.</p>
     <div class="takeaways"><h2>Key takeaways</h2><ul><li>Most weak answers come from vague prompts. Say who you are, what you need and what a good answer looks like.</li><li>Examples are one of the most reliable ways to control format and tone. Google recommends including them in prompts, and Anthropic suggests 3 to 5.</li><li>Pasting your own notes or syllabus and telling the AI to answer only from them cuts down invented answers.</li><li>For maths, coding and multi-step questions, ask the AI to show its working step by step.</li><li>Do not add pressure or flattery. Google's own checklist says to remove it from prompts.</li></ul></div>
     <nav class="toc" aria-label="Contents"><p class="toc-title">In this guide</p><ol><li><a href="#be-specific">1. Why should your prompt be specific?</a></li><li><a href="#give-a-role">2. Does giving the AI a role help?</a></li><li><a href="#show-examples">3. Why should you show the AI an example?</a></li><li><a href="#format">4. How do you control the format and length?</a></li><li><a href="#reference-text">5. How do you stop AI from making things up?</a></li><li><a href="#step-by-step">6. When should you ask the AI to think step by step?</a></li><li><a href="#template">What is a good prompt template to copy?</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
@@ -179,12 +180,16 @@
 Explain recursion in under 200 words, using a factorial example in Python.
 Then give me 3 short practice questions, without the answers.</code></pre><p>The second one says who you are, what you already know, how long the answer should be and what you want next. It gets you an answer pitched at your level and practice questions to test yourself.</p>
 
+    <aside class="tutor-tip"><p class="tutor-tip-h"><img src="headshot.jpg" alt="" width="40" height="40" loading="lazy">Tutor's tip from Shahmikh</p><p>Give the AI your level and your goal in the first line, for example the course and the exam you are preparing for. The answers become much more useful straight away.</p></aside>
+
     <h2 id="give-a-role">2. Does giving the AI a role help?</h2>
     <p>Yes, a role tells the AI what kind of expert to be and what tone to use. Google Cloud's <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/prompts/prompt-design-strategies" rel="noopener">prompt design guide</a> lists the persona as a standard part of a prompt, with the example "You are a math tutor here to help students with their math homework."</p><p>Roles work best when you also say what the role should do. This one is useful before any exam:</p><pre><code>Act as an IB Computer Science examiner.
 Mark my answer below out of 4, show which marking points I earned and which I missed, then tell me one change that would gain the missing mark.
 
 Question: [paste]
 My answer: [paste]</code></pre>
+
+    <figure class="post-figure"><img src="img/prompt-writing-basics-glance.webp" alt="At a glance: Most weak answers come from vague prompts. Say who you are, what you need and what a good answer looks like.; Examples are one of the most reliable ways to control format and tone. Google recommends including them in prompts, and Anthropic suggests 3 to 5.; Pasting your own notes or syllabus and telling the AI to answer only from them cuts down invented answers.; For maths, coding and multi-step questions, ask the AI to show its working step by step.; Do not add pressure or flattery. Google&#x27;s own checklist says to remove it from prompts." width="1200" height="1053" class="glance" loading="lazy" decoding="async"><figcaption>The key points of this guide in one image.</figcaption></figure>
 
     <h2 id="show-examples">3. Why should you show the AI an example?</h2>
     <p>Showing one or two examples of the answer you want is often stronger than describing it. These are called few-shot prompts. Google's guide recommends always including few-shot examples and says prompts without them are likely to be less effective. Anthropic's guide to <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/multishot-prompting" rel="noopener">using examples</a> suggests 3 to 5 relevant, varied examples for best results.</p><pre><code>Turn my notes into flashcards in this format.

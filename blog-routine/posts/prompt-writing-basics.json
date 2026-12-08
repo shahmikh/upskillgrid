@@ -5,7 +5,7 @@
  "h1": "Prompt writing basics: 6 patterns that work in any AI chatbot",
  "description": "Six prompt patterns recommended by OpenAI, Google and Anthropic that work in ChatGPT, Gemini and Claude, with copy-and-paste examples for students.",
  "published": "2026-11-07",
- "modified": "2026-11-11",
+ "modified": "2026-12-08",
  "read_min": 7,
  "card_summary": "Six prompt patterns that OpenAI, Google and Anthropic all recommend, with copy-and-paste examples you can use in any chatbot.",
  "lead": "The six prompt patterns that work in almost any AI chatbot are: be specific about the task and your situation, give the AI a role, show an example of the answer you want, state the format and length, paste the reference text you want it to use, and ask it to work step by step. OpenAI, Google and Anthropic all recommend versions of these in their official prompting guides. Each pattern below has a copy-and-paste example.",
@@ -106,5 +106,6 @@
    "href": "tools",
    "title": "Free tools for students"
   }
- ]
+ ],
+ "tutor_tip": "Give the AI your level and your goal in the first line, for example the course and the exam you are preparing for. The answers become much more useful straight away."
 }

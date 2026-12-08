@@ -5,7 +5,7 @@
  "h1": "How to use AI to make a study plan you will actually follow",
  "description": "Use any AI chatbot to build a study plan based on spaced practice and self-testing. Includes a copy-and-paste prompt, a weekly review prompt and an example.",
  "published": "2026-11-04",
- "modified": "2026-11-11",
+ "modified": "2026-12-08",
  "read_min": 7,
  "card_summary": "A copy-and-paste prompt that turns any AI chatbot into a study planner, built on the two study methods research rates highest.",
  "lead": "To make a study plan with AI, give the chatbot your exam date, your full topic list, your weakest topics and the hours you really have, then ask it to spread each topic over several short sessions that start with self-testing. Turn each session into an if-then plan (\"If it is 5 pm on Monday, then I do 40 minutes of trace tables at my desk\") and ask the AI to rebuild the plan every week from what actually happened. The copy-and-paste prompts are below.",
@@ -92,5 +92,6 @@
    "href": "tools",
    "title": "Free tools for students"
   }
- ]
+ ],
+ "tutor_tip": "Ask the AI to build the plan, then cut it down. Most AI study plans are too full. A plan you can actually keep for four weeks beats a perfect plan you drop after three days."
 }

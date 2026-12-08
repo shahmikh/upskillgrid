@@ -5,7 +5,7 @@
  "h1": "5 free Python courses where the certificate is also free",
  "description": "Five free Python courses where the certificate is free too: Harvard CS50P, freeCodeCamp, University of Helsinki, Kaggle and Cisco. What each takes to finish.",
  "published": "2026-11-07",
- "modified": "2026-11-11",
+ "modified": "2026-12-08",
  "read_min": 8,
  "card_summary": "Many Python courses are free to watch but charge for the certificate. These five give you the certificate for free too.",
  "lead": "The five best Python courses where both the course and the certificate are free are Harvard's CS50P, freeCodeCamp's Python Certification, the University of Helsinki Python MOOC, Kaggle's Python course and Cisco's Python Essentials 1. Many other \"free\" Python courses only let you watch for free and then charge for the certificate. Below is what each of these five takes to finish and which one suits your goal.",
@@ -106,5 +106,6 @@
    "href": "tools",
    "title": "Free tools for students"
   }
- ]
+ ],
+ "tutor_tip": "Pick one course and finish it before starting another. A certificate matters less than a small project you can show, so build something simple with what you learn as you go."
 }
