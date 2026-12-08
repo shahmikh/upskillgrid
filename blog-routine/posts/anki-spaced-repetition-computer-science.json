@@ -1,0 +1,111 @@
+{
+ "slug": "anki-spaced-repetition-computer-science",
+ "category": "how-to",
+ "title": "How to Use Anki for Computer Science Revision",
+ "h1": "How to Use Spaced Repetition (Anki) for Computer Science Revision",
+ "description": "Use Anki spaced repetition for computer science revision: which topics belong on flashcards, card templates for code and definitions, and settings to use.",
+ "published": "2026-12-08",
+ "modified": "2026-12-08",
+ "read_min": 8,
+ "card_summary": "Which computer science topics belong in Anki, how to write cards for code, and the settings to change before exam season.",
+ "lead": "Anki works well for computer science revision if you use it for the facts you must recall exactly, such as definitions, keywords, binary rules and the output of short code snippets, and keep problem solving for past papers. Install the free desktop app, make one deck per course, write small cards that test one idea each, and review every day so the scheduler can space your reviews for you.",
+ "takeaways": [
+  "Spaced repetition is distributed practice plus self-testing, the two techniques rated most effective in a major review of study methods.",
+  "Anki is free on computers and Android, and the official iPhone app, AnkiMobile, is paid.",
+  "Put definitions, syntax, trace outputs and comparison facts on cards; practise algorithms and long answers with past papers.",
+  "Turn on FSRS in the deck options and keep desired retention near the default 90% unless your exam is close.",
+  "One idea per card, written in your exam board's wording, beats long cards copied from notes."
+ ],
+ "sections": [
+  {
+   "id": "why",
+   "h2": "Why does spaced repetition work for computer science?",
+   "html": "<p>Spaced repetition works because it combines two habits that research supports: testing yourself and spreading study over several days. In a widely cited review of common study techniques, <a href=\"https://www.aft.org/ae/fall2013/dunlosky\" rel=\"noopener\">John Dunlosky and colleagues rated practice testing and distributed practice as the most effective</a>, while rereading and highlighting were rated less useful.</p><p>Computer science exams reward exact recall more than students expect. A one-mark question on what a compiler does, or on the difference between RAM and ROM, is lost if the definition is vague. Anki handles that part, so your study time can go to the problems that need thinking.</p>"
+  },
+  {
+   "id": "what",
+   "h2": "Which computer science topics should go into Anki?",
+   "html": "<p>Use Anki for anything with one correct answer you can check in a few seconds, and leave multi-step problems to practice papers. This split is my own rule of thumb from teaching IGCSE, A Level, IB and AP Computer Science.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Good for Anki</th><th>Better as practice</th></tr></thead><tbody><tr><td>Key definitions (protocol, abstraction, encapsulation)</td><td>Writing a full algorithm from a scenario</td></tr><tr><td>Number system rules and units (bits, bytes, kibibytes)</td><td>Long binary and hexadecimal conversions</td></tr><tr><td>Logic gate truth tables</td><td>Simplifying a whole logic circuit</td></tr><tr><td>Output of a 3 to 5 line code snippet</td><td>Completing a full trace table</td></tr><tr><td>Big O of named algorithms (binary search, bubble sort)</td><td>Explaining why one algorithm suits a dataset</td></tr><tr><td>Syntax you keep forgetting (Python slicing, Java array declarations)</td><td>Debugging a full program</td></tr><tr><td>Pros and cons lists (star vs mesh topology)</td><td>Six-mark evaluate questions</td></tr></tbody></table></div><p>The right column still benefits from spacing. Revisit those question types every week or two rather than cramming them in one weekend. For pseudocode-heavy papers, see the <a href=\"blog-igcse-computer-science-paper-2-pseudocode-guide\">IGCSE Paper 2 pseudocode guide</a>.</p>"
+  },
+  {
+   "id": "setup",
+   "h2": "How do you set up Anki for a computer science course?",
+   "html": "<p>Download the free desktop version, create one deck for your course, and add cards as you finish each topic in class. The <a href=\"https://apps.ankiweb.net/\" rel=\"noopener\">official Anki site</a> says the computer version is free for Windows, macOS and Linux, AnkiDroid for Android is free, AnkiMobile is the official iPhone app whose purchases fund development, and the free AnkiWeb service syncs cards between devices.</p><ol><li>Install Anki on your computer and create a free AnkiWeb account so your phone and laptop stay in sync.</li><li>Create one deck per course, for example 'AS Computer Science'. Use tags such as <code>networks</code> or <code>data-representation</code> instead of dozens of small decks, so you can still filter by topic.</li><li>Open the deck options and, in the FSRS section at the bottom, turn FSRS on.</li><li>Add cards the same day you learn a topic, while the lesson is fresh. Ten good cards beat fifty rushed ones.</li><li>Review once a day. Missing a few days is fine, but a daily habit keeps the review pile small.</li></ol>"
+  },
+  {
+   "id": "cards",
+   "h2": "How do you write good flashcards for code and definitions?",
+   "html": "<p>Write each card so it tests one idea and has one short answer. Anki's built-in note types cover most needs, according to <a href=\"https://docs.ankiweb.net/manual/editing\" rel=\"noopener\">the Anki manual's editing section</a>:</p><ul><li><strong>Basic:</strong> a question and an answer. Use it for definitions: 'What does a DNS server do?'</li><li><strong>Basic (type in the answer):</strong> you type the answer and Anki shows the differences. Good for syntax, where one missing bracket matters.</li><li><strong>Cloze:</strong> hide part of a sentence or code with <code>{{c1::...}}</code>. For example, <code>for i in range({{c1::5}}):</code> after a line asking how to loop five times. Different numbers (c1, c2) make separate cards; the same number hides both parts on one card.</li><li><strong>Image occlusion:</strong> hide labels on a diagram, such as the parts of a CPU or the layers of the TCP/IP model.</li></ul><p>For code, open the HTML editor (the <code>&lt;/&gt;</code> button) and wrap snippets in <code>&lt;pre&gt;</code> tags so the indentation survives. The editor also has buttons for MathJax and LaTeX, which helps with Boolean algebra.</p><p>Three habits keep cards useful:</p><ul><li><strong>Use the mark scheme's words.</strong> If the exam board says 'a set of rules', put that phrase on the card.</li><li><strong>Ask for output, not explanation.</strong> 'What does this print?' with a short snippet is quick to check. 'Explain recursion' is not.</li><li><strong>Split lists.</strong> Instead of 'Give four features of RISC', make four cards or a cloze with c1 to c4.</li></ul>"
+  },
+  {
+   "id": "settings",
+   "h2": "Which Anki settings should you change?",
+   "html": "<p>Turn on FSRS and leave desired retention at 90% for most of the year. Anki's FAQ says that <a href=\"https://docs.ankiweb.net/faqs/what-spaced-repetition-algorithm\" rel=\"noopener\">with FSRS, users have to do fewer reviews than with the default algorithm to reach the same retention</a>, and that FSRS handles cards reviewed late much better, which matters when you miss a few days.</p><p>Desired retention is how likely you are to remember a card when it comes up. The <a href=\"https://docs.ankiweb.net/deck-options.html?highlight=fsrs\" rel=\"noopener\">deck options manual</a> sets the default at 90% and warns that higher retention means shorter intervals and more reviews, with the workload rising quickly above 90% and becoming overwhelming above 97%. In the final weeks before an exam, a small rise, for example to 92% or 93%, is a reasonable trade if you have the time. Those figures are an example, not an official recommendation.</p><p>Keep new cards per day low enough that reviews stay manageable. Each new card brings several reviews over the following weeks, so adding a large batch at once creates a heavy pile later.</p>"
+  },
+  {
+   "id": "plan",
+   "h2": "What does a weekly Anki revision plan look like?",
+   "html": "<p>A simple plan is a short daily review plus one longer weekly session of past paper questions. Here is an example week for a student with exams about three months away:</p><ul><li><strong>Every day (10 to 20 minutes):</strong> clear all due Anki reviews first, then add cards from that day's lesson.</li><li><strong>Twice a week (30 minutes):</strong> one past paper section, such as a trace table or an algorithm question, marked against the mark scheme.</li><li><strong>Weekly (10 minutes):</strong> turn every mark you lost into one or two new cards.</li></ul><p>That last step links the two halves. Past papers show what you forget, and Anki makes sure you do not forget it again. To fit this around other subjects, build a timetable with <a href=\"blog-how-to-use-ai-to-make-a-study-plan\">an AI study plan</a>, and if you are still learning to code, pair Anki with <a href=\"blog-how-to-learn-python-fast\">the fastest way to learn Python</a>.</p>"
+  },
+  {
+   "id": "mistakes",
+   "h2": "What mistakes make Anki less useful?",
+   "html": "<ul><li><strong>Downloading a huge shared deck.</strong> Other people's cards rarely match your syllabus or wording. Use them as ideas, but write your own.</li><li><strong>Memorizing answers to coding questions.</strong> Knowing the shape of a bubble sort is not the same as writing one under exam conditions. Practise writing code by hand.</li><li><strong>Pressing Good when you guessed.</strong> Be honest. Marking a card wrong only means you see it sooner.</li><li><strong>Starting a month before the exam.</strong> Spacing needs weeks. Start when the course starts, or as soon as you read this.</li></ul><p>If you also use AI for revision, <a href=\"blog-how-to-use-notebooklm-for-studying\">NotebookLM</a> can draft flashcards from your notes. Check and rewrite them before adding them to Anki.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is Anki free?",
+   "a": "The desktop app for Windows, macOS and Linux is free, as are AnkiDroid for Android and AnkiWeb sync. AnkiMobile, the official iPhone app, is paid, and those purchases fund Anki's development."
+  },
+  {
+   "q": "Can Anki help with programming, not just theory?",
+   "a": "Partly. It helps you remember syntax, keywords and what short snippets output, but you still need to write and debug real programs to get better at coding."
+  },
+  {
+   "q": "What desired retention should I use in Anki?",
+   "a": "The Anki manual sets the default at 90%, which balances retention and workload. Going higher means many more reviews, and the manual warns that above 97% the workload can be overwhelming."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Strengthening the Student Toolbox, John Dunlosky, American Educator",
+   "url": "https://www.aft.org/ae/fall2013/dunlosky"
+  },
+  {
+   "title": "Anki official site",
+   "url": "https://apps.ankiweb.net/"
+  },
+  {
+   "title": "Editing and cloze deletion, Anki Manual",
+   "url": "https://docs.ankiweb.net/manual/editing"
+  },
+  {
+   "title": "Deck options and FSRS, Anki Manual",
+   "url": "https://docs.ankiweb.net/deck-options.html?highlight=fsrs"
+  },
+  {
+   "title": "What spaced repetition algorithm does Anki use?, Anki FAQ",
+   "url": "https://docs.ankiweb.net/faqs/what-spaced-repetition-algorithm"
+  }
+ ],
+ "related": [
+  {
+   "href": "blog-how-to-use-notebooklm-for-studying",
+   "title": "How to use NotebookLM for studying"
+  },
+  {
+   "href": "blog-how-to-use-ai-to-make-a-study-plan",
+   "title": "How to use AI to make a study plan"
+  },
+  {
+   "href": "blog-igcse-computer-science-paper-2-pseudocode-guide",
+   "title": "IGCSE Computer Science Paper 2 pseudocode guide"
+  },
+  {
+   "href": "blog#how-to",
+   "title": "More how-to guides"
+  }
+ ],
+ "pin": 1
+}
