@@ -2,12 +2,12 @@
 
 ## Backlog (AI tools, how-tos, free courses, career skills)
 - Which Google certification courses are actually free (free-courses) [Search Console demand] [passed over 2026-11-24: overlaps free-google-courses-with-certificates; consider refreshing that post for this query instead]
-- How to write a computer science personal statement for UCAS (how-to)
 - Free SQL courses with certificates (free-courses)
 - Free cloud computing courses with certificates: AWS Skill Builder vs Microsoft Learn (free-courses)
 - Google Cybersecurity Certificate vs CompTIA Security+ (career-skills)
 
 ## Published
+- 2026-12-11 computer-science-personal-statement-ucas (how-to) [linked from ucas-tariff-points-explained; three-question format since 2026 entry, re-check each September when UCAS opens]
 - 2026-12-08 anki-spaced-repetition-computer-science (how-to) [linked from how-to-use-notebooklm-for-studying; FSRS/desired retention guidance from Anki manual, re-check yearly]
 - 2026-12-01 github-copilot-free-for-students (ai-tools) [Student plan changed Mar/Jun 2026 (auto models only, 200 AI Credits); re-check quarterly]
 - 2026-11-27 free-ai-image-tools-usage-limits (ai-tools) [no vendor publishes a free image count; post covers reset patterns from official pages; re-check quarterly]

@@ -1,0 +1,121 @@
+{
+ "slug": "computer-science-personal-statement-ucas",
+ "category": "how-to",
+ "title": "How to Write a Computer Science Personal Statement (UCAS)",
+ "h1": "How to Write a Computer Science Personal Statement for UCAS",
+ "description": "Write a computer science personal statement for the new UCAS three-question format: what to put in each answer, a character plan, and phrases to avoid.",
+ "published": "2026-12-11",
+ "modified": "2026-12-11",
+ "read_min": 8,
+ "pin": 1,
+ "card_summary": "What to write in each of the three UCAS questions for computer science, with a character plan, evidence ideas and phrases tutors dislike.",
+ "lead": "A strong computer science personal statement answers the three UCAS questions with specific evidence: one real reason you want to study the subject, what your maths and computing studies taught you, and what you built, read or entered outside class and what you learned from it. You have 4,000 characters in total, at least 350 per answer, so every sentence should show something you did and why it matters for a computing degree.",
+ "takeaways": [
+  "Since 2026 entry, the UCAS personal statement is three questions sharing one 4,000 character limit, with at least 350 characters per answer.",
+  "Computer science tutors want evidence of thinking, such as a program you wrote and what it taught you, not a list of languages.",
+  "Spend most of your characters on the first two questions, because academic interest matters most for computing courses.",
+  "Use the pattern claim, evidence, reflection in every paragraph so each sentence earns its place.",
+  "AI tools can help you plan and check, but pasting AI text is risky: UCAS checks statements for similarity."
+ ],
+ "sections": [
+  {
+   "id": "format",
+   "h2": "What is the new UCAS personal statement format?",
+   "html": "<p>The personal statement is now three separate questions instead of one long essay. UCAS <a href=\"https://www.ucas.com/corporate/news-and-key-documents/news/new-personal-statement-to-help-level-the-playing-field-for-disadvantaged-students\" rel=\"noopener\">announced the change in July 2024</a> and introduced it in September 2025 for students applying for 2026 entry, so anyone applying now for 2027 entry uses the same format.</p><ol><li>Why do you want to study this course or subject?</li><li>How have your qualifications and studies helped you to prepare for this course or subject?</li><li>What else have you done to prepare outside of education, and why are these experiences useful?</li></ol><p>According to <a href=\"https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement\" rel=\"noopener\">UCAS's guide to writing your statement</a>, the total is still 4,000 characters including spaces, each answer needs at least 350 characters, and you can split the rest however you like. Admissions staff read the three answers as one statement, so do not repeat yourself. The <a href=\"https://www.dundee.ac.uk/stories/new-ucas-personal-statement-format-2026-entry\" rel=\"noopener\">University of Dundee</a> adds that question 2 is not the place to list your grades, because the form already has a qualifications section.</p>"
+  },
+  {
+   "id": "what-tutors-want",
+   "h2": "What do computer science admissions tutors look for?",
+   "html": "<p>They look for genuine, specific interest in computing and the mathematical thinking behind it, shown through things you chose to do. The <a href=\"https://cs.ox.ac.uk/admissions/undergraduate/how_to_apply/personal-statement.html\" rel=\"noopener\">University of Oxford's Department of Computer Science</a> says it is not looking for any specific computing knowledge and has no checklist of things you must have done. It asks for statements that are personal, concrete and specific, and suggests highlights from maths, science or computer science plus super-curricular activities such as summer schools, competitions, background reading or programming.</p><p>Oxford also says extracurricular activities are not part of its selection criteria, and that an unrelated achievement, like climbing a mountain, will not make you a better computer scientist. Other universities may value wider activities more, and every university you apply to reads the same statement, so a short mention of a responsibility or job is fine. Keep the weight on computing and maths.</p>"
+  },
+  {
+   "id": "split",
+   "h2": "How should you split 4,000 characters across the three questions?",
+   "html": "<p>Give the most space to the questions that show academic interest, and keep question 3 tight unless you have a strong project to describe. UCAS does not set a split. Here is one example plan, not an official rule:</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Question</th><th>Example length</th><th>What it must prove</th></tr></thead><tbody><tr><td>1. Why this subject</td><td>About 1,000 characters</td><td>A specific reason you want to study computing, linked to an idea or problem</td></tr><tr><td>2. Qualifications and studies</td><td>About 1,600 characters</td><td>What maths and computing lessons taught you and how you went further</td></tr><tr><td>3. Outside education</td><td>About 1,400 characters</td><td>Projects, reading, competitions or work, and what each taught you</td></tr></tbody></table></div><p>If your best evidence is a large project you built at home, move characters into question 3. If you have done little outside school, a longer question 2 that shows how you pushed beyond the syllabus is better than padding question 3.</p>"
+  },
+  {
+   "id": "q1",
+   "h2": "What should you write for question 1, why computer science?",
+   "html": "<p>Name one specific idea, problem or moment that made you want to study computing, then show you have looked into it further. Avoid opening with a story about getting your first computer. Oxford's <a href=\"https://www.cs.ox.ac.uk/admissions/undergraduate/how_to_apply/phrases_to_avoid.html\" rel=\"noopener\">list of phrases to avoid</a> includes \"Computers have intrigued me from an early age\" and \"Computers are increasingly important in the modern world\", because almost every applicant could write them.</p><p>Compare a weak and a stronger opening. Both are invented examples to show the shape, not real student statements:</p><ul><li><strong>Weak:</strong> \"I have always been fascinated by technology and want to work with computers.\"</li><li><strong>Stronger:</strong> \"My first Python program found duplicate names by comparing every pair in a list of 10,000, and it took far too long. Sorting the list first made it almost instant, and learning why is what made me want to study algorithms properly.\"</li></ul><p>The stronger version makes a claim, gives evidence and shows reflection. If you are interested in AI, say what in particular, such as how a model is trained or why it fails on some inputs. Oxford warns that \"I am fascinated by Artificial Intelligence\" on its own tells tutors nothing, and that they may ask about recent advances at interview.</p>"
+  },
+  {
+   "id": "q2",
+   "h2": "What should you write for question 2, qualifications and studies?",
+   "html": "<p>Show what your subjects taught you and how they connect to computer science, rather than listing what you take. Maths matters most for most computing degrees, so pick a topic and link it, for example how proof by induction helped you understand recursion, or how matrices appear in computer graphics.</p><p>Good evidence for this question includes:</p><ul><li><strong>A coursework project:</strong> the A Level NEA, IB internal assessment or AP Create performance task. Say what problem you solved and one design decision you would change.</li><li><strong>A syllabus topic you took further:</strong> for example, reading beyond the binary search tree in your textbook to learn how balanced trees work.</li><li><strong>Further Maths or competitive maths:</strong> name the topic that interested you, not just the qualification.</li><li><strong>Online courses:</strong> a structured course like <a href=\"blog-how-to-get-cs50-certificate\">CS50</a> counts if you say what you built in it.</li></ul><p>If you take AP courses, our guide to <a href=\"blog-ap-computer-science-a-vs-principles\">AP Computer Science A vs Principles</a> explains what each one covers, which helps you describe it accurately.</p>"
+  },
+  {
+   "id": "q3",
+   "h2": "What should you write for question 3, outside education?",
+   "html": "<p>Describe two or three things you did on your own and, for each, what you learned that a computing degree needs. The \"why are these experiences useful\" part of the question is where most marks are lost, so never stop at what you did.</p><ul><li><strong>Personal projects:</strong> a game, a bot, a website with a backend or a tool for a club. Oxford notes that writing web pages in HTML is not the same as programming, so focus on the logic you wrote.</li><li><strong>Competitions:</strong> olympiads, coding challenges or hackathons. A problem you could not solve, and what you learned trying, is as useful as a result.</li><li><strong>Reading:</strong> one book or article, with the idea you took from it and whether you agreed.</li><li><strong>Work or responsibility:</strong> a part-time job or helping run a club shows time management. Keep it to a sentence or two unless it involved computing.</li></ul><p>Do not list languages. Oxford calls a list such as \"Visual Basic, C, C++, Java and Perl\" something it does not value, and says claiming to know a whole language invites hard interview questions. Describe what you made with one language instead.</p>"
+  },
+  {
+   "id": "ai",
+   "h2": "Can you use AI to write your computer science personal statement?",
+   "html": "<p>You can use AI to plan and check, but not to write the final text. <a href=\"https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/a-guide-to-using-ai-and-chatgpt-with-your-personal-statement\" rel=\"noopener\">UCAS's AI guidance</a> says tools can help you make a start, structure your ideas and check your work, while copying AI text into your statement could be considered cheating. You must declare that the statement has not been copied or provided from another source, including AI software, and the UCAS Verification Team checks for patterns of similarity between statements.</p><p>A safe workflow is to write your own rough draft, then ask a chatbot which sentences are vague or which claims lack evidence, and rewrite them yourself. Our <a href=\"blog-prompt-writing-basics\">prompt writing basics</a> can help you ask better feedback questions, and <a href=\"blog-do-ai-detectors-work\">our look at AI detectors</a> explains what detection tools can and cannot tell.</p>"
+  },
+  {
+   "id": "checklist",
+   "h2": "What checklist should you use before submitting?",
+   "html": "<ol><li>Each answer has at least 350 characters, and the total is under 4,000 including spaces.</li><li>Question 1 names a specific idea or problem, not a general love of technology.</li><li>Every activity is followed by what you learned from it.</li><li>No list of programming languages and no grades repeated from the qualifications section.</li><li>No sentence from Oxford's phrases to avoid list, or anything close to it.</li><li>Everything you mention is true and you could talk about it for five minutes at interview.</li><li>A teacher or other trusted person has read it, and you have proofread it yourself, not just with spellcheck.</li></ol><p>If you are also checking entry requirements, our <a href=\"blog-ucas-tariff-points-explained\">UCAS tariff points guide</a> explains how offers in points and grades differ.</p>"
+  }
+ ],
+ "tutor_tip": "Before you write, make a list of every program or project you have built and write one line for each on what went wrong and how you fixed it. Those lines are usually the best sentences in a computer science statement.",
+ "faq": [
+  {
+   "q": "How long is the UCAS personal statement for computer science?",
+   "a": "It is 4,000 characters in total, including spaces, shared across three questions. Each answer must be at least 350 characters, and you choose how to split the rest."
+  },
+  {
+   "q": "Do I need programming experience to apply for computer science?",
+   "a": "Not always. Oxford's computer science department says it is not looking for any specific computing knowledge, but you do need to show genuine interest, and many applicants show it through programming they chose to do."
+  },
+  {
+   "q": "Should I mention extracurricular activities in a computer science statement?",
+   "a": "Briefly, if they show useful skills such as time management, but keep the focus on computing and maths. Oxford says extracurricular activities are not part of its selection criteria."
+  }
+ ],
+ "sources": [
+  {
+   "title": "How to write your personal statement, UCAS",
+   "url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement"
+  },
+  {
+   "title": "New personal statement announcement, UCAS",
+   "url": "https://www.ucas.com/corporate/news-and-key-documents/news/new-personal-statement-to-help-level-the-playing-field-for-disadvantaged-students"
+  },
+  {
+   "title": "A guide to using AI and ChatGPT with your personal statement, UCAS",
+   "url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/a-guide-to-using-ai-and-chatgpt-with-your-personal-statement"
+  },
+  {
+   "title": "Personal statement advice, University of Oxford Department of Computer Science",
+   "url": "https://cs.ox.ac.uk/admissions/undergraduate/how_to_apply/personal-statement.html"
+  },
+  {
+   "title": "Phrases to avoid, University of Oxford Department of Computer Science",
+   "url": "https://www.cs.ox.ac.uk/admissions/undergraduate/how_to_apply/phrases_to_avoid.html"
+  },
+  {
+   "title": "New UCAS personal statement format, University of Dundee",
+   "url": "https://www.dundee.ac.uk/stories/new-ucas-personal-statement-format-2026-entry"
+  }
+ ],
+ "related": [
+  {
+   "href": "blog-ucas-tariff-points-explained",
+   "title": "UCAS tariff points explained"
+  },
+  {
+   "href": "blog-ap-computer-science-a-vs-principles",
+   "title": "AP Computer Science A vs Principles"
+  },
+  {
+   "href": "blog-how-to-get-cs50-certificate",
+   "title": "How to get the CS50 certificate"
+  },
+  {
+   "href": "blog#how-to",
+   "title": "More how-to guides"
+  }
+ ]
+}
