@@ -49,7 +49,7 @@
   {
    "id": "worth",
    "h2": "Is the CC still worth paying for?",
-   "html": "<p>When it was free, CC was an easy decision. At US$199 it competes with other options. Consider it if you want an ISC2 membership early, your employer or university recommends it, or you want a gentle first exam before Security+.</p><p>If your goal is a security job, Security+ is requested far more often in job adverts, so many students now save their money for that. Our <a href=\"blog-security-plus-vs-network-plus\">Security+ vs Network+</a> guide explains the path. If your budget is zero, start with courses that are still free: see our list of <a href=\"blog-free-cybersecurity-courses-with-certificates\">free cybersecurity courses with certificates</a>.</p>"
+   "html": "<p>When it was free, CC was an easy decision. At US$199 it competes with other options. Consider it if you want an ISC2 membership early, your employer or university recommends it, or you want a gentle first exam before Security+.</p><p>If your goal is a security job, Security+ is requested far more often in job adverts, so many students now save their money for that. Our <a href=\"blog-which-it-certification-first\">Security+ vs Network+</a> guide explains the path. If your budget is zero, start with courses that are still free: see our list of <a href=\"blog-free-cybersecurity-courses-with-certificates\">free cybersecurity courses with certificates</a>.</p>"
   }
  ],
  "faq": [
@@ -94,12 +94,8 @@
    "title": "Free cybersecurity courses with certificates"
   },
   {
-   "href": "blog-security-plus-vs-network-plus",
-   "title": "Security+ vs Network+"
-  },
-  {
    "href": "blog-which-it-certification-first",
-   "title": "Which IT certification should you get first?"
+   "title": "Which IT certification should you get first: A+, Network+, Security+ or CCNA"
   }
  ],
  "pin": 1,

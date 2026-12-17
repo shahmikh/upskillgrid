@@ -1,0 +1,98 @@
+{
+ "slug": "ucas-tariff-points-calculator",
+ "name": "UCAS Tariff Points Calculator",
+ "tagline": "Add up UCAS tariff points for A Levels, AS Levels and IB subjects.",
+ "group": "grades",
+ "icon_svg": "cap",
+ "tags": [
+  "UCAS",
+  "A Level",
+  "IB"
+ ],
+ "byline_role": "Computer Science tutor",
+ "title": "UCAS Tariff Points Calculator: A Level, AS and IB (Free)",
+ "h1": "UCAS tariff points calculator for A Level, AS and IB",
+ "description": "Free UCAS tariff points calculator. Add A Level, AS Level and IB Higher or Standard Level grades to get your total points, with each grade shown.",
+ "published": "2026-12-17",
+ "modified": "2026-12-17",
+ "read_min": 4,
+ "card_summary": "Add A Level, AS or IB subject grades to get your total UCAS tariff points.",
+ "lead": "Choose a qualification and grade for each subject and the calculator adds up your UCAS tariff points as you go. It covers A Levels, AS Levels and IB Higher and Standard Level subjects, using the values in UCAS's tariff tables.",
+ "takeaways": [
+  "An A Level A* is worth 56 points and an E is worth 16.",
+  "AAA totals 144 points; A*AB also totals 144.",
+  "IB Higher Level grades are worth twice Standard Level at the top: a 7 is 56 at HL and 28 at SL.",
+  "Many courses ask for specific grades, so check each course's entry requirements."
+ ],
+ "sections": [
+  {
+   "id": "how-points-work",
+   "h2": "How are UCAS tariff points calculated?",
+   "html": "<p>UCAS tariff points turn your qualifications and grades into one number, so universities can compare different qualifications. The <a href=\"https://www.ucas.com/applying/before-you-apply/what-and-where-to-study/entry-requirements/ucas-tariff-points\" rel=\"noopener\">UCAS tariff points page</a> explains that the value depends on the size of the qualification and the grade you achieve. Your total is the sum across your subjects, using the official <a href=\"https://www.ucas.com/media/205216/download\" rel=\"noopener\">tariff tables</a>.</p>"
+  },
+  {
+   "id": "a-level-points",
+   "h2": "What is each A Level grade worth?",
+   "html": "<table class=\"ucas-table\"><thead><tr><th>Grade</th><th>UCAS points</th></tr></thead><tbody><tr><td>A*</td><td>56</td></tr><tr><td>A</td><td>48</td></tr><tr><td>B</td><td>40</td></tr><tr><td>C</td><td>32</td></tr><tr><td>D</td><td>24</td></tr><tr><td>E</td><td>16</td></tr></tbody></table><p>A Level points run from 56 for an A* down to 16 for an E. Three A grades add up to 144, which is the figure people usually mean when they say AAA.</p>"
+  },
+  {
+   "id": "other-qualifications",
+   "h2": "How are IB subjects and other qualifications counted?",
+   "html": "<p>For the IB, UCAS counts each subject separately. A Higher Level 7 is 56 points, a 6 is 48, a 5 is 32, a 4 is 24 and a 3 is 12. Standard Level is worth half at those grades: 28, 24, 16, 12 and 6. Grades 1 and 2 earn no points. Do not convert your total out of 45; add up the subjects instead. BTECs use their own tables, and Pearson explains them on its <a href=\"https://qualifications.pearson.com/en/support/support-topics/understanding-our-qualifications/comparing-btec-to-other-qualifications/btec-ucas-points.html\" rel=\"noopener\">BTEC UCAS points page</a>, so add BTEC points yourself.</p>"
+  },
+  {
+   "id": "do-universities-use-points",
+   "h2": "Do universities always ask for points?",
+   "html": "<p>Not always. Many courses list specific grades, such as AAB, so points are a useful way to compare offers rather than a guarantee. <a href=\"https://university.which.co.uk/advice_articles/how-do-i-calculate-ucas-points-based-on-your-predicted-grades\">Which? University</a> shows how predicted grades turn into points. Check each course page for its exact entry requirements.</p>"
+  },
+  {
+   "id": "examples",
+   "h2": "What do common grade combinations add up to?",
+   "html": "<table><thead><tr><th>Grades</th><th>UCAS points</th></tr></thead><tbody><tr><td>A*A*A* at A Level</td><td>168</td></tr><tr><td>A*AA</td><td>152</td></tr><tr><td>AAA or A*AB</td><td>144</td></tr><tr><td>AAB</td><td>136</td></tr><tr><td>ABB</td><td>128</td></tr><tr><td>BBB</td><td>120</td></tr><tr><td>BBC</td><td>112</td></tr><tr><td>IB HL 7, 6, 6 and SL 6, 6, 5</td><td>216</td></tr></tbody></table><p>Notice that different grade sets can give the same total. A university that makes offers in grades, such as AAB, may not accept A*BB even though both total 136, so read the offer wording carefully. If you are unsure whether a points total meets an offer, email the admissions office before results day.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are UCAS tariff points?",
+   "a": "UCAS tariff points are a single number that turns your Level 3 grades into a score that universities can compare, whatever qualification you took."
+  },
+  {
+   "q": "How many UCAS points is AAA?",
+   "a": "AAA is 144 points, because an A is worth 48 points at A Level."
+  },
+  {
+   "q": "Does this calculator include IB or BTEC?",
+   "a": "Not yet. It covers A Levels only. For IB or BTEC, find the points in the official tables and add them to your total."
+  }
+ ],
+ "sources": [
+  {
+   "title": "UCAS: UCAS Tariff points",
+   "url": "https://www.ucas.com/applying/before-you-apply/what-and-where-to-study/entry-requirements/ucas-tariff-points"
+  },
+  {
+   "title": "UCAS tariff tables",
+   "url": "https://www.ucas.com/media/205216/download"
+  },
+  {
+   "title": "Pearson: BTEC UCAS points",
+   "url": "https://qualifications.pearson.com/en/support/support-topics/understanding-our-qualifications/comparing-btec-to-other-qualifications/btec-ucas-points.html"
+  }
+ ],
+ "related": [
+  {
+   "href": "blog-ucas-tariff-points-explained",
+   "title": "UCAS tariff points explained"
+  },
+  {
+   "href": "blog-ib-computer-science-new-syllabus-2027",
+   "title": "IB Computer Science new syllabus 2027"
+  },
+  {
+   "href": "tools",
+   "title": "All free tools on UpskillGrid"
+  }
+ ],
+ "widget": "ucascalc",
+ "script": "ucas-tariff-calculator.js"
+}

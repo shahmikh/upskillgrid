@@ -5,7 +5,7 @@
  "h1": "Which IT Certification Should You Get First: A+, Network+, Security+ or CCNA?",
  "description": "A+, Network+, Security+ or CCNA first? Compare what each covers, the experience recommended, and which to start with for help desk, networking or security.",
  "published": "2026-11-05",
- "modified": "2026-12-08",
+ "modified": "2026-12-17",
  "read_min": 9,
  "card_summary": "A simple way to choose your first IT certification based on the job you want, plus the CCNA change coming on February 3, 2027.",
  "lead": "If you are new to IT, start with CompTIA A+ if you want a help desk or IT support job, and with CCNA if you already know you want networking and can study hard for a few months. Security+ is usually not the best first step for a complete beginner, because CompTIA itself recommends Network+ and two years of IT experience before it. The right choice depends on the job you want, not on which certificate sounds most impressive.",
@@ -20,7 +20,7 @@
   {
    "id": "quick-answer",
    "h2": "Which IT certification should a complete beginner get first?",
-   "html": "<p>For most complete beginners, A+ is the safest first certification. CompTIA's <a href=\"https://www.comptia.org/certifications/a\" rel=\"noopener\">A+ page</a> says passing Core 1 and Core 2 prepares you for roles like IT support specialist and help desk technician, and builds the knowledge needed to go on to Network+ and Security+. It covers hardware, operating systems, basic networking, security and troubleshooting, which is the base everything else sits on.</p><figure class=\"post-figure post-shot\"><img src=\"img/which-it-certification-first-shot1.webp\" alt=\"CompTIA A+ V15 exam details including recommended experience\" width=\"1084\" height=\"518\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of CompTIA's A+ page, taken 17 December 2026. A+ recommends 12 months of hands-on IT support experience.</figcaption></figure>\n<p>The exception is when you already know what you want. If networking is your goal and you are ready for a harder exam, CCNA can be your first certification. Choose the certificate that matches a specific job, not the one with the most famous name.</p> <p>Studying with Cisco Networking Academy? See <a href=\"blog-cisco-it-essentials-vs-comptia-a-plus\">Cisco IT Essentials vs CompTIA A+</a> for how the course and the certification fit together.</p> <p>Choosing between the first two CompTIA certifications? Read <a href=\"blog-comptia-a-plus-vs-network-plus\">CompTIA A+ vs Network+</a>.</p> <p>Already past A+ and deciding what comes next? Read <a href=\"blog-security-plus-vs-network-plus\">Security+ vs Network+</a> to choose the right order.</p> <p>More comparisons: <a href=\"blog-ccna-vs-network-plus\">CCNA vs Network+</a>, <a href=\"blog-google-it-support-certificate-vs-comptia-a-plus\">Google IT Support Certificate vs CompTIA A+</a> and <a href=\"blog-az-900-vs-aws-cloud-practitioner\">AZ-900 vs AWS Cloud Practitioner</a>.</p>"
+   "html": "<p>For most complete beginners, A+ is the safest first certification. CompTIA's <a href=\"https://www.comptia.org/certifications/a\" rel=\"noopener\">A+ page</a> says passing Core 1 and Core 2 prepares you for roles like IT support specialist and help desk technician, and builds the knowledge needed to go on to Network+ and Security+. It covers hardware, operating systems, basic networking, security and troubleshooting, which is the base everything else sits on.</p><figure class=\"post-figure post-shot\"><img src=\"img/which-it-certification-first-shot1.webp\" alt=\"CompTIA A+ V15 exam details including recommended experience\" width=\"1084\" height=\"518\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of CompTIA's A+ page, taken 17 December 2026. A+ recommends 12 months of hands-on IT support experience.</figcaption></figure>\n<p>The exception is when you already know what you want. If networking is your goal and you are ready for a harder exam, CCNA can be your first certification. Choose the certificate that matches a specific job, not the one with the most famous name.</p> <p>Studying with Cisco Networking Academy? See <a href=\"blog-cisco-it-essentials-vs-comptia-a-plus\">Cisco IT Essentials vs CompTIA A+</a> for how the course and the certification fit together.</p> <p>Choosing between the first two CompTIA certifications? Read <a href=\"#aplus-or-networkplus\">CompTIA A+ vs Network+</a>.</p> <p>Already past A+ and deciding what comes next? Read <a href=\"#networkplus-or-securityplus\">Security+ vs Network+</a> to choose the right order.</p> <p>More comparisons: <a href=\"blog-ccna-vs-network-plus\">CCNA vs Network+</a>, <a href=\"blog-google-it-support-certificate-vs-comptia-a-plus\">Google IT Support Certificate vs CompTIA A+</a> and <a href=\"blog-az-900-vs-aws-cloud-practitioner\">AZ-900 vs AWS Cloud Practitioner</a>.</p>"
   },
   {
    "id": "comparison",
@@ -41,6 +41,26 @@
    "id": "ccna",
    "h2": "Should you take CCNA before or after February 2027?",
    "html": "<p>If you can be ready by February 2, 2027, take the current version. Cisco's <a href=\"https://cisco.com/site/us/en/learn/training-certifications/exams/ccna.html\" rel=\"noopener\">CCNA exam page</a> lists the 200-301 exam as 120 minutes, in English and Japanese, for US$300 or Cisco Learning Credits. Cisco's Learning blog post <a href=\"https://blogs.cisco.com/learning/stay-on-track-get-certified-before-the-ccna-refresh\" rel=\"noopener\">\"Stay on track: get certified before the CCNA refresh\"</a> gives the key dates:</p>\n<ul>\n<li>The last day to test on CCNA v1.1 is <strong>February 2, 2027</strong>.</li>\n<li>CCNA v2.0 goes live on <strong>February 3, 2027</strong>.</li>\n</ul>\n<p>Cisco says v2.0 adds more practical assessments and troubleshooting tasks, with security and AI woven through, but is not a complete overhaul. Its own advice is to take the current exam now rather than wait.</p>\n<div class=\"callout\">Planning tip: count the weeks you have before February 2, 2027. If your study plan does not fit, prepare for v2.0 from the start instead of switching halfway. Whichever version you pick, make sure your book, course and practice tests match it.</div>"
+  },
+  {
+   "id": "aplus-or-networkplus",
+   "h2": "Should you take A+ or Network+ first?",
+   "html": "<p>CompTIA's <a href=\"https://www.comptia.org/en-eu/certifications/network/\" rel=\"noopener\">Network+ page</a> recommends A+ plus 9 to 12 months of hands-on networking experience before Network+.</p><ul><li><strong>Complete beginner:</strong> A+ first. It builds the basics that make networking topics easier, and it matches entry-level help desk jobs.</li><li><strong>Already working in IT support:</strong> go straight to Network+. Your job experience covers much of A+.</li><li><strong>Studied networking at university or did CCNA courses:</strong> Network+ first is realistic, and it will feel familiar.</li><li><strong>Aiming for cybersecurity:</strong> follow A+, then Network+, then Security+. Infosec recommends taking the core CompTIA certifications in that order, as its <a href=\"https://infosecinstitute.com/training/network/\" rel=\"noopener\">Network+ guide</a> notes, because security builds on networking.</li></ul><p>From my teaching, students who skip straight to Network+ without any IT background usually struggle most with subnetting and ports. If that is you, spend two or three weeks on the basics before you book.</p>"
+  },
+  {
+   "id": "cost-time",
+   "h2": "How much do A+ and Network+ cost, and how long do they take?",
+   "html": "<p>Each exam needs its own voucher, so A+ costs two vouchers and Network+ costs one. Prices vary by country and CompTIA updated its prices during 2026, so check the current price in the CompTIA store for your region before you budget. Students can often get discounted vouchers through their school or a training provider.</p><p>Study time depends on your background. As a rough guide, beginners often spend two to three months on each certification with steady part-time study, and less if they already work in IT. Plan your revision with spaced practice and practice questions. Our guide to <a href=\"blog-how-to-use-ai-to-make-a-study-plan\">using AI to make a study plan</a> includes a prompt you can paste in with your exam date.</p>"
+  },
+  {
+   "id": "networkplus-or-securityplus",
+   "h2": "Should you take Network+ or Security+ first?",
+   "html": "<p>CompTIA's <a href=\"https://www.comptia.org/en/certifications/security/v7/\" rel=\"noopener\">Security+ V7 page</a> recommends Network+ and two years of security or systems administration experience before Security+.</p><p>Take Network+ first if any of these apply:</p><ul><li>You cannot yet explain subnetting, DNS, DHCP or the difference between TCP and UDP.</li><li>You want a networking or help desk role before moving into security.</li><li>You have time to study for two exams over six months or more.</li></ul><p>Go straight to Security+ if:</p><ul><li>You already work with networks, or you passed CCNA or a similar course.</li><li>A job, contract or government role names Security+ as a requirement.</li><li>You can only afford one exam this year and your goal is cybersecurity.</li></ul><p>As a Security+ tutor, the pattern I see most often is this: students who skip networking spend weeks stuck on firewall rules, VPN types and port numbers. Students with Network+ knowledge usually find half the Security+ syllabus is review. If you skip Network+, at least study its networking fundamentals for two or three weeks before you start Security+.</p>"
+  },
+  {
+   "id": "prep-time",
+   "h2": "How long does it take to prepare for Network+ and Security+?",
+   "html": "<p>Most beginners need around 8 to 12 weeks for Network+ and 6 to 10 weeks for Security+ with an hour or two of study a day. Your time will be shorter if you already work in IT. Build a weekly plan around the exam domains and their weights; our guide on <a href=\"blog-how-to-use-ai-to-make-a-study-plan\">using AI to make a study plan</a> shows how to turn the official objectives into a schedule.</p><p>Always book the exam once you are scoring consistently above 85% on practice tests. A fixed date keeps you studying.</p>"
   },
   {
    "id": "decision",
@@ -78,6 +98,14 @@
   {
    "title": "Stay on track: get certified before the CCNA refresh (Cisco Learning blog, July 2026)",
    "url": "https://blogs.cisco.com/learning/stay-on-track-get-certified-before-the-ccna-refresh"
+  },
+  {
+   "title": "CompTIA Network+",
+   "url": "https://www.comptia.org/en-eu/certifications/network/"
+  },
+  {
+   "title": "CompTIA Security+ V7",
+   "url": "https://www.comptia.org/en/certifications/security/v7/"
   }
  ],
  "related": [

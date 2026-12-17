@@ -54,7 +54,7 @@
   {
    "id": "choose",
    "h2": "Which should you choose?",
-   "html": "<ul><li><strong>Choose the Google certificate</strong> if you are new to IT, want guided lessons and have a small budget.</li><li><strong>Choose A+</strong> if you already know the basics and want the credential that appears in job adverts.</li><li><strong>Do both in order</strong> if you can: learn with Google's course, then use that knowledge to pass A+ with less extra study.</li></ul><p>After either one, the usual next steps are networking and security. See <a href=\"blog-comptia-a-plus-vs-network-plus\">CompTIA A+ vs Network+</a> for the next decision.</p>"
+   "html": "<ul><li><strong>Choose the Google certificate</strong> if you are new to IT, want guided lessons and have a small budget.</li><li><strong>Choose A+</strong> if you already know the basics and want the credential that appears in job adverts.</li><li><strong>Do both in order</strong> if you can: learn with Google's course, then use that knowledge to pass A+ with less extra study.</li></ul><p>After either one, the usual next steps are networking and security. See <a href=\"blog-which-it-certification-first\">CompTIA A+ vs Network+</a> for the next decision.</p>"
   }
  ],
  "faq": [
@@ -95,12 +95,8 @@
    "title": "Cisco IT Essentials vs CompTIA A+"
   },
   {
-   "href": "blog-comptia-a-plus-vs-network-plus",
-   "title": "CompTIA A+ vs Network+"
-  },
-  {
    "href": "blog-which-it-certification-first",
-   "title": "Which IT certification should you get first?"
+   "title": "Which IT certification should you get first: A+, Network+, Security+ or CCNA"
   }
  ],
  "pin": 1

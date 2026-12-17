@@ -29,7 +29,7 @@
   {
    "id": "network-plus",
    "h2": "What does the Network+ exam involve?",
-   "html": "<p>Network+ is also a single exam, N10-009. It has up to 90 multiple-choice and performance-based questions in 90 minutes, with a pass mark of 720 on a 100 to 900 scale, as <a href=\"https://open-exam-prep.com/study-guides/comptia-network-plus/introduction/current-exam-facts-and-applied-judgment\" rel=\"noopener\">Open Exam Prep's Network+ guide</a> sets out. <a href=\"https://www.comptia.org/en-eu/certifications/network/\" rel=\"noopener\">CompTIA's Network+ page</a> recommends A+ and 9 to 12 months of networking experience, but does not require them.</p><p>Because it is vendor-neutral, Network+ does not ask you to memorise Cisco commands. It asks you to choose the right cable, read a network diagram, spot a misconfigured subnet mask or pick the next troubleshooting step. For the earlier step in the CompTIA path, see <a href=\"blog-comptia-a-plus-vs-network-plus\">CompTIA A+ vs Network+</a>.</p>"
+   "html": "<p>Network+ is also a single exam, N10-009. It has up to 90 multiple-choice and performance-based questions in 90 minutes, with a pass mark of 720 on a 100 to 900 scale, as <a href=\"https://open-exam-prep.com/study-guides/comptia-network-plus/introduction/current-exam-facts-and-applied-judgment\" rel=\"noopener\">Open Exam Prep's Network+ guide</a> sets out. <a href=\"https://www.comptia.org/en-eu/certifications/network/\" rel=\"noopener\">CompTIA's Network+ page</a> recommends A+ and 9 to 12 months of networking experience, but does not require them.</p><p>Because it is vendor-neutral, Network+ does not ask you to memorise Cisco commands. It asks you to choose the right cable, read a network diagram, spot a misconfigured subnet mask or pick the next troubleshooting step. For the earlier step in the CompTIA path, see <a href=\"blog-which-it-certification-first\">CompTIA A+ vs Network+</a>.</p>"
   },
   {
    "id": "harder",
@@ -44,7 +44,7 @@
   {
    "id": "choose",
    "h2": "Which one should you choose?",
-   "html": "<ul><li><strong>Choose CCNA</strong> if you want to be a network technician, network administrator or network engineer, or if job adverts in your area mention Cisco.</li><li><strong>Choose Network+</strong> if you are heading toward help desk, system administration or cybersecurity and want a quicker, broader certificate.</li><li><strong>Do both</strong> only if an employer asks for it. Most people need one networking certification, not two.</li></ul><p>If security is your goal, Network+ leads naturally into Security+, which we compare in <a href=\"blog-security-plus-vs-network-plus\">Security+ vs Network+</a>.</p>"
+   "html": "<ul><li><strong>Choose CCNA</strong> if you want to be a network technician, network administrator or network engineer, or if job adverts in your area mention Cisco.</li><li><strong>Choose Network+</strong> if you are heading toward help desk, system administration or cybersecurity and want a quicker, broader certificate.</li><li><strong>Do both</strong> only if an employer asks for it. Most people need one networking certification, not two.</li></ul><p>If security is your goal, Network+ leads naturally into Security+, which we compare in <a href=\"blog-which-it-certification-first\">Security+ vs Network+</a>.</p>"
   }
  ],
  "faq": [
@@ -89,16 +89,12 @@
  ],
  "related": [
   {
-   "href": "blog-security-plus-vs-network-plus",
-   "title": "Security+ vs Network+"
-  },
-  {
-   "href": "blog-comptia-a-plus-vs-network-plus",
-   "title": "CompTIA A+ vs Network+"
-  },
-  {
    "href": "blog-which-it-certification-first",
-   "title": "Which IT certification should you get first?"
+   "title": "Which IT certification should you get first: A+, Network+, Security+ or CCNA"
+  },
+  {
+   "title": "Security+ SY0-801 vs SY0-701: what is changing",
+   "href": "blog-security-plus-sy0-801-vs-sy0-701"
   }
  ],
  "pin": 1,

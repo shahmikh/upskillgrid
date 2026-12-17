@@ -161,7 +161,8 @@ AUTHOR_BOX = """<aside class="author-box">
   <img src="headshot.jpg" alt="Syed Shahmikh Ali" width="72" height="72" loading="lazy">
   <div>
     <p class="author-name">About the author</p>
-    <p><a href="about">Syed Shahmikh Ali</a> is a Preply Super Tutor, in the top 10% of computer science tutors on Preply, and Oxford University Press trained, with a mechatronics engineering background. He teaches IGCSE, GCSE, Cambridge AS and A Level, IB (SL and HL) and AP (CSA and CSP) Computer Science, plus Python and Java, one to one, and started UpskillGrid to give learners straight answers about AI tools and free courses.</p>
+    <p><a href="about">Syed Shahmikh Ali</a> is a Preply Super Tutor, in the top 10% of computer science tutors on Preply, and Oxford University Press trained, with a mechatronics engineering background and more than 5,000 hours of live one-to-one lessons. He teaches IGCSE, GCSE, Cambridge AS and A Level, IB (SL and HL) and AP (CSA and CSP) Computer Science, plus Python and Java, one to one, and started UpskillGrid to give learners straight answers about AI tools and free courses.</p>
+    <p class="author-links"><a href="about">Full profile</a> · <a href="https://www.linkedin.com/in/syed-shahmikh-ali-6b962b201/" rel="noopener me" target="_blank">LinkedIn</a></p>
     <p class="post-note">Editorial note: this guide is checked against the sources listed above. Prices and course terms change, so confirm on the official page before you pay. Spot a mistake? Tell us through the <a href="contact">contact page</a> and we will fix it.</p>
   </div>
 </aside>"""
@@ -360,6 +361,38 @@ def card(p):
 TOOL_SLUGS = {p.stem for p in TOOLS.glob("*.json")} if TOOLS.exists() else set()
 
 WIDGETS = {
+    "ucascalc": """<div class="calc" id="ucascalc">
+  <div class="calc-body">
+    <div class="calc-inputs">
+      <p class="calc-sub" style="margin-top:0">Your subjects <span class="calc-max">(choose the qualification, then the grade)</span></p>
+      <div class="uc-rows"><noscript><p>Turn on JavaScript to use the calculator. The points tables are below.</p></noscript></div>
+      <button type="button" class="uc-add">+ Add a subject</button>
+    </div>
+    <div class="calc-result" aria-live="polite">
+      <p class="eyebrow">Your UCAS tariff points</p>
+      <div class="calc-score uc-total">-</div>
+      <p class="calc-split uc-break"></p>
+      <p class="calc-disclaim">Values from UCAS tariff tables. Always check each course's own entry requirements.</p>
+    </div>
+  </div>
+</div>""",
+    "gpacalc": """<div class="calc" id="gpacalc">
+  <div class="calc-body">
+    <div class="calc-inputs">
+      <p class="calc-sub" style="margin-top:0">Your courses <span class="calc-max">(letter grade and credit hours)</span></p>
+      <div class="gp-rows"><noscript><p>Turn on JavaScript to use the calculator. The scale is explained below.</p></noscript></div>
+      <button type="button" class="uc-add gp-add">+ Add a course</button>
+      <p class="calc-sub">Percentage to letter grade</p>
+      <div class="calc-row"><label for="gp-pct">Your percentage</label><input type="number" id="gp-pct" min="0" max="100" value="88"> <strong class="gp-pct-out"></strong></div>
+    </div>
+    <div class="calc-result" aria-live="polite">
+      <p class="eyebrow">Your GPA (4.0 scale)</p>
+      <div class="calc-score gp-total">-</div>
+      <p class="calc-split gp-break"></p>
+      <p class="calc-disclaim">Unweighted plus and minus scale. Your school's scale may differ.</p>
+    </div>
+  </div>
+</div>""",
     "ibcalc": """<div class="calc ibc" id="ibcalc">
   <div class="calc-body">
     <div class="calc-inputs">
@@ -665,7 +698,7 @@ def simple(title, desc, path, h1, intro, inner, ld=None, eyebrow=""):
 def build_about():
     inner = """<img src="headshot.jpg" alt="Syed Shahmikh Ali" width="160" height="160" style="border-radius:50%;margin-bottom:20px">
 <h2>Who runs UpskillGrid</h2>
-<p>UpskillGrid is run by <strong>Syed Shahmikh Ali</strong>. I studied mechatronics engineering and now teach computer science one to one. On Preply I am a Super Tutor and in the top 10% of computer science tutors, and I am Oxford University Press trained. I teach IGCSE, GCSE, Cambridge AS and A Level, IB (SL and HL) and AP (CSA and CSP) Computer Science, plus Python and Java.</p>
+<p>UpskillGrid is run by <strong>Syed Shahmikh Ali</strong>. I studied mechatronics engineering and now teach computer science one to one. On Preply I am a Super Tutor and in the top 10% of computer science tutors, and I am Oxford University Press trained. I have taught more than 5,000 hours of live one-to-one lessons since 2020. I teach IGCSE, GCSE, Cambridge AS and A Level, IB (SL and HL) and AP (CSA and CSP) Computer Science, plus Python and Java.</p>
 <p>Students ask me the same questions every week: which AI tool should I use, is this course really free, will this certificate help me get a job. UpskillGrid is where I answer those questions properly, once, with sources.</p>
 <h2>What you will find here</h2>
 <ul>
