@@ -19,7 +19,7 @@
   {
    "id": "what",
    "h2": "What are UCAS tariff points?",
-   "html": "<p>The UCAS tariff is a points scale for post-16 qualifications such as A Levels, the IB, BTECs, T Levels and Scottish Highers. Each grade gets a number based on the size of the qualification and the grade achieved. <a href=\"https://www.ucas.com/media/205216/download\" rel=\"noopener\">UCAS's own tariff guide</a> lists the values and shows, for example, that 168 points equals D*D*D* in a BTEC Extended Diploma, a Distinction* T Level or A*A*A* at A Level.</p><p>The current tariff has been in place since 2017. Any table showing 120 points for an A grade is from the old system and should be ignored.</p>"
+   "html": "<p>The UCAS tariff is a points scale for post-16 qualifications such as A Levels, the IB, BTECs, T Levels and Scottish Highers. Each grade gets a number based on the size of the qualification and the grade achieved. <a href=\"https://www.ucas.com/media/205216/download\" rel=\"noopener\">UCAS's own tariff guide</a> lists the values and shows, for example, that 168 points equals D*D*D* in a BTEC Extended Diploma, a Distinction* T Level or A*A*A* at A Level.</p><figure class=\"post-figure post-shot\"><img src=\"img/ucas-tariff-points-explained-shot1.webp\" alt=\"UCAS page explaining what UCAS Tariff points are\" width=\"554\" height=\"378\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of UCAS's Tariff points page, taken 17 December 2026.</figcaption></figure><p>The current tariff has been in place since 2017. Any table showing 120 points for an A grade is from the old system and should be ignored.</p>"
   },
   {
    "id": "a-level",
