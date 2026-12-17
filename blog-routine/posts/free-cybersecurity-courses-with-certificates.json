@@ -5,7 +5,7 @@
  "h1": "Free Cybersecurity Courses With Certificates: What Is Still Free in 2026",
  "description": "Which cybersecurity courses are really free in 2026? See free options from Cisco, Fortinet and others, what the certificates mean, and what is no longer free.",
  "published": "2026-09-09",
- "modified": "2026-12-08",
+ "modified": "2026-12-17",
  "read_min": 7,
  "card_summary": "A checked list of cybersecurity courses that are still free, what each badge is worth, and the ones that now cost money.",
  "lead": "The best free cybersecurity course for a beginner is Cisco Networking Academy's Introduction to Cybersecurity, which is free to take and gives a digital badge when you pass its final exam. Fortinet's training institute and Cisco's longer Junior Cybersecurity Analyst pathway are free too. Be careful with older lists: the ISC2 CC exam is no longer free for new candidates, and Google's Cybersecurity Certificate needs a paid Coursera subscription.",
@@ -19,7 +19,7 @@
   {
    "id": "free",
    "h2": "Which cybersecurity courses are really free?",
-   "html": "<p>A course is only free here if you can finish it and receive the certificate or badge with no payment. That rules out many popular options that are free to watch but charge for the certificate.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Course</th><th>Provider</th><th>Cost</th><th>What you get</th></tr></thead><tbody><tr><td>Introduction to Cybersecurity</td><td>Cisco Networking Academy</td><td>Free</td><td>Digital badge after final exam</td></tr><tr><td>Junior Cybersecurity Analyst pathway</td><td>Cisco Networking Academy</td><td>Free</td><td>Badges for each course</td></tr><tr><td>Fortinet Certified Fundamentals training</td><td>Fortinet</td><td>Free</td><td>Fortinet badge</td></tr><tr><td>Google Cybersecurity Certificate</td><td>Google on Coursera</td><td>Monthly subscription</td><td>Certificate; financial aid available</td></tr><tr><td>Certified in Cybersecurity (CC)</td><td>ISC2</td><td>US$199 exam</td><td>Certification; no longer free</td></tr></tbody></table></div>"
+   "html": "<p>A course is only free here if you can finish it and receive the certificate or badge with no payment. That rules out many popular options that are free to watch but charge for the certificate.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Course</th><th>Provider</th><th>Cost</th><th>What you get</th></tr></thead><tbody><tr><td>Introduction to Cybersecurity</td><td>Cisco Networking Academy</td><td>Free</td><td>Digital badge after final exam</td></tr><tr><td>Junior Cybersecurity Analyst pathway</td><td>Cisco Networking Academy</td><td>Free</td><td>Badges for each course</td></tr><tr><td>NSE 1 in Cybersecurity (formerly FCF)</td><td>Fortinet</td><td>Free</td><td>Fortinet certification, active 2 years</td></tr><tr><td>Google Cybersecurity Certificate</td><td>Google on Coursera</td><td>Monthly subscription</td><td>Certificate; financial aid available</td></tr><tr><td>Certified in Cybersecurity (CC)</td><td>ISC2</td><td>US$199 exam</td><td>Certification; no longer free</td></tr></tbody></table></div>"
   },
   {
    "id": "cisco",
@@ -28,8 +28,8 @@
   },
   {
    "id": "fortinet-fcf",
-   "h2": "How do you earn Fortinet's free FCF certification?",
-   "html": "<p>You pass two free self-paced courses on Fortinet's training site. Fortinet's <a href=\"https://training.fortinet.com/local/staticpage/view.php?page=fcf_cybersecurity\" rel=\"noopener\">FCF in Cybersecurity page</a> says you must complete Introduction to the Threat Landscape and either Getting Started in Cybersecurity or Technical Introduction to Cybersecurity within two years. Fortinet's <a href=\"https://www.fortinet.com/training-certification\" rel=\"noopener\">training page</a> states that all self-paced courses are open free of charge.</p><p>Choose the technical option if you want an IT or security job; Fortinet recommends Getting Started in Cybersecurity mainly for sales and non-technical roles. The same page notes that Fortinet's certification program changed its levels in July 2026, so check the current requirements before you start.</p>"
+   "h2": "How do you earn Fortinet's free NSE 1 certification?",
+   "html": "<p>You take Fortinet's free self-paced course and pass one online exam at the end. Fortinet's old FCF in Cybersecurity page now redirects to <a href=\"https://training.fortinet.com/local/staticpage/view.php?page=nse_1\" rel=\"noopener\">NSE 1 in Cybersecurity</a>, which says you must pass the NSE 1 Cybersecurity and Cloud Fundamentals online exam presented at the end of the course, and that the certification stays active for 2 years from the date you complete the course. Fortinet's <a href=\"https://www.fortinet.com/training-certification\" rel=\"noopener\">training page</a> states that all self-paced courses are open free of charge.</p><figure class=\"post-figure post-shot\"><img src=\"img/free-cybersecurity-courses-with-certificates-shot1.webp\" alt=\"Fortinet Training Institute NSE 1 in Cybersecurity page showing the program requirements\" width=\"1084\" height=\"518\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of Fortinet's NSE 1 in Cybersecurity page, taken 17 December 2026. The highlighted box shows the single exam and the 2-year validity.</figcaption></figure><p>This replaced the older two-course FCF route when Fortinet reorganized its certification levels in 2026, so ignore older guides that tell you to pass Introduction to the Threat Landscape plus a second course. Fortinet recommends NSE 1 for entry-level security learners and for anyone who needs a high-level view of common cybersecurity ideas.</p>"
   },
   {
    "id": "fortinet",
@@ -80,12 +80,12 @@
    "url": "https://training.fortinet.com"
   },
   {
-   "title": "Fortinet: FCF in Cybersecurity",
-   "url": "https://training.fortinet.com/local/staticpage/view.php?page=fcf_cybersecurity"
-  },
-  {
    "title": "Fortinet: Training and certification",
    "url": "https://www.fortinet.com/training-certification"
+  },
+  {
+   "title": "Fortinet: NSE 1 in Cybersecurity",
+   "url": "https://training.fortinet.com/local/staticpage/view.php?page=nse_1"
   }
  ],
  "related": [

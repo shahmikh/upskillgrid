@@ -19,7 +19,7 @@
   {
    "id": "what",
    "h2": "What is Security+ SY0-801?",
-   "html": "<p>SY0-801 is version 8 of the CompTIA Security+ exam. It replaces SY0-701, which launched on 7 November 2023. CompTIA refreshes Security+ roughly every three years so that the exam matches the work entry-level security staff actually do.</p><p>It is not a new certification. Whichever exam you pass, your certificate simply says CompTIA Security+. If you are still choosing between certifications, start with <a href=\"blog-security-plus-vs-network-plus\">Security+ vs Network+</a>.</p>"
+   "html": "<p>SY0-801 is version 8 of the CompTIA Security+ exam. It replaces SY0-701, which launched on 7 November 2023. CompTIA refreshes Security+ roughly every three years so that the exam matches the work entry-level security staff actually do.</p><figure class=\"post-figure post-shot\"><img src=\"img/security-plus-sy0-801-vs-sy0-701-shot1.webp\" alt=\"CompTIA Security+ V7 SY0-701 exam details including the June 11, 2027 English retirement date\" width=\"1084\" height=\"518\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of CompTIA's Security+ V7 page, taken 17 December 2026. It lists the SY0-701 retirement dates.</figcaption></figure><p>It is not a new certification. Whichever exam you pass, your certificate simply says CompTIA Security+. If you are still choosing between certifications, start with <a href=\"blog-security-plus-vs-network-plus\">Security+ vs Network+</a>.</p>"
   },
   {
    "id": "dates",
