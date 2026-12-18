@@ -87,14 +87,6 @@
   1200,
   1025
  ],
- "comptia-a-plus-vs-network-plus-cover": [
-  1200,
-  630
- ],
- "comptia-a-plus-vs-network-plus-glance": [
-  1200,
-  968
- ],
  "computer-science-personal-statement-ucas-cover": [
   1200,
   630
@@ -127,6 +119,14 @@
   1200,
   1025
  ],
+ "free-cloud-computing-courses-with-certificates-cover": [
+  1200,
+  630
+ ],
+ "free-cloud-computing-courses-with-certificates-glance": [
+  1200,
+  1053
+ ],
  "free-cybersecurity-courses-with-certificates-cover": [
   1200,
   630
@@ -142,10 +142,6 @@
  "free-data-analytics-courses-with-certificates-glance": [
   1200,
   854
- ],
- "free-data-analytics-courses-with-certificates-shot1": [
-  1187,
-  546
  ],
  "free-google-courses-with-certificates-cover": [
   1200,
@@ -170,10 +166,6 @@
  "free-microsoft-courses-with-certificates-glance": [
   1200,
   825
- ],
- "free-microsoft-courses-with-certificates-shot1": [
-  1169,
-  525
  ],
  "free-python-courses-with-certificates-cover": [
   1200,
@@ -223,10 +215,6 @@
   1200,
   854
  ],
- "how-to-get-coursera-courses-free-shot1": [
-  1364,
-  304
- ],
  "how-to-get-cs50-certificate-cover": [
   1200,
   630
@@ -234,10 +222,6 @@
  "how-to-get-cs50-certificate-glance": [
   1200,
   1053
- ],
- "how-to-get-cs50-certificate-shot1": [
-  1124,
-  589
  ],
  "how-to-learn-python-fast-cover": [
   1200,
@@ -310,14 +294,6 @@
  "security-plus-sy0-801-vs-sy0-701-glance": [
   1200,
   882
- ],
- "security-plus-vs-network-plus-cover": [
-  1200,
-  630
- ],
- "security-plus-vs-network-plus-glance": [
-  1200,
-  911
  ],
  "ucas-tariff-points-explained-cover": [
   1200,

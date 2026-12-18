@@ -1,0 +1,121 @@
+{
+ "slug": "free-cloud-computing-courses-with-certificates",
+ "category": "free-courses",
+ "title": "Free Cloud Computing Courses With Certificates: AWS or Azure",
+ "h1": "Free Cloud Computing Courses With Certificates: AWS Skill Builder vs Microsoft Learn",
+ "description": "AWS Skill Builder and Microsoft Learn both teach cloud computing for free. See which badges and credentials cost nothing, what is paid and where to start.",
+ "published": "2026-12-18",
+ "modified": "2026-12-18",
+ "read_min": 7,
+ "pin": 1,
+ "card_summary": "AWS Skill Builder vs Microsoft Learn: which cloud badges and credentials are really free, and which to start with.",
+ "lead": "AWS Skill Builder and Microsoft Learn both teach cloud computing for free, and both let you earn proof without paying, but that proof is a badge or credential, not a full certification. Choose AWS if you want a free badge you can share after passing a short assessment, and choose Microsoft Learn if you want a free lab-based credential at beginner level. The well-known certifications, AWS Cloud Practitioner and AZ-900, still need a paid exam.",
+ "takeaways": [
+  "AWS says most of its digital badges are free to earn, and you need at least 80% on the assessment.",
+  "Microsoft Learn training is free, and finishing modules and paths earns badges and trophies on your profile.",
+  "Microsoft Applied Skills has a beginner Azure credential that you earn in a hands-on lab.",
+  "Microsoft Learn sandboxes have closed, so you now need your own Azure subscription for exercises.",
+  "AWS microcredentials became free in April 2026, but they suit people with about six months of AWS experience."
+ ],
+ "tutor_tip": "After each module, close the page and write one sentence for every service you met, starting with 'You would use this when'. If you cannot finish the sentence, reread that part before you take the badge assessment.",
+ "sections": [
+  {
+   "id": "compare",
+   "h2": "Which free cloud courses give you a certificate?",
+   "html": "<p>Both platforms give you something to show for free, but neither should be sold to you as a free certification. This table shows what each free route gives you and what you do to get it.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Free option</th><th>What you get</th><th>What you must do</th><th>Best for</th></tr></thead><tbody><tr><td>AWS Knowledge Badges</td><td>Digital badge through Credly</td><td>Score at least 80% on the assessment</td><td>Beginners who want a badge to share</td></tr><tr><td>AWS Educate</td><td>Digital badges</td><td>Complete courses that include labs</td><td>Younger students, from age 13</td></tr><tr><td>AWS microcredentials</td><td>Credly badge, valid for 12 months</td><td>Pass a hands-on exam lab</td><td>People who already build on AWS</td></tr><tr><td>Microsoft Learn modules and paths</td><td>Badges and trophies on your profile</td><td>Finish the modules and their knowledge checks</td><td>Structured study for AZ-900</td></tr><tr><td>Microsoft Applied Skills</td><td>A Microsoft-verified credential</td><td>Pass a lab in a live environment</td><td>Beginners who want hands-on proof</td></tr></tbody></table></div><p>The word \"certificate\" causes most of the confusion. A completion badge shows you finished or passed something small. A certification means a proctored exam with a fee. If a list promises a \"free AWS certification\", check which one it means before you spend a weekend on it.</p>"
+  },
+  {
+   "id": "aws",
+   "h2": "What is free on AWS Skill Builder?",
+   "html": "<p>The self-paced digital courses and many of the badges are free. The <a href=\"https://aws.amazon.com/training/faqs/\" rel=\"noopener\">AWS training FAQ</a> says free learners get more than 600 digital courses and learning plans, and that you sign in with a free account such as an AWS Builder ID.</p><p>For the badges, the <a href=\"https://aws.amazon.com/training/badges/\" rel=\"noopener\">AWS digital badges page</a> says most are free to earn, while some need membership of a program or have other requirements. The steps are short:</p><ol><li>Create a free Skill Builder account.</li><li>Enroll in a module that offers a badge, such as a Knowledge Badge Readiness Path or AWS Cloud Quest.</li><li>Study, then pass the assessment with at least 80%.</li><li>Claim the badge with a Credly account, where each badge lists its earning criteria.</li></ol><p>Start with Cloud Essentials. A <a href=\"https://builder.aws.com/content/3KvPeouQ6azE2Epmf0itd2EwuaV/how-to-earn-free-aws-skill-builder-digital-badges-a-step-by-step-guide\" rel=\"noopener\">step-by-step guide on AWS Builder Center</a> from October 2026 lists it as the foundational badge and says the assessment is free and untimed, with a wait of about 24 hours if you fail.</p><p>The paid plan costs $29 a month or $449 a year in the same AWS FAQ. It adds more hands-on practice and exam preparation. You do not need it to learn the basics or earn your first badge, so leave it until you have booked an exam.</p>"
+  },
+  {
+   "id": "microsoft",
+   "h2": "What is free on Microsoft Learn?",
+   "html": "<p>All of the training is free. The <a href=\"https://learn.microsoft.com/en-us/training/support/faq\" rel=\"noopener\">Microsoft Learn FAQ</a> says it is available to anyone, and you can even read it without a profile. Sign in anyway, because you need a profile to track progress and earn achievements.</p><p>You get a badge when you finish a module and a trophy when you finish a learning path. Your profile also has a transcript that you can print or share, and it lists completed modules, Applied Skills and exams passed. For a school or college application, that transcript is more useful than a folder of screenshots.</p><p>For cloud basics, take the four-part series that begins with <a href=\"https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/\" rel=\"noopener\">Describe cloud concepts</a>. Part 1 has three modules: cloud computing, the benefits of cloud services, and cloud service types. Part 2 moves on to Azure's compute, networking, storage and identity services.</p><p>One change catches people out. The same FAQ says the free Learn sandboxes are no longer available, so older guides that tell you to \"use the sandbox\" are out of date. You now need an Azure subscription for the exercises.</p>"
+  },
+  {
+   "id": "applied",
+   "h2": "Can you earn a Microsoft cloud credential for free?",
+   "html": "<p>Yes, through Applied Skills, which test you in a lab instead of with multiple-choice questions. The best starting point for cloud beginners is <a href=\"https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-azure-management-tasks/\" rel=\"noopener\">Get started with Azure management tasks</a>, which Microsoft rates as beginner level.</p><p>It checks four things: basic subscription, network, virtual machine and storage tasks. Microsoft says you should be familiar with Azure services first, so finish the learning paths before you launch it. Its <a href=\"https://learn.microsoft.com/en-us/credentials/support/assessment-lab-frequently-asked-questions\" rel=\"noopener\">assessment lab FAQ</a> gives beginner labs 30 minutes.</p><p>Microsoft's credential page does not print a price, but <a href=\"https://www.qlearnai.com/blog/microsoft-applied-skills-vs-certification/\" rel=\"noopener\">QlearnAI</a>, updated in November 2026, lists Applied Skills as free with no exam fee. Check that nothing asks for payment when you launch the lab.</p><p>Do not open the lab just to look around. Leaving early counts as an attempt, and you then wait 72 hours before you can try again.</p>"
+  },
+  {
+   "id": "micro",
+   "h2": "Are AWS microcredentials a good choice for beginners?",
+   "html": "<p>Usually not as a first step, even though they are free. AWS announced on 23 April 2026 that <a href=\"https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/\" rel=\"noopener\">microcredentials are free for everyone</a>, with no Skill Builder subscription needed. They are practical tests in a live AWS environment, with no multiple-choice questions.</p><p>The <a href=\"https://aws.amazon.com/certification/faqs/?nc2=sb_ce_faq\" rel=\"noopener\">AWS Certification FAQ</a> says they generally suit people with more than six months of AWS experience. They stay valid for 12 months, and if you fail you wait 25 days. Treat them as a goal for later, once you have built a few small projects.</p>"
+  },
+  {
+   "id": "practice",
+   "h2": "How can students practice without a credit card?",
+   "html": "<p>Use Azure for Students if you are at university, or AWS Educate if you are younger. <a href=\"https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0170p\" rel=\"noopener\">Azure for Students</a> gives $100 in credit to use within 12 months, with no credit card. You must be 18 or older, a full-time student at an accredited two-year or four-year institution, and able to verify with your school email.</p><p><a href=\"https://aws.amazon.com/educate\" rel=\"noopener\">AWS Educate</a> accepts learners from age 13 with just an email address. It includes free hands-on labs and needs no credit card, which makes it the safer choice for IGCSE, A Level, IB and AP students.</p><p>If you do open a normal cloud account with a card, set a budget alert on the first day and delete every resource when you finish an exercise.</p>"
+  },
+  {
+   "id": "choose",
+   "h2": "Should you start with AWS or Microsoft?",
+   "html": "<p>Pick one platform and finish a beginner path before you look at the other, because the core ideas are the same. Use the first line below that fits you:</p><ol><li><strong>You are under 18:</strong> AWS Educate, for the free labs and the lower age limit.</li><li><strong>Job adverts near you mostly name one provider:</strong> choose that one. This matters more than any feature of the courses.</li><li><strong>You want a badge to share soon:</strong> the AWS Cloud Essentials Knowledge Badge.</li><li><strong>You want hands-on proof at beginner level:</strong> Microsoft Learn, then the Azure management Applied Skills lab.</li><li><strong>You plan to take a paid exam:</strong> compare the two in our guide to <a href=\"blog-az-900-vs-aws-cloud-practitioner\">AZ-900 vs AWS Cloud Practitioner</a> first.</li></ol><p>A good default for a university student with no preference is Microsoft Learn, because Azure for Students credit and the beginner Applied Skills lab work together: you can practice the same tasks that the lab tests.</p>"
+  },
+  {
+   "id": "plan",
+   "h2": "What does a free four-week cloud plan look like?",
+   "html": "<p>About four hours a week is a sensible pace for a beginner. This is an example plan, so stretch it if you have exams.</p><ol><li><strong>Week 1:</strong> learn what cloud computing is, the service types and the shared responsibility model.</li><li><strong>Week 2:</strong> study compute, storage and networking. Create one small virtual machine or storage resource, then delete it.</li><li><strong>Week 3:</strong> study identity, security and pricing. Repeat the week 2 tasks without notes.</li><li><strong>Week 4:</strong> take the AWS badge assessment or the Microsoft lab, then write a short project note on what you built.</li></ol><p>That project note matters. A badge with a screenshot and a paragraph about what you set up is stronger on a CV than five badges with nothing behind them. If you want a wider route, see <a href=\"blog-which-it-certification-first\">which IT certification to get first</a> or our list of <a href=\"blog-free-microsoft-courses-with-certificates\">free Microsoft courses</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is AWS Skill Builder free?",
+   "a": "Yes, the self-paced digital courses are free with an account, and AWS says most badges are free to earn. The paid plan, at $29 a month or $449 a year, adds more hands-on practice and exam preparation."
+  },
+  {
+   "q": "Does Microsoft Learn give a certificate?",
+   "a": "Finishing a module earns a badge and finishing a learning path earns a trophy. For stronger proof, pass an Applied Skills lab. A Microsoft Certification such as Azure Fundamentals needs a separate paid exam."
+  },
+  {
+   "q": "Can I get AWS or Azure certified for free?",
+   "a": "Not normally. AWS Cloud Practitioner and AZ-900 both have exam fees. You can study for either one for free, and you can earn badges, microcredentials or Applied Skills without buying an exam."
+  }
+ ],
+ "sources": [
+  {
+   "title": "AWS Digital Badges, AWS Training and Certification",
+   "url": "https://aws.amazon.com/training/badges/"
+  },
+  {
+   "title": "AWS Training and Certification FAQs",
+   "url": "https://aws.amazon.com/training/faqs/"
+  },
+  {
+   "title": "Microcredentials from AWS are now free, AWS Training and Certification Blog",
+   "url": "https://aws.amazon.com/blogs/training-and-certification/microcredentials-from-aws-are-now-free-heres-why-that-matters/"
+  },
+  {
+   "title": "Microsoft Learn frequently asked questions",
+   "url": "https://learn.microsoft.com/en-us/training/support/faq"
+  },
+  {
+   "title": "Applied Skills: Get started with Azure management tasks, Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/credentials/applied-skills/get-started-with-azure-management-tasks/"
+  },
+  {
+   "title": "Azure for Students offer details, Microsoft Azure",
+   "url": "https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0170p"
+  }
+ ],
+ "related": [
+  {
+   "href": "blog-az-900-vs-aws-cloud-practitioner",
+   "title": "AZ-900 vs AWS Cloud Practitioner"
+  },
+  {
+   "href": "blog-free-microsoft-courses-with-certificates",
+   "title": "Free Microsoft courses with certificates"
+  },
+  {
+   "href": "blog-which-it-certification-first",
+   "title": "Which IT certification should you get first?"
+  },
+  {
+   "href": "blog#free-courses",
+   "title": "All free courses and certificates guides"
+  }
+ ]
+}
