@@ -39,7 +39,7 @@
   {
    "id": "notfree",
    "h2": "Which popular options are not really free?",
-   "html": "<ul><li><strong>ISC2 Certified in Cybersecurity:</strong> the free exam programme has closed. Details are in <a href=\"blog-is-isc2-cc-still-free\">Is the ISC2 CC exam still free?</a>.</li><li><strong>Google Cybersecurity Certificate:</strong> hosted on Coursera with a monthly fee after a short trial. Financial aid can cover it if you apply and are approved.</li><li><strong>Most Coursera and edX courses:</strong> free to audit in many cases, but the certificate usually costs money.</li></ul>"
+   "html": "<ul><li><strong>ISC2 Certified in Cybersecurity:</strong> the free exam programme has closed. Details are in <a href=\"blog-is-isc2-cc-still-free\">Is the ISC2 CC exam still free?</a>.</li><li><strong>Google Cybersecurity Certificate:</strong> hosted on Coursera with a monthly fee after a short trial. Financial aid can cover it if you apply and are approved. We compare it with the exam employers ask for in <a href=\"blog-google-cybersecurity-certificate-vs-security-plus\">Google Cybersecurity Certificate vs CompTIA Security+</a>.</li><li><strong>Most Coursera and edX courses:</strong> free to audit in many cases, but the certificate usually costs money.</li></ul>"
   },
   {
    "id": "plan",

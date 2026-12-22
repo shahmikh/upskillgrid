@@ -2,7 +2,6 @@
 
 ## Backlog (AI tools, how-tos, free courses, career skills)
 - Which Google certification courses are actually free (free-courses) [Search Console demand] [passed over 2026-11-24: overlaps free-google-courses-with-certificates; consider refreshing that post for this query instead]
-- Google Cybersecurity Certificate vs CompTIA Security+ (career-skills)
 - How to use AI to check your code without cheating: a student's guide (ai-tools)
 - Microsoft Copilot free vs Copilot Pro for students (ai-tools)
 - How to revise for A Level Computer Science Paper 1 (how-to)
@@ -11,6 +10,7 @@
 - Is the Google Data Analytics Certificate worth it in 2027 (career-skills)
 
 ## Published
+- 2026-12-22 google-cybersecurity-certificate-vs-security-plus (career-skills) [linked from free-cybersecurity-courses-with-certificates; Google grad Security+ discount amount not published; Security+ US$439 via StationX, re-check quarterly]
 - 2026-12-18 free-cloud-computing-courses-with-certificates (free-courses) [linked from az-900-vs-aws-cloud-practitioner; Microsoft Learn sandboxes are closed per the Learn FAQ; Skill Builder price and Applied Skills cost to re-check quarterly]
 - 2026-12-15 free-sql-courses-with-certificates (free-courses) [linked from free-data-analytics-courses-with-certificates; Kaggle facts via Scrimba roundup (kaggle.com not fetchable this run); re-check CS50 SQL year and HarvardX price yearly]
 - 2026-12-11 computer-science-personal-statement-ucas (how-to) [linked from ucas-tariff-points-explained; three-question format since 2026 entry, re-check each September when UCAS opens]

@@ -1,0 +1,112 @@
+{
+ "slug": "google-cybersecurity-certificate-vs-security-plus",
+ "category": "career-skills",
+ "title": "Google Cybersecurity Certificate vs CompTIA Security+",
+ "h1": "Google Cybersecurity Certificate vs CompTIA Security+: Which Should You Get?",
+ "description": "Google Cybersecurity Certificate or CompTIA Security+? Compare cost, exams, renewal and employer weight, and see why taking both in order often makes sense.",
+ "published": "2026-12-22",
+ "modified": "2026-12-22",
+ "read_min": 7,
+ "card_summary": "One is a guided Coursera course with labs; the other is the proctored exam employers ask for. See which fits your stage.",
+ "lead": "If you are new to security, the Google Cybersecurity Certificate is the easier place to start, and CompTIA Security+ is the credential that carries more weight with employers. The Google course teaches you with lessons and labs for US$49 a month on Coursera, while Security+ is a single proctored exam with a US list price of about US$439. Many beginners do Google first, then sit Security+, and earn a dual credential for having both.",
+ "takeaways": [
+  "The Google Cybersecurity Certificate is a nine-course Coursera program at US$49 a month in the US and Canada, with financial aid available.",
+  "Security+ is one proctored exam (SY0-801 since 17 November 2026) with up to 90 questions in 90 minutes and a passing score of 750.",
+  "Security+ appears in job adverts and is approved for the US Department of Defense 8140 workforce program; the Google certificate is not.",
+  "The Google certificate never expires; Security+ lasts three years and renews through continuing education plus a US$150 fee.",
+  "Finishing both earns a Google and CompTIA dual credential, and Google graduates get access to discounted Security+ exam pricing."
+ ],
+ "sections": [
+  {
+   "id": "difference",
+   "h2": "What is the difference between the Google Cybersecurity Certificate and Security+?",
+   "html": "<p>The Google certificate is a training program; Security+ is an exam that proves what you know. Google's course gives you structured lessons, quizzes and hands-on labs and awards a certificate when you finish. Security+ includes no teaching at all: you prepare however you like and then pass one supervised exam.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th></th><th>Google Cybersecurity Certificate</th><th>CompTIA Security+</th></tr></thead><tbody><tr><td>Type</td><td>Online course program on Coursera</td><td>Proctored certification exam</td></tr><tr><td>Cost (US)</td><td>US$49 a month after a 7-day trial</td><td>About US$439 list price per attempt</td></tr><tr><td>Assessment</td><td>Graded quizzes, activities and labs</td><td>Up to 90 questions, 90 minutes, pass mark 750 (100 to 900 scale)</td></tr><tr><td>Teaching included</td><td>Yes, nine courses</td><td>No, choose your own material</td></tr><tr><td>Prerequisites</td><td>None</td><td>None required; CompTIA recommends two years of hands-on experience</td></tr><tr><td>Expires</td><td>No</td><td>Every 3 years unless renewed</td></tr></tbody></table></div><p>If you only remember one thing, remember this: Google teaches, CompTIA tests. They answer different questions, which is why comparing them head to head can mislead.</p>"
+  },
+  {
+   "id": "google",
+   "h2": "What does the Google Cybersecurity Certificate cover and cost?",
+   "html": "<p>It is a beginner program of nine short courses that costs US$49 a month in the US and Canada. The <a href=\"https://www.coursera.org/professional-certificates/google-cybersecurity\" rel=\"noopener\">Coursera program page</a> lists courses on security foundations, risk management, networks, Linux and SQL, threats and vulnerabilities, detection and response, Python automation, job preparation and a final course on using AI in your job search. Coursera estimates most learners pay under US$300 in total, and financial aid is available if you apply.</p><p><a href=\"https://grow.google/certificates/cybersecurity/\" rel=\"noopener\">Google's certificate page</a> says no prior cybersecurity experience is needed and that many learners finish in three to six months at 5 to 10 hours of study a week. The tools it names are worth noting because they show up in junior job adverts: Python, Linux, SQL, SIEM tools such as Chronicle and Splunk, the Suricata intrusion detection system, tcpdump and Wireshark. The program also includes practice using AI for security tasks.</p><p>Because billing is monthly, your pace sets your price. If cost is the main barrier, our guide on <a href=\"blog-how-to-get-coursera-courses-free\">how to get Coursera courses free</a> explains the trial and financial aid options.</p>"
+  },
+  {
+   "id": "security-plus",
+   "h2": "What does the Security+ exam involve now?",
+   "html": "<p>Security+ is now the SY0-801 exam, launched on 17 November 2026. <a href=\"https://www.comptia.org/en/certifications/security/v8/\" rel=\"noopener\">CompTIA's Security+ V8 page</a> lists a maximum of 90 multiple-choice and performance-based questions, 90 minutes, a passing score of 750 on a scale of 100 to 900, and a recommended background of two years of hands-on work as a security administrator. That recommendation is advice, not a requirement, so beginners can book it.</p><p>The exam covers five domains:</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Domain</th><th>Weight</th></tr></thead><tbody><tr><td>General security concepts</td><td>16%</td></tr><tr><td>Threats, vulnerabilities and attacks</td><td>24%</td></tr><tr><td>Security architecture</td><td>19%</td></tr><tr><td>Security operations</td><td>27%</td></tr><tr><td>Security program management and oversight</td><td>14%</td></tr></tbody></table></div><p>On cost, <a href=\"https://app.stationx.net/articles/comptia-security-plus-exam-cost\" rel=\"noopener\">StationX's November 2026 price guide</a> gives a US list price of US$439 per voucher, notes that prices vary by country, and explains renewal: the certification is valid for three years, and you keep it by earning continuing education units and paying a US$150 fee per three-year cycle. Passing a higher CompTIA security exam such as CySA+ also renews it. If you have seen older guides about SY0-701, read <a href=\"blog-security-plus-sy0-801-vs-sy0-701\">Security+ SY0-801 vs SY0-701</a> before you buy study material.</p>"
+  },
+  {
+   "id": "employers",
+   "h2": "Which one do employers value more?",
+   "html": "<p>Employers value Security+ more. It is vendor-neutral, exam-based and has a long track record, and <a href=\"https://app.stationx.net/articles/security-plus-vs-google-cybersecurity-certificate\" rel=\"noopener\">StationX's comparison of the two</a> points out that Security+ is approved for the US Department of Defense 8140 cyberspace workforce program, which matters for government and defense contractor jobs. The same comparison reports that its authors could not find the Google certificate named in the most relevant job listings they checked.</p><p>That does not make the Google course a waste. It shows a hiring manager that you finished structured, practical training, and it gives you real things to talk about in an interview: a SQL query you wrote to filter login attempts, a Python script that automated a task, a SIEM search you ran in a lab. A certification gets your CV past the filter; being able to explain what you did gets you the job.</p>"
+  },
+  {
+   "id": "together",
+   "h2": "Can you use the Google certificate to prepare for Security+?",
+   "html": "<p>Yes, and the two organizations encourage it. Google's program page says it helps prepare you for the Security+ exam and that graduates can access the exam and extra training at a discounted price, though neither Google nor Coursera publishes the discount amount on those pages. <a href=\"https://www.comptia.org/en-us/blog/getting-a-cybersecurity-certification-with-google-and-comptia/\" rel=\"noopener\">CompTIA's dual credential announcement</a> adds that people who complete both the Google certificate and Security+ earn a dual credential.</p><p>Do not expect the Google course alone to get you through the exam. It is broad and hands-on, while Security+ asks precise scenario questions across every line of its exam objectives. Plan extra time for the topics Google covers lightly, such as cryptography details, identity and access management terms, and governance and compliance in the program management domain.</p>"
+  },
+  {
+   "id": "plan",
+   "h2": "What order should a beginner follow?",
+   "html": "<p>For most beginners the best order is Google first, then Security+. Here is a plan you can start today:</p><ol><li><strong>Check your networking basics.</strong> If ports, IP addresses and the OSI model are new to you, start with a free networking or security intro. Our list of <a href=\"blog-free-cybersecurity-courses-with-certificates\">free cybersecurity courses with certificates</a> has options that cost nothing.</li><li><strong>Take the Google certificate on a schedule.</strong> Pick fixed weekly hours before you start the trial, because a monthly subscription rewards steady progress.</li><li><strong>Download the SY0-801 objectives</strong> from CompTIA and tick off each line you can already explain from the Google course.</li><li><strong>Fill the gaps</strong> with a Security+ book or video series and a bank of practice questions, focusing on security operations and threats, which together make up just over half the exam.</li><li><strong>Book the exam</strong> once you score well on full timed practice tests, then claim your dual credential.</li></ol><p>If you already work in IT or hold Network+, you can skip the Google course and go straight to Security+. See <a href=\"blog-which-it-certification-first\">Security+ vs Network+</a> if you are still deciding which CompTIA exam comes first.</p>"
+  },
+  {
+   "id": "choose",
+   "h2": "So which should you choose?",
+   "html": "<ul><li><strong>Choose the Google certificate</strong> if you are new to security, want guided lessons with labs and need a low monthly cost.</li><li><strong>Choose Security+</strong> if you already have IT basics, want the credential named in job adverts or are aiming at US government work.</li><li><strong>Do both in order</strong> if you have the time: learn with Google, then prove it with Security+.</li></ul><p>If your budget is tight and you want an exam-based credential, ISC2's entry-level certification is another option, though its exam is no longer free; see <a href=\"blog-is-isc2-cc-still-free\">is the ISC2 CC still free</a>.</p>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does the Google Cybersecurity Certificate have a final exam?",
+   "a": "No proctored exam. You are assessed through graded quizzes, activities and hands-on labs inside the nine courses, and the certificate does not expire."
+  },
+  {
+   "q": "Is the Google Cybersecurity Certificate enough to pass Security+?",
+   "a": "It is a strong foundation, but most people need extra study. Use the official SY0-801 objectives as a checklist and add practice questions for topics Google covers lightly, such as cryptography and governance."
+  },
+  {
+   "q": "Do Google Cybersecurity graduates get a Security+ discount?",
+   "a": "Yes. Google's program page says graduates can access the Security+ exam and additional training at a discounted price. The exact amount is not published on that page, so check the offer inside the course when you finish."
+  }
+ ],
+ "tutor_tip": "Keep a one-page lab log while you take the Google course: the tool, what you did and what you found. It doubles as revision notes for Security+ scenario questions and as interview material.",
+ "sources": [
+  {
+   "title": "Google Cybersecurity Professional Certificate, Coursera",
+   "url": "https://www.coursera.org/professional-certificates/google-cybersecurity"
+  },
+  {
+   "title": "Google Cybersecurity Certificate, Grow with Google",
+   "url": "https://grow.google/certificates/cybersecurity/"
+  },
+  {
+   "title": "CompTIA Security+ V8 (SY0-801), CompTIA",
+   "url": "https://www.comptia.org/en/certifications/security/v8/"
+  },
+  {
+   "title": "Getting a cybersecurity certification with Google and CompTIA, CompTIA",
+   "url": "https://www.comptia.org/en-us/blog/getting-a-cybersecurity-certification-with-google-and-comptia/"
+  },
+  {
+   "title": "CompTIA Security+ exam cost, StationX",
+   "url": "https://app.stationx.net/articles/comptia-security-plus-exam-cost"
+  },
+  {
+   "title": "CompTIA Security+ vs Google Cybersecurity Certificate, StationX",
+   "url": "https://app.stationx.net/articles/security-plus-vs-google-cybersecurity-certificate"
+  }
+ ],
+ "related": [
+  {
+   "href": "blog-security-plus-sy0-801-vs-sy0-701",
+   "title": "Security+ SY0-801 vs SY0-701: what is changing"
+  },
+  {
+   "href": "blog-free-cybersecurity-courses-with-certificates",
+   "title": "Free cybersecurity courses with certificates"
+  },
+  {
+   "href": "blog-google-it-support-certificate-vs-comptia-a-plus",
+   "title": "Google IT Support Certificate vs CompTIA A+"
+  }
+ ],
+ "pin": 1
+}
