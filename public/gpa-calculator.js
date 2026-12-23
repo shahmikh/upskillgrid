@@ -9,18 +9,24 @@
     var row = document.createElement('div');
     row.className = 'gp-row';
     row.innerHTML = '<select class="gp-g" aria-label="Letter grade">' + G.map(function (x) { return '<option value="' + x[1] + '"' + (x[0] === g ? ' selected' : '') + '>' + x[0] + ' (' + x[1].toFixed(1) + ')</option>'; }).join('') + '</select>' +
-      '<label class="gp-c">Credits <input type="number" min="0" max="10" step="0.5" value="' + c + '"></label>' +
+      '<label class="gp-c">Credits <input type="number" min="0" max="20" step="0.5" value="' + c + '"></label>' +
       '<button type="button" class="uc-del" aria-label="Remove this course">×</button>';
     row.querySelectorAll('select,input').forEach(function (e) { e.addEventListener('input', calc); });
     row.querySelector('.uc-del').addEventListener('click', function () { row.remove(); calc(); });
     list.appendChild(row);
   }
   function calc() {
-    var qp = 0, cr = 0;
+    var qp = 0, cr = 0, bad = false;
     list.querySelectorAll('.gp-row').forEach(function (r) {
-      var p = +r.querySelector('.gp-g').value, c = +r.querySelector('input').value || 0;
+      var p = +r.querySelector('.gp-g').value, inp = r.querySelector('input'), c = Number(inp.value);
+      // Reject before summing: the field's min and max do not stop typed values. A blank box counts as 0.
+      var wrong = inp.validity.badInput || !isFinite(c) || c < 0 || c > 20;
+      inp.setAttribute('aria-invalid', wrong ? 'true' : 'false');
+      if (wrong) { bad = true; return; }
       qp += p * c; cr += c;
     });
+    info.classList.toggle('calc-error', bad);
+    if (bad) { out.textContent = '-'; info.textContent = 'Check your credits: each one must be between 0 and 20.'; return; }
     out.textContent = cr ? (qp / cr).toFixed(2) : '-';
     info.textContent = cr ? (qp.toFixed(1) + ' quality points ÷ ' + cr + ' credits') : 'Add credit hours to see your GPA';
   }

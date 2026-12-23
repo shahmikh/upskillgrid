@@ -8,7 +8,7 @@
     hl: { name: 'IB Higher Level', grades: [['7', 56], ['6', 48], ['5', 32], ['4', 24], ['3', 12], ['2', 0], ['1', 0]] },
     sl: { name: 'IB Standard Level', grades: [['7', 28], ['6', 24], ['5', 16], ['4', 12], ['3', 6], ['2', 0], ['1', 0]] }
   };
-  var list = root.querySelector('.uc-rows'), totalEl = root.querySelector('.uc-total'), breakEl = root.querySelector('.uc-break');
+  var list = root.querySelector('.uc-rows'), totalEl = root.querySelector('.uc-total'), breakEl = root.querySelector('.uc-break'), warnEl = root.querySelector('.uc-warn');
   function gradeOpts(q, sel) {
     return Q[q].grades.map(function (g) { return '<option value="' + g[1] + '"' + (g[0] === sel ? ' selected' : '') + '>' + g[0] + ' (' + g[1] + ' pts)</option>'; }).join('');
   }
@@ -31,6 +31,8 @@
     });
     totalEl.textContent = rows.length ? total : '-';
     breakEl.textContent = parts.join(' · ');
+    var has = {}; rows.forEach(function (r) { has[r.querySelector('.uc-q').value] = true; });
+    warnEl.hidden = !(has.al && has.as);
   }
   root.querySelector('.uc-add').addEventListener('click', function () { addRow('al', 'B'); calc(); });
   [['al', 'A'], ['al', 'A'], ['al', 'B']].forEach(function (x) { addRow(x[0], x[1]); });

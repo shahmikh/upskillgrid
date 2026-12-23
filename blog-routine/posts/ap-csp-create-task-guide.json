@@ -5,7 +5,7 @@
  "h1": "AP CSP Create Performance Task: Requirements, Deadline and Tips",
  "description": "A tutor's guide to the AP Computer Science Principles Create task: what to submit, the 30 April 2027 deadline, program requirements and written response tips.",
  "published": "2026-09-15",
- "modified": "2026-12-08",
+ "modified": "2026-12-23",
  "read_min": 7,
  "card_summary": "What to build, what to submit and how to prepare for the written response, with the 2027 deadline.",
  "lead": "The AP CSP Create performance task is a program you design and build during the school year, and together with the written response on exam day it is worth 30% of your AP score. For 2027 the Create task must be submitted by 11:59 PM ET on 30 April, and the exam is on 14 May. You submit your program code, a short video of it running and a Personalized Project Reference that you use in the exam.",
@@ -24,7 +24,7 @@
   {
    "id": "submit",
    "h2": "What do you have to submit?",
-   "html": "<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Component</th><th>What it is</th></tr></thead><tbody><tr><td>Program code</td><td>The complete code of your program, as a PDF</td></tr><tr><td>Video</td><td>A short screen recording, up to one minute, showing the program running with input and output</td></tr><tr><td>Personalized Project Reference</td><td>Screenshots of specific code segments: your list being created and used, and your procedure and where it is called</td></tr></tbody></table></div><p>The Personalized Project Reference, often shortened to PPR, must contain code only. It must not include comments or any text that explains the code, because you bring it into the exam. Check College Board's current student handout for the exact format rules, and submit through the AP Digital Portfolio before the deadline.</p>"
+   "html": "<div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Component</th><th>What it is</th></tr></thead><tbody><tr><td>Program code</td><td>The complete code of your program, as a PDF</td></tr><tr><td>Video</td><td>A short screen recording, up to one minute, showing the program running with input and output</td></tr><tr><td>Personalized Project Reference</td><td>Screenshots of specific code segments: your list being created and used, and your procedure and where it is called</td></tr></tbody></table></div><p>The Personalized Project Reference, often shortened to PPR, must contain code only. It must not include comments or any text that explains the code, because you bring it into the exam. Get the current student handout from <a href=\"https://apstudents.collegeboard.org/digital-submission/submit-ap-csp-work\" rel=\"noopener\">College Board's submission page</a> for the exact format rules, and submit through the AP Digital Portfolio before the deadline.</p>"
   },
   {
    "id": "requirements",
@@ -44,7 +44,12 @@
   {
    "id": "rules",
    "h2": "What help are you allowed?",
-   "html": "<p>The Create task must be your own work. College Board allows collaboration with a partner on program development in some circumstances, but your video, PPR and written responses must be individual, and any code you did not write must be acknowledged. Rules on AI tools are set by College Board and your teacher, so read the current student handout carefully before using any assistant.</p><p>The safe way to use AI is for learning: ask it to explain a concept or an error message, not to write your project. See <a href=\"blog-chatgpt-study-mode-guide\">how to use ChatGPT study mode</a> and <a href=\"blog-do-ai-detectors-work\">do AI detectors work?</a>. Keep your drafts and notes as evidence of your process.</p>"
+   "html": "<p>The Create task must be your own work. College Board allows collaboration with a partner on program development in some circumstances, but your video, PPR and written responses must be individual, and any code you did not write must be acknowledged. </p><p><a href=\"https://apcentral.collegeboard.org/courses/ap-computer-science-principles/course/frequently-asked-questions/questions-about-plagiarism-and-ai\" rel=\"noopener\">College Board's rules on AI</a> let students use generative AI to understand coding principles, help develop code and debug. You must review and understand any AI-written code, be able to explain it in detail, and acknowledge it. Plagiarism on the task means a score of 0 for it. Your teacher may set stricter rules.</p><p>The safest approach is to use AI for learning: ask it to explain a concept or an error message, and write the project yourself. See <a href=\"blog-chatgpt-study-mode-guide\">how to use ChatGPT study mode</a> and <a href=\"blog-do-ai-detectors-work\">do AI detectors work?</a>. Keep your drafts and notes as evidence of your process.</p>"
+  },
+  {
+   "id": "checklist",
+   "h2": "What should you check before you submit?",
+   "html": "<ul><li>The program runs from start to finish without an error.</li><li>The video shows input, the program running and output, and is no longer than one minute.</li><li>Your list is used to manage complexity, not just created.</li><li>Your own procedure has a parameter that changes what it does, plus sequencing, selection and iteration.</li><li>The Personalized Project Reference shows code only, with no comments.</li><li>Any code from a partner, a website or an AI tool is acknowledged.</li><li>You can explain every line without notes.</li><li>All parts are submitted as final in the AP Digital Portfolio before 11:59 PM ET on 30 April 2027.</li></ul>"
   },
   {
    "id": "score",
@@ -78,6 +83,14 @@
   {
    "title": "AP Computer Science Principles score distributions, College Board",
    "url": "https://apstudents.collegeboard.org/about-ap-scores/score-distributions/ap-computer-science-principles"
+  },
+  {
+   "title": "Questions about plagiarism and AI, College Board",
+   "url": "https://apcentral.collegeboard.org/courses/ap-computer-science-principles/course/frequently-asked-questions/questions-about-plagiarism-and-ai"
+  },
+  {
+   "title": "Submit AP CSP work, College Board",
+   "url": "https://apstudents.collegeboard.org/digital-submission/submit-ap-csp-work"
   }
  ],
  "related": [

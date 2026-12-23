@@ -88,7 +88,7 @@ def header(active=""):
 FOOTER = """<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div><h4>UpskillGrid</h4><p>Practical guides on AI tools, tech how-tos, free courses and career skills. Every guide is checked against official sources and dated.</p></div>
+      <div><h4>UpskillGrid</h4><p>Practical guides on AI tools, tech how-tos, free courses and career skills. Every guide lists its sources and shows when it was last updated.</p></div>
       <div><h4>Guides</h4><ul><li><a href="blog#ai-tools">AI Tools</a></li><li><a href="blog#how-to">How-To Guides</a></li><li><a href="blog#free-courses">Free Courses</a></li><li><a href="blog#career-skills">Career Skills</a></li><li><a href="tools">Free Tools</a></li></ul></div>
       <div><h4>Site</h4><ul><li><a href="about">About</a></li><li><a href="contact">Contact</a></li><li><a href="editorial-policy">Editorial policy</a></li></ul></div>
       <div><h4>Legal</h4><ul><li><a href="privacy">Privacy policy</a></li><li><a href="terms">Terms of use</a></li></ul></div>
@@ -163,7 +163,7 @@ AUTHOR_BOX = """<aside class="author-box">
     <p class="author-name">About the author</p>
     <p><a href="about">Syed Shahmikh Ali</a> is a Preply Super Tutor, in the top 10% of computer science tutors on Preply, and Oxford University Press trained, with a mechatronics engineering background and more than 5,000 hours of live one-to-one lessons. He teaches IGCSE, GCSE, Cambridge AS and A Level, IB (SL and HL) and AP (CSA and CSP) Computer Science, plus Python and Java, one to one, and started UpskillGrid to give learners straight answers about AI tools and free courses.</p>
     <p class="author-links"><a href="about">Full profile</a> · <a href="https://www.linkedin.com/in/syed-shahmikh-ali-6b962b201/" rel="noopener me" target="_blank">LinkedIn</a></p>
-    <p class="post-note">Editorial note: this guide is checked against the sources listed above. Prices and course terms change, so confirm on the official page before you pay. Spot a mistake? Tell us through the <a href="contact">contact page</a> and we will fix it.</p>
+    <p class="post-note">Editorial note: this guide is based on the sources listed above. Prices and course terms change, so confirm on the official page before you pay. Spot a mistake? Tell us through the <a href="contact">contact page</a> and we will fix it.</p>
   </div>
 </aside>"""
 
@@ -372,6 +372,7 @@ WIDGETS = {
       <p class="eyebrow">Your UCAS tariff points</p>
       <div class="calc-score uc-total">-</div>
       <p class="calc-split uc-break"></p>
+      <p class="calc-note uc-warn" hidden>Same subject at AS and A Level? Count only the A Level.</p>
       <p class="calc-disclaim">Values from UCAS tariff tables. Always check each course's own entry requirements.</p>
     </div>
   </div>
@@ -433,6 +434,7 @@ WIDGETS = {
       <p class="calc-split"></p>
       <div class="calc-bar"><div class="calc-fill"></div><div class="calc-marks"></div></div>
       <p class="calc-note"></p>
+      <p class="calc-next"></p>
       <p class="calc-disclaim">Estimate only. Weights are official; 1 to 5 cut points are our estimates.</p>
     </div>
   </div>
@@ -623,6 +625,19 @@ def build_tools(tools):
 
 # ---------------------------------------------------------------- static pages
 
+PRACTICE = """<section class="section section--alt" id="exam-practice"><div class="container">
+  <div class="section-head"><p class="eyebrow">Computer science exam practice</p><h2>Try a question, then check your answer</h2><p>Original questions with worked answers and the mistakes to look for. Every answer was run or worked through before we published it.</p></div>
+  <div class="tiles">
+    <a class="tile" href="blog-ap-computer-science-a-frq-guide#java-practice"><h3>AP CSA: 2D arrays</h3><p>Find the row that changed most. Java, 12 minutes.</p></a>
+    <a class="tile" href="blog-igcse-computer-science-paper-2-pseudocode-guide#dry-run"><h3>IGCSE 0478: trace table</h3><p>Spot the first wrong row in a student's dry run.</p></a>
+    <a class="tile" href="blog-ap-csp-create-task-guide#checklist"><h3>AP CSP: Create task</h3><p>A checklist to use before you submit.</p></a>
+    <a class="tile" href="blog-free-sql-courses-with-certificates#challenge"><h3>SQL: joins</h3><p>Count passes without losing any students.</p></a>
+  </div>
+  <p style="margin-top:20px">Scored a practice paper? Use the <a href="ap-computer-science-score-calculator">AP score calculator</a> or the <a href="ib-points-calculator">IB points calculator</a>.</p>
+</div></section>
+"""
+
+
 def build_home(posts, tools=()):
     tiles = "".join("""<a class="tile" href="blog#{id}"><div class="tile-icon {ic}">{icon}</div><h3>{name}</h3><p>{blurb}</p></a>""".format(
         id=c[0], name=esc(c[1]), blurb=esc(c[2]), ic=c[3], icon=c[4]) for c in CATEGORIES)
@@ -641,7 +656,7 @@ def build_home(posts, tools=()):
   <div class="container">
     <p class="eyebrow">AI tools · How-tos · Free courses</p>
     <h1>Learn the tech skills that matter, <em>without paying for hype</em></h1>
-    <p class="lead">Plain-English guides to AI tools, step-by-step tech how-tos, and free courses and certificates. We check every claim against the official source and tell you what is really free.</p>
+    <p class="lead">Plain-English guides to AI tools, step-by-step tech how-tos, and free courses and certificates. Every guide lists its sources and says what is really free.</p>
     <div class="hero-actions"><a class="btn btn--green" href="blog">Read the guides</a><a class="btn btn--ghost" href="about">Who writes this</a></div>
   </div>
 </section>
@@ -651,7 +666,7 @@ def build_home(posts, tools=()):
     <div class="tiles">{tiles}</div>
   </div>
 </section>
-<section class="section section--alt">
+{practice}<section class="section">
   <div class="container">
     <div class="section-head"><p class="eyebrow">Latest guides</p><h2>New on UpskillGrid</h2></div>
     <div class="cards">{latest}</div>
@@ -660,13 +675,13 @@ def build_home(posts, tools=()):
 {toolsec}<section class="section">
   <div class="container">
     <div class="section-head"><p class="eyebrow">How we work</p><h2>Checked, dated and honest about cost</h2>
-    <p>Each guide links to the official pages it relies on, shows when it was last updated, and separates “free to learn” from “free certificate”. If something costs money, we say so up front. Read our <a href="editorial-policy">editorial policy</a>.</p></div>
+    <p>Each guide links to the sources it relies on, shows when it was last updated, and separates “free to learn” from “free certificate”. If something costs money, we say so up front. Read our <a href="editorial-policy">editorial policy</a>.</p></div>
   </div>
-</section>""".format(tiles=tiles, latest=latest, toolsec=toolsec)
+</section>""".format(tiles=tiles, latest=latest, toolsec=toolsec, practice=PRACTICE)
     ld = [ORG, PERSON, {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": BRAND,
                         "publisher": {"@id": ORG_ID}, "inLanguage": "en"}]
     return page("UpskillGrid: AI Tools, Tech How-Tos and Free Courses",
-                "Plain-English guides to AI tools, tech how-tos and free courses with certificates. Every guide is checked against official sources and says what is really free.",
+                "Plain-English guides to AI tools, tech how-tos and free courses with certificates. Every guide lists its sources, shows its date and says what is really free.",
                 "", body, active="home", ld=ld,
                 extra='<meta name="msvalidate.01" content="74529FF230CC0899F13C13FE522F66E1">\n')
 
@@ -678,13 +693,13 @@ def build_blog(posts):
         inner = "".join(card(p) for p in items) if items else '<p class="empty-note">First guides in this topic are coming soon.</p>'
         blocks.append("""<div class="cat-block" id="{id}"><h2><span class="tile-icon {ic}" style="width:36px;height:36px;font-size:.9rem;display:inline-grid;place-items:center;border-radius:10px">{icon}</span>{name}</h2><p>{blurb}</p><div class="cards">{inner}</div></div>""".format(
             id=c[0], name=esc(c[1]), blurb=esc(c[2]), ic=c[3], icon=c[4], inner=inner))
-    body = """<section class="page-hero"><div class="container"><p class="eyebrow">All guides</p><h1>Guides on AI tools, tech skills and free courses</h1><p>Every guide answers one question properly, links to its sources and shows when it was last checked.</p></div></section>
-<section class="section"><div class="container">%s</div></section>""" % "".join(blocks)
+    body = """<section class="page-hero"><div class="container"><p class="eyebrow">All guides</p><h1>Guides on AI tools, tech skills and free courses</h1><p>Every guide answers one question properly, links to its sources and shows when it was last updated.</p></div></section>
+%s<section class="section"><div class="container">%s</div></section>""" % (PRACTICE, "".join(blocks))
     ld = [ORG, {"@type": "CollectionPage", "name": "UpskillGrid guides", "url": SITE + "/blog",
                 "mainEntity": {"@type": "ItemList", "itemListElement": [
                     {"@type": "ListItem", "position": i + 1, "url": SITE + "/blog-" + p["slug"]} for i, p in enumerate(posts)]}}]
     return page("All Guides: AI Tools, How-Tos and Free Courses",
-                "Browse every UpskillGrid guide on AI tools, tech how-tos, free courses with certificates and career skills, each checked against official sources.",
+                "Browse every UpskillGrid guide on AI tools, tech how-tos, free courses with certificates and career skills, each with its sources and date shown.",
                 "blog", body, active="blog", ld=ld)
 
 
@@ -708,9 +723,11 @@ def build_about():
 <li><strong>Career skills:</strong> which skills and certifications are worth the time.</li>
 </ul>
 <h2>How guides are made</h2>
-<p>Every guide links to the official pages it relies on, and shows a published and updated date. Prices, free trials and course rules change often, so always confirm on the official page before you pay. Our full approach is in the <a href="editorial-policy">editorial policy</a>.</p>
+<p>Every guide links to the sources it relies on, and shows a published and updated date. Guides are researched and drafted with help from AI tools, as the editorial policy explains. Prices, free trials and course rules change often, so always confirm on the official page before you pay. Our full approach is in the <a href="editorial-policy">editorial policy</a>.</p>
 <h2>Elsewhere</h2>
 <ul><li><a href="https://shahmikh.com" rel="noopener">shahmikh.com</a>, my tutoring site</li><li><a href="{LI}" rel="noopener">LinkedIn</a></li></ul>
+<h2>See how a topic is taught here</h2>
+<p>Try the <a href="blog-ap-computer-science-a-frq-guide#java-practice">12-minute Java question</a>: a short task, a worked answer, and the mistake behind each wrong result.</p>
 <p>Questions or corrections: <a href="contact">contact page</a>.</p>""".replace("{LI}", LINKEDIN)
     ld = [PERSON, ORG, {"@type": "ProfilePage", "url": SITE + "/about", "mainEntity": {"@id": PERSON_ID}}]
     return simple("About UpskillGrid and Syed Shahmikh Ali",
@@ -723,7 +740,7 @@ def build_contact():
 <p>The fastest way to reach us is email: <a href="mailto:{e}">{e}</a>. We read every message and usually reply within two working days.</p>
 <h2>What to write to us about</h2>
 <ul>
-<li><strong>Corrections:</strong> if a price, link or course rule in a guide is wrong or out of date, send the page link and what changed. We fix confirmed errors and update the date on the page.</li>
+<li><strong>Corrections:</strong> if a price, link or course rule in a guide is wrong or out of date, send the page link and what changed. For exam pages, include the exam and the year. Please do not send student names, marks or other private records. We fix confirmed errors and update the date on the page.</li>
 <li><strong>Guide requests:</strong> tell us which AI tool, course or skill you want explained.</li>
 <li><strong>Everything else:</strong> partnerships and general questions.</li>
 </ul>
@@ -736,13 +753,23 @@ def build_contact():
 def build_editorial():
     inner = """<h2>Our standards</h2>
 <ul>
-<li><strong>Sources first.</strong> Facts about prices, free trials, certificates and course rules come from the official page of the company or university. Each guide lists its sources and links them where the claim is made.</li>
+<li><strong>Sources first.</strong> For prices, exam rules, certificates and course terms, we look for the official page of the company, exam board or university. Some guides also use independent reviews or training sites. Each guide lists its sources and links them where the claim is made, so you can see which is which.</li>
+<li><strong>Tested exercises.</strong> When a page says we ran some code, we ran it, and the date is on the page.</li>
 <li><strong>Dated.</strong> Every guide shows when it was published and when it was last updated. We only change the updated date when the content really changes.</li>
 <li><strong>Clear about cost.</strong> We separate “free to learn”, “free badge”, “free certificate” and “paid”. If we could not confirm whether something is free, we say so or leave it out.</li>
 <li><strong>No invented numbers.</strong> We do not make up statistics, reviews or success stories. Example numbers are labelled as examples.</li>
 <li><strong>Independent.</strong> No company pays to appear in a guide or to change what we say. If we ever use affiliate links, the guide will say so clearly.</li>
 </ul>
-<h2>Corrections</h2>
+<h2>How we use AI</h2>
+<p>Guides are researched and drafted with help from AI tools, including Claude. AI can be wrong, which is why guides link to their sources and why we publish corrections. Syed Shahmikh Ali runs UpskillGrid and is responsible for what appears here.</p>
+<h2>Recent corrections</h2>
+<ul>
+<li><strong>23 December 2026, AP Computer Science A:</strong> two guides said students write code on paper. The exam is fully digital in Bluebook. We also updated the 2026 score percentages to College Board's published figures.</li>
+<li><strong>23 December 2026, calculators:</strong> the GPA calculator accepted negative credits, and the AP calculator rounded the composite it displayed. The UCAS and IB calculator answers on AS Levels, IB subjects and Standard Level points were also corrected.</li>
+<li><strong>23 December 2026, AI tools:</strong> the free chatbot and study mode guides now cite each provider's own help pages. Message counts we could not confirm were removed.</li>
+<li><strong>23 December 2026, Security+:</strong> the SY0-801 guide now shows the launch date and exam weights published by CompTIA.</li>
+</ul>
+<h2>Reporting a mistake</h2>
 <p>Found something wrong? Send the page link to <a href="mailto:{e}">{e}</a>. We check it against the official source and update the guide if it needs fixing.</p>
 <h2>Advertising</h2>
 <p>UpskillGrid may show ads, for example through Google AdSense, to keep the guides free. Ads are kept separate from guide content and never decide what we recommend.</p>""".format(e=CONTACT_EMAIL)
@@ -751,8 +778,14 @@ def build_editorial():
                   "editorial-policy", "Editorial policy", "How guides are researched, checked and corrected.", inner, [ORG], "Standards")
 
 
+def static_date(name):
+    """Date shown on a static page: the same value the sitemap uses, never the build date."""
+    f = ROOT / "blog-routine" / "static_lastmod.json"
+    return human_date(json.loads(f.read_text())[name])
+
+
 def build_privacy():
-    today = human_date(datetime.date.today().isoformat())
+    today = static_date("privacy")
     inner = """<p><em>Last updated: {d}</em></p>
 <p>This policy explains what information upskillgrid.com (“UpskillGrid”, “we”) collects and how it is used. If you have questions, email <a href="mailto:{e}">{e}</a>.</p>
 <h2>Information we collect</h2>
@@ -781,12 +814,13 @@ def build_privacy():
 
 
 def build_terms():
-    today = human_date(datetime.date.today().isoformat())
+    today = static_date("terms")
     inner = """<p><em>Last updated: {d}</em></p>
 <h2>Using this site</h2>
 <p>UpskillGrid provides general information about AI tools, technology skills, online courses and certificates. By using the site you agree to these terms.</p>
 <h2>No guarantees</h2>
-<p>We check guides against official sources, but prices, free trials, course content and certificate rules are set by other companies and change often. Always confirm details on the official page before you sign up or pay. Information here is not professional, legal or financial advice.</p>
+<p>We link guides to their sources, but prices, free trials, course content and certificate rules are set by other companies and change often. Always confirm details on the official page before you sign up or pay. Information here is not professional, legal or financial advice.</p>
+<p>Calculators give unofficial estimates. AP score bands are our own estimates, and universities and exam boards make the final decision on grades, credit and offers. UpskillGrid is not affiliated with College Board, the IB, UCAS, Cambridge or CompTIA.</p>
 <h2>Third-party links</h2>
 <p>We link to other websites for reference. We are not responsible for their content, prices or policies.</p>
 <h2>Content</h2>

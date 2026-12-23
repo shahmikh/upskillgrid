@@ -83,7 +83,7 @@
         "@id": "https://upskillgrid.com/#org"
       },
       "datePublished": "2026-12-17",
-      "dateModified": "2026-12-17",
+      "dateModified": "2026-12-23",
       "inLanguage": "en"
     },
     {
@@ -130,10 +130,10 @@
         },
         {
           "@type": "Question",
-          "name": "Does this calculator include IB or BTEC?",
+          "name": "Which qualifications does this calculator cover?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not yet. It covers A Levels only. For IB or BTEC, find the points in the official tables and add them to your total."
+            "text": "The calculator covers A Levels, AS Levels and IB Higher and Standard Level subjects. It does not include BTECs, T Levels or the Extended Project, so look those up in the official tariff tables and add them to your total."
           }
         }
       ]
@@ -155,7 +155,7 @@
 <section class="page-hero">
   <div class="container">
     <p class="crumbs"><a href="/">Home</a> / <a href="tools">Free Tools</a></p>
-    <p class="eyebrow">Free tool · Updated 17 December 2026</p>
+    <p class="eyebrow">Free tool · Updated 23 December 2026</p>
     <h1>UCAS tariff points calculator for A Level, AS and IB</h1>
     <p class="post-byline">Built by <a href="about">Syed Shahmikh Ali</a>, Computer Science tutor · Published 17 December 2026</p>
   </div>
@@ -171,6 +171,7 @@
       <p class="eyebrow">Your UCAS tariff points</p>
       <div class="calc-score uc-total">-</div>
       <p class="calc-split uc-break"></p>
+      <p class="calc-note uc-warn" hidden>Same subject at AS and A Level? Count only the A Level.</p>
       <p class="calc-disclaim">Values from UCAS tariff tables. Always check each course's own entry requirements.</p>
     </div>
   </div>
@@ -179,7 +180,7 @@
   <div class="prose" style="padding-top:8px">
     <p class="post-lead">Choose a qualification and grade for each subject and the calculator adds up your UCAS tariff points as you go. It covers A Levels, AS Levels and IB Higher and Standard Level subjects, using the values in UCAS's tariff tables.</p>
     <div class="takeaways"><h2>Key takeaways</h2><ul><li>An A Level A* is worth 56 points and an E is worth 16.</li><li>AAA totals 144 points; A*AB also totals 144.</li><li>IB Higher Level grades are worth twice Standard Level at the top: a 7 is 56 at HL and 28 at SL.</li><li>Many courses ask for specific grades, so check each course's entry requirements.</li></ul></div>
-    <nav class="toc" aria-label="Contents"><p class="toc-title">On this page</p><ol><li><a href="#how-points-work">How are UCAS tariff points calculated?</a></li><li><a href="#a-level-points">What is each A Level grade worth?</a></li><li><a href="#other-qualifications">How are IB subjects and other qualifications counted?</a></li><li><a href="#do-universities-use-points">Do universities always ask for points?</a></li><li><a href="#examples">What do common grade combinations add up to?</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
+    <nav class="toc" aria-label="Contents"><p class="toc-title">On this page</p><ol><li><a href="#how-points-work">How are UCAS tariff points calculated?</a></li><li><a href="#a-level-points">What is each A Level grade worth?</a></li><li><a href="#other-qualifications">How are IB subjects and other qualifications counted?</a></li><li><a href="#double-counting">Can you count an AS and an A Level in the same subject?</a></li><li><a href="#do-universities-use-points">Do universities always ask for points?</a></li><li><a href="#examples">What do common grade combinations add up to?</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav>
 
     <h2 id="how-points-work">How are UCAS tariff points calculated?</h2>
     <p>UCAS tariff points turn your qualifications and grades into one number, so universities can compare different qualifications. The <a href="https://www.ucas.com/applying/before-you-apply/what-and-where-to-study/entry-requirements/ucas-tariff-points" rel="noopener">UCAS tariff points page</a> explains that the value depends on the size of the qualification and the grade you achieve. Your total is the sum across your subjects, using the official <a href="https://www.ucas.com/media/205216/download" rel="noopener">tariff tables</a>.</p>
@@ -190,8 +191,11 @@
     <h2 id="other-qualifications">How are IB subjects and other qualifications counted?</h2>
     <p>For the IB, UCAS counts each subject separately. A Higher Level 7 is 56 points, a 6 is 48, a 5 is 32, a 4 is 24 and a 3 is 12. Standard Level is worth half at those grades: 28, 24, 16, 12 and 6. Grades 1 and 2 earn no points. Do not convert your total out of 45; add up the subjects instead. BTECs use their own tables, and Pearson explains them on its <a href="https://qualifications.pearson.com/en/support/support-topics/understanding-our-qualifications/comparing-btec-to-other-qualifications/btec-ucas-points.html" rel="noopener">BTEC UCAS points page</a>, so add BTEC points yourself.</p>
 
+    <h2 id="double-counting">Can you count an AS and an A Level in the same subject?</h2>
+    <p>Usually not. UCAS says universities generally count only the highest level of achievement in each subject, so someone with both an AS and an A Level in mathematics would <a href="https://www.ucas.com/sites/default/files/new_tariff_technical_faqs.pdf" rel="noopener">receive points only for the A Level</a>. In the calculator, leave out the AS Level if you are entering the full A Level in the same subject. An AS in a different subject can still be added.</p><p>Example: A Level Maths at A (48) plus AS Maths at A (20) counts as 48, not 68. A Level Maths at A plus AS Physics at A counts as 68 where the university accepts AS points.</p>
+
     <h2 id="do-universities-use-points">Do universities always ask for points?</h2>
-    <p>Not always. Many courses list specific grades, such as AAB, so points are a useful way to compare offers rather than a guarantee. <a href="https://university.which.co.uk/advice_articles/how-do-i-calculate-ucas-points-based-on-your-predicted-grades">Which? University</a> shows how predicted grades turn into points. Check each course page for its exact entry requirements.</p>
+    <p>Not always. Many courses list specific grades, such as AAB, so points are a useful way to compare offers rather than a guarantee. While you are applying, you can enter predicted grades here to see what they add up to. Check each course page for its exact entry requirements.</p>
 
     <h2 id="examples">What do common grade combinations add up to?</h2>
     <table><thead><tr><th>Grades</th><th>UCAS points</th></tr></thead><tbody><tr><td>A*A*A* at A Level</td><td>168</td></tr><tr><td>A*AA</td><td>152</td></tr><tr><td>AAA or A*AB</td><td>144</td></tr><tr><td>AAB</td><td>136</td></tr><tr><td>ABB</td><td>128</td></tr><tr><td>BBB</td><td>120</td></tr><tr><td>BBC</td><td>112</td></tr><tr><td>IB HL 7, 6, 6 and SL 6, 6, 5</td><td>216</td></tr></tbody></table><p>Notice that different grade sets can give the same total. A university that makes offers in grades, such as AAB, may not accept A*BB even though both total 136, so read the offer wording carefully. If you are unsure whether a points total meets an offer, email the admissions office before results day.</p>
@@ -200,10 +204,10 @@
     <div class="faq-list">
       <details class="faq-item"><summary>What are UCAS tariff points?</summary><p>UCAS tariff points are a single number that turns your Level 3 grades into a score that universities can compare, whatever qualification you took.</p></details>
       <details class="faq-item"><summary>How many UCAS points is AAA?</summary><p>AAA is 144 points, because an A is worth 48 points at A Level.</p></details>
-      <details class="faq-item"><summary>Does this calculator include IB or BTEC?</summary><p>Not yet. It covers A Levels only. For IB or BTEC, find the points in the official tables and add them to your total.</p></details>
+      <details class="faq-item"><summary>Which qualifications does this calculator cover?</summary><p>The calculator covers A Levels, AS Levels and IB Higher and Standard Level subjects. It does not include BTECs, T Levels or the Extended Project, so look those up in the official tariff tables and add them to your total.</p></details>
     </div>
     <h2 id="sources">Sources</h2>
-    <ul class="post-sources"><li><a href="https://www.ucas.com/applying/before-you-apply/what-and-where-to-study/entry-requirements/ucas-tariff-points" rel="noopener">UCAS: UCAS Tariff points</a></li><li><a href="https://www.ucas.com/media/205216/download" rel="noopener">UCAS tariff tables</a></li><li><a href="https://qualifications.pearson.com/en/support/support-topics/understanding-our-qualifications/comparing-btec-to-other-qualifications/btec-ucas-points.html" rel="noopener">Pearson: BTEC UCAS points</a></li></ul>
+    <ul class="post-sources"><li><a href="https://www.ucas.com/applying/before-you-apply/what-and-where-to-study/entry-requirements/ucas-tariff-points" rel="noopener">UCAS: UCAS Tariff points</a></li><li><a href="https://www.ucas.com/media/205216/download" rel="noopener">UCAS tariff tables</a></li><li><a href="https://qualifications.pearson.com/en/support/support-topics/understanding-our-qualifications/comparing-btec-to-other-qualifications/btec-ucas-points.html" rel="noopener">Pearson: BTEC UCAS points</a></li><li><a href="https://www.ucas.com/sites/default/files/new_tariff_technical_faqs.pdf" rel="noopener">UCAS Tariff technical FAQs (PDF)</a></li></ul>
     <h2>Related</h2>
     <ul class="post-sources"><li><a href="blog-ucas-tariff-points-explained">UCAS tariff points explained</a></li><li><a href="blog-ib-computer-science-new-syllabus-2027">IB Computer Science new syllabus 2027</a></li><li><a href="tools">All free tools on UpskillGrid</a></li></ul>
     <aside class="author-box">
@@ -212,7 +216,7 @@
     <p class="author-name">About the author</p>
     <p><a href="about">Syed Shahmikh Ali</a> is a Preply Super Tutor, in the top 10% of computer science tutors on Preply, and Oxford University Press trained, with a mechatronics engineering background and more than 5,000 hours of live one-to-one lessons. He teaches IGCSE, GCSE, Cambridge AS and A Level, IB (SL and HL) and AP (CSA and CSP) Computer Science, plus Python and Java, one to one, and started UpskillGrid to give learners straight answers about AI tools and free courses.</p>
     <p class="author-links"><a href="about">Full profile</a> · <a href="https://www.linkedin.com/in/syed-shahmikh-ali-6b962b201/" rel="noopener me" target="_blank">LinkedIn</a></p>
-    <p class="post-note">Editorial note: this guide is checked against the sources listed above. Prices and course terms change, so confirm on the official page before you pay. Spot a mistake? Tell us through the <a href="contact">contact page</a> and we will fix it.</p>
+    <p class="post-note">Editorial note: this guide is based on the sources listed above. Prices and course terms change, so confirm on the official page before you pay. Spot a mistake? Tell us through the <a href="contact">contact page</a> and we will fix it.</p>
   </div>
 </aside>
   </div>
@@ -222,7 +226,7 @@
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div><h4>UpskillGrid</h4><p>Practical guides on AI tools, tech how-tos, free courses and career skills. Every guide is checked against official sources and dated.</p></div>
+      <div><h4>UpskillGrid</h4><p>Practical guides on AI tools, tech how-tos, free courses and career skills. Every guide lists its sources and shows when it was last updated.</p></div>
       <div><h4>Guides</h4><ul><li><a href="blog#ai-tools">AI Tools</a></li><li><a href="blog#how-to">How-To Guides</a></li><li><a href="blog#free-courses">Free Courses</a></li><li><a href="blog#career-skills">Career Skills</a></li><li><a href="tools">Free Tools</a></li></ul></div>
       <div><h4>Site</h4><ul><li><a href="about">About</a></li><li><a href="contact">Contact</a></li><li><a href="editorial-policy">Editorial policy</a></li></ul></div>
       <div><h4>Legal</h4><ul><li><a href="privacy">Privacy policy</a></li><li><a href="terms">Terms of use</a></li></ul></div>

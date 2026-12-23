@@ -29,7 +29,7 @@
   {
    "id": "language",
    "h2": "Do you have to use Java or Python?",
-   "html": "<p>Yes. The IB states that students can study the course using either Java or Python. AssessPrep adds that there are two separate versions of Paper 2, one for each language, and that schools choose at department level. You cannot answer in a different language.</p><p>This is a real change for students. Under the old course, exam answers were written in IB pseudocode, so it was possible to do well with limited practical coding. Now you need to read, trace and write actual code by hand. From my own IB teaching, the students who cope best are those who code a little every week from the start of Year 1, not those who cram programming before mocks.</p>"
+   "html": "<p>Yes. The IB states that students can study the course using either Java or Python. AssessPrep adds that there are two separate versions of Paper 2, one for each language, and that schools choose at department level. You cannot answer in a different language.</p><p>This is a real change for students. Under the old course, exam answers were written in IB pseudocode, so it was possible to do well with limited practical coding. Now you need to read, trace and write actual code by hand. Code a little every week from the start of Year 1 instead of cramming programming before mocks.</p>"
   },
   {
    "id": "papers",

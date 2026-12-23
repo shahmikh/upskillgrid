@@ -82,13 +82,12 @@
     var mcqPts = s.mcq / ex.mcq.max * ex.mcq.weight;
     var partPts = partGot / partMax * ex.partWeight;
     var comp = mcqPts + partPts;
-    var shown = Math.round(comp);
     var score = 1;
-    for (var i = 0; i < ex.cuts.length; i++) { if (comp >= ex.cuts[i]) { score = 5 - i; break; } }
+    for (var i = 0; i < ex.cuts.length; i++) { if (comp + 1e-9 >= ex.cuts[i]) { score = 5 - i; break; } }
 
     root.querySelector('.calc-score').textContent = score;
     root.querySelector('.calc-label').textContent = LABELS[score];
-    root.querySelector('.calc-comp').textContent = shown + ' / 100';
+    root.querySelector('.calc-comp').textContent = comp.toFixed(2) + ' / 100';
     root.querySelector('.calc-split').textContent = 'Multiple choice ' + mcqPts.toFixed(1) + ' of ' + ex.mcq.weight +
       ' · ' + (current === 'csa' ? 'Free response ' : 'Section II ') + partPts.toFixed(1) + ' of ' + ex.partWeight;
     root.querySelector('.calc-fill').style.width = Math.min(100, comp) + '%';
@@ -103,7 +102,7 @@
       var need = ex.cuts[5 - score - 1] - comp;
       var perMcq = ex.mcq.weight / ex.mcq.max;
       var q = Math.ceil(need / perMcq - 1e-9);
-      note = 'You are about ' + Math.ceil(need) + ' composite points from an estimated ' + (score + 1) + '. ';
+      note = 'You are ' + need.toFixed(2) + ' composite points from an estimated ' + (score + 1) + '. ';
       if (s.mcq + q <= ex.mcq.max) note += 'That is roughly ' + q + ' more multiple-choice question' + (q === 1 ? '' : 's') + ' correct.';
       else note += 'Extra free-response points will get you there faster.';
     } else {
@@ -112,6 +111,9 @@
     var nearest = ex.cuts.reduce(function (m, c) { return Math.min(m, Math.abs(comp - c)); }, 100);
     if (nearest < 3) note += ' You are close to a cut point, so the real result could go either way.';
     root.querySelector('.calc-note').textContent = note;
+    root.querySelector('.calc-next').innerHTML = current === 'csa'
+      ? 'Next step: <a href="blog-ap-computer-science-a-frq-guide#java-practice">try a 12-minute 2D array question</a>'
+      : 'Next step: <a href="blog-ap-csp-create-task-guide#checklist">check your Create task before you submit</a>';
   }
 
   tabs.forEach(function (t) {

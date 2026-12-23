@@ -14,8 +14,8 @@
  "h1": "UCAS tariff points calculator for A Level, AS and IB",
  "description": "Free UCAS tariff points calculator. Add A Level, AS Level and IB Higher or Standard Level grades to get your total points, with each grade shown.",
  "published": "2026-12-17",
- "modified": "2026-12-17",
- "read_min": 4,
+ "modified": "2026-12-23",
+ "read_min": 5,
  "card_summary": "Add A Level, AS or IB subject grades to get your total UCAS tariff points.",
  "lead": "Choose a qualification and grade for each subject and the calculator adds up your UCAS tariff points as you go. It covers A Levels, AS Levels and IB Higher and Standard Level subjects, using the values in UCAS's tariff tables.",
  "takeaways": [
@@ -41,9 +41,14 @@
    "html": "<p>For the IB, UCAS counts each subject separately. A Higher Level 7 is 56 points, a 6 is 48, a 5 is 32, a 4 is 24 and a 3 is 12. Standard Level is worth half at those grades: 28, 24, 16, 12 and 6. Grades 1 and 2 earn no points. Do not convert your total out of 45; add up the subjects instead. BTECs use their own tables, and Pearson explains them on its <a href=\"https://qualifications.pearson.com/en/support/support-topics/understanding-our-qualifications/comparing-btec-to-other-qualifications/btec-ucas-points.html\" rel=\"noopener\">BTEC UCAS points page</a>, so add BTEC points yourself.</p>"
   },
   {
+   "id": "double-counting",
+   "h2": "Can you count an AS and an A Level in the same subject?",
+   "html": "<p>Usually not. UCAS says universities generally count only the highest level of achievement in each subject, so someone with both an AS and an A Level in mathematics would <a href=\"https://www.ucas.com/sites/default/files/new_tariff_technical_faqs.pdf\" rel=\"noopener\">receive points only for the A Level</a>. In the calculator, leave out the AS Level if you are entering the full A Level in the same subject. An AS in a different subject can still be added.</p><p>Example: A Level Maths at A (48) plus AS Maths at A (20) counts as 48, not 68. A Level Maths at A plus AS Physics at A counts as 68 where the university accepts AS points.</p>"
+  },
+  {
    "id": "do-universities-use-points",
    "h2": "Do universities always ask for points?",
-   "html": "<p>Not always. Many courses list specific grades, such as AAB, so points are a useful way to compare offers rather than a guarantee. <a href=\"https://university.which.co.uk/advice_articles/how-do-i-calculate-ucas-points-based-on-your-predicted-grades\">Which? University</a> shows how predicted grades turn into points. Check each course page for its exact entry requirements.</p>"
+   "html": "<p>Not always. Many courses list specific grades, such as AAB, so points are a useful way to compare offers rather than a guarantee. While you are applying, you can enter predicted grades here to see what they add up to. Check each course page for its exact entry requirements.</p>"
   },
   {
    "id": "examples",
@@ -61,8 +66,8 @@
    "a": "AAA is 144 points, because an A is worth 48 points at A Level."
   },
   {
-   "q": "Does this calculator include IB or BTEC?",
-   "a": "Not yet. It covers A Levels only. For IB or BTEC, find the points in the official tables and add them to your total."
+   "q": "Which qualifications does this calculator cover?",
+   "a": "The calculator covers A Levels, AS Levels and IB Higher and Standard Level subjects. It does not include BTECs, T Levels or the Extended Project, so look those up in the official tariff tables and add them to your total."
   }
  ],
  "sources": [
@@ -77,6 +82,10 @@
   {
    "title": "Pearson: BTEC UCAS points",
    "url": "https://qualifications.pearson.com/en/support/support-topics/understanding-our-qualifications/comparing-btec-to-other-qualifications/btec-ucas-points.html"
+  },
+  {
+   "title": "UCAS Tariff technical FAQs (PDF)",
+   "url": "https://www.ucas.com/sites/default/files/new_tariff_technical_faqs.pdf"
   }
  ],
  "related": [

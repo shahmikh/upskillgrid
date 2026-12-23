@@ -13,7 +13,7 @@
  "h1": "GPA calculator and percentage converter (4.0 scale)",
  "description": "Free GPA calculator for the US 4.0 scale. Enter each course grade and its credit hours to get your GPA, or convert a percentage to a letter.",
  "published": "2026-12-17",
- "modified": "2026-12-17",
+ "modified": "2026-12-23",
  "read_min": 4,
  "card_summary": "Enter course grades and credit hours to get your 4.0 GPA, or convert a percentage to its letter grade.",
  "lead": "Pick the letter grade for each course and add its credit hours, and the calculator works out your GPA on the standard 4.0 scale. A percentage converter sits alongside it for turning a mark into a letter grade.",
@@ -32,7 +32,7 @@
   {
    "id": "credit-hours",
    "h2": "How is GPA calculated with credit hours?",
-   "html": "<p>Multiply each course's grade points by its credit hours, add those totals together, then divide by the total credit hours. A 4-credit B (3.0 points) contributes 12 quality points, which counts for more than a 1-credit A. Your cumulative GPA covers every term, not just the latest one.</p>"
+   "html": "<p>Multiply each course's grade points by its credit hours, add those totals together, then divide by the total credit hours. A 4-credit B (3.0 points) contributes 12 quality points, which counts for more than a 1-credit A. Your cumulative GPA covers every term, not just the latest one.</p><p>Credits must be zero or more. If a credit box holds a negative number or a number above 20, the calculator shows an error instead of a GPA.</p>"
   },
   {
    "id": "percent-to-letter",

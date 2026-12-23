@@ -5,52 +5,52 @@
  "h1": "How to Use ChatGPT Study Mode (and Similar Modes in Gemini and Claude)",
  "description": "ChatGPT study mode is free and teaches step by step instead of giving answers. Learn how to turn it on, what to ask, and how it compares with Gemini and Claude.",
  "published": "2026-08-30",
- "modified": "2026-12-08",
+ "modified": "2026-12-23",
  "read_min": 7,
  "card_summary": "Study mode makes ChatGPT ask you questions instead of giving answers. Here is how to turn it on and use it well.",
- "lead": "ChatGPT study mode is a free setting that makes ChatGPT behave like a tutor. Instead of giving you the answer, it asks what you already know, guides you one step at a time and checks your understanding. To turn it on, open the plus menu in a chat and choose Study, or type @study. It works on every plan, including free. Gemini and Claude have similar modes called Guided Learning and learning mode.",
+ "lead": "ChatGPT study mode is a free setting that makes ChatGPT behave like a tutor. Instead of giving you the answer, it asks what you already know, guides you one step at a time and checks your understanding. To turn it on, open the plus menu in a chat and choose Study, or type @study. It works across ChatGPT plans on the web, iPhone and Android. Gemini has a similar feature called Guided Learning, and Claude has a Learning skill.",
  "takeaways": [
-  "Study mode is free on all ChatGPT plans and needs no separate app.",
-  "It guides you with questions and hints instead of full answers.",
-  "You can switch it off at any time, so it only helps if you choose to stay in it.",
-  "Gemini's Guided Learning and Claude's learning mode work in a similar way."
+  "Study mode works across ChatGPT plans, including free, and needs no separate app.",
+  "It guides you with questions and hints, although it can sometimes still give a direct answer.",
+  "Parents can schedule Study hours for a linked teen account, and some school workspaces can require study mode.",
+  "Gemini's Guided Learning and Claude's Learning skill work in a similar way."
  ],
  "sections": [
   {
    "id": "what",
    "h2": "What is ChatGPT study mode?",
-   "html": "<p>OpenAI launched study mode in July 2025 to answer a fair criticism: students were using ChatGPT to get homework answers without learning anything. <a href=\"https://www.implicator.ai/openai-unveils-study-mode-to-curb-cheating-and-reclaim-trust-in-the-classroom/\" rel=\"noopener\">Implicator's report on the launch</a> explains that study mode is free for all ChatGPT users, including the free tier, and that it was aimed first at college students but works for high school students too. Users must be 13 or older, with parental consent for ages 13 to 17.</p><figure class=\"post-figure post-shot\"><img src=\"img/chatgpt-study-mode-guide-shot1.webp\" alt=\"OpenAI help page saying study mode is available across ChatGPT plans\" width=\"604\" height=\"284\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of OpenAI's study mode help page, taken 17 December 2026.</figcaption></figure><p><a href=\"https://pearson.com/international-schools/international-schools-blog/2026/02/what-is-gemini_s-guided-learning-and-chatgpts-study-mode-.html\" rel=\"noopener\">Pearson's guide for international schools</a> describes the idea well: these tools are designed to slow students down and guide them through the learning process step by step, focusing on learning, not output.</p>"
+   "html": "<p>OpenAI <a href=\"https://openai.com/index/chatgpt-study-mode/\" rel=\"noopener\">introduced study mode on 29 July 2025</a> as a way to work through a problem step by step instead of just getting an answer. <a href=\"https://help.openai.com/en/articles/11780217-study-mode-faq\" rel=\"noopener\">OpenAI's help page</a> says it is available across ChatGPT plans on the web, iOS and Android, in regular chats and Temporary Chats. It is not available inside custom GPTs or projects.</p><figure class=\"post-figure post-shot\"><img src=\"img/chatgpt-study-mode-guide-shot1.webp\" alt=\"OpenAI help page saying study mode is available across ChatGPT plans\" width=\"604\" height=\"284\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of OpenAI's study mode help page, taken 17 December 2026.</figcaption></figure><p>It uses the same message limits as a normal chat, so it does not give you extra messages on the free plan.</p>"
   },
   {
    "id": "on",
    "h2": "How do you turn study mode on?",
-   "html": "<p><a href=\"https://echai.ventures/how-founders-use-ai/learning-with-ai/which-ai-assistants-have-a-study-or-learning-mode-and-how-do-i-turn-it-on\" rel=\"noopener\">Echai's walkthrough</a> lists three ways: type @study in the message box, pick Study from the plus menu, or open chatgpt.com/studymode. It works on any plan, including free, on phones and in a browser.</p><ol><li>Sign in to ChatGPT. A free account is enough.</li><li>Start a new chat and switch study mode on using one of the methods above.</li><li>Say what you are studying and at what level, for example 'IGCSE Computer Science, binary and hexadecimal'.</li><li>Upload your notes, a worksheet or a past paper question if you have one.</li><li>Answer its questions honestly. If you do not know, say so, and it will back up a step.</li></ol>"
+   "html": "<p>These steps come from <a href=\"https://help.openai.com/en/articles/11780217-study-mode-faq\" rel=\"noopener\">OpenAI's help page</a>, checked on 23 December 2026. Menus can vary by app version.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Device</th><th>How to turn it on</th></tr></thead><tbody><tr><td>Web</td><td>Type @study at the start of your message, or select + and search for Study. You can also open chatgpt.com/studymode</td></tr><tr><td>iPhone or iPad</td><td>Type @study and select Study</td></tr><tr><td>Android</td><td>Type @study and select Study, or select + and search for Study</td></tr></tbody></table></div><ol><li>Sign in to ChatGPT. A free account is enough.</li><li>Start a new chat and switch study mode on using one of the methods above.</li><li>Say what you are studying and at what level, for example 'IGCSE Computer Science, binary and hexadecimal'.</li><li>Upload your notes, a worksheet or a past paper question if you have one.</li><li>Answer its questions honestly. If you do not know, say so, and it will back up a step.</li></ol><p>To turn it off, remove Study from the message box.</p>"
   },
   {
    "id": "ask",
    "h2": "What should you ask in study mode?",
-   "html": "<p>Study mode works best when you give it a clear goal. These prompts work well in my own lessons:</p><ul><li>'I have a test on recursion on Friday. Find out what I already know, then teach me the gaps.'</li><li>'Here is a past paper question. Do not solve it. Ask me questions until I can.'</li><li>'Quiz me on these notes, one question at a time, and make the questions harder when I get them right.'</li><li>'I think the answer is 42. Do not tell me if I am right. Ask me to explain my working.'</li><li>'Explain this to me as if I were 12, then ask me to explain it back.'</li></ul><p>The last one uses a proven technique: explaining an idea in your own words shows you exactly where your understanding stops. For more patterns, read <a href=\"blog-prompt-writing-basics\">prompt writing basics</a>.</p>"
+   "html": "<p>Study mode works best when you give it a clear goal. Try prompts like these:</p><ul><li>'I have a test on recursion on Friday. Find out what I already know, then teach me the gaps.'</li><li>'Here is a past paper question. Do not solve it. Ask me questions until I can.'</li><li>'Quiz me on these notes, one question at a time, and make the questions harder when I get them right.'</li><li>'I think the answer is 42. Do not tell me if I am right. Ask me to explain my working.'</li><li>'Explain this to me as if I were 12, then ask me to explain it back.'</li></ul><p>Explaining an idea in your own words shows you where your understanding stops. For more patterns, read <a href=\"blog-prompt-writing-basics\">prompt writing basics</a>.</p>"
   },
   {
    "id": "others",
    "h2": "How do Gemini and Claude compare?",
-   "html": "<p>All three major assistants now have a tutoring mode. <a href=\"https://glasp.ai/articles/ai-study-modes-compared\" rel=\"noopener\">Glasp's comparison of AI study modes</a> notes that ChatGPT Study Mode launched in July 2025, Gemini Guided Learning in August 2025 and Claude's learning mode in April 2025, and that each uses guided questioning instead of direct answers.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th></th><th>ChatGPT Study Mode</th><th>Gemini Guided Learning</th><th>Claude learning mode</th></tr></thead><tbody><tr><td>Style</td><td>Conversational tutor</td><td>More visual, with diagrams, videos and quizzes</td><td>Short questions that make you reason</td></tr><tr><td>Free access</td><td>Yes, on every plan</td><td>Yes, with usage limits</td><td>Check your plan or university account</td></tr><tr><td>Good for</td><td>Any subject, quick practice</td><td>Visual topics and revision</td><td>Essays, code and documents</td></tr></tbody></table></div><p>Glasp also reports that Google's free year of AI Pro for students ended in March 2026, so heavy Gemini users may hit free limits sooner. For a full look at what each free plan includes, see <a href=\"blog-chatgpt-vs-gemini-vs-claude-free-plans\">ChatGPT vs Gemini vs Claude free plans</a>.</p>"
+   "html": "<p>Gemini and Claude both offer a tutoring style of chat, but you turn them on in different ways.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th></th><th>ChatGPT study mode</th><th>Gemini Guided Learning</th><th>Claude Learning skill</th></tr></thead><tbody><tr><td>Where to find it</td><td>@study, or the + menu</td><td>Add Files button, then More tools, then Guided Learning</td><td>Customize, then Skills, then browse for Learning</td></tr><tr><td>Signed in?</td><td>A free account is enough</td><td>You must be signed in</td><td>You need a Claude account</td></tr><tr><td>Official instructions</td><td><a href=\"https://help.openai.com/en/articles/11780217-study-mode-faq\" rel=\"noopener\">OpenAI</a></td><td><a href=\"https://support.google.com/gemini/answer/16448384?hl=en\" rel=\"noopener\">Google</a></td><td><a href=\"https://support.claude.com/en/articles/10181068-configure-and-use-styles\" rel=\"noopener\">Anthropic</a></td></tr></tbody></table></div><p>Google says its learning features are still being released in the Gemini mobile app, so use gemini.google.com if you cannot see them. Anthropic is moving Claude's old Learning style into a skill, so older guides that mention a style menu may not match what you see. Its help page does not say which plans include the skill.</p><p>For a full look at what each free plan includes, see <a href=\"blog-chatgpt-vs-gemini-vs-claude-free-plans\">ChatGPT vs Gemini vs Claude free plans</a>.</p>"
   },
   {
    "id": "limits",
    "h2": "What are the limits of study mode?",
-   "html": "<ul><li><strong>It is optional.</strong> Implicator points out that teachers and parents cannot lock a student into study mode. One click returns you to normal answers, so the discipline is yours.</li><li><strong>It can be wrong.</strong> It may accept a flawed explanation or teach a method your exam board does not use. Check against your textbook and mark schemes.</li><li><strong>It does not know your syllabus unless you tell it.</strong> Name the exam board and paste the relevant specification points.</li><li><strong>It is not a substitute for practice papers.</strong> Use it to understand, then test yourself under timed conditions.</li></ul><p>If you want answers grounded only in your own notes, pair study mode with NotebookLM; see <a href=\"blog-how-to-use-notebooklm-for-studying\">how to use NotebookLM for studying</a>.</p>"
+   "html": "<ul><li><strong>It is usually optional.</strong> A parent can set Study hours for a linked teen account, which start new chats in study mode, but <a href=\"https://help.openai.com/en/articles/11780217-study-mode-faq\" rel=\"noopener\">the teen can still turn it off in that chat</a>. In some school workspaces an administrator can require it. For everyone else, the discipline is yours.</li><li><strong>It can still give answers.</strong> OpenAI says it may sometimes answer directly. If it does, ask for a hint or a quiz instead.</li><li><strong>It can be wrong.</strong> It may accept a flawed explanation or teach a method your exam board does not use. Check against your textbook and mark schemes.</li><li><strong>It does not know your syllabus unless you tell it.</strong> Name the exam board and paste the relevant specification points.</li><li><strong>It is not a substitute for practice papers.</strong> Use it to understand, then test yourself under timed conditions.</li></ul><p>If you want answers grounded only in your own notes, pair study mode with NotebookLM; see <a href=\"blog-how-to-use-notebooklm-for-studying\">how to use NotebookLM for studying</a>.</p>"
   },
   {
    "id": "routine",
    "h2": "What is a good study routine with it?",
-   "html": "<ol><li>Read the topic in your notes first, for ten minutes, without AI.</li><li>Open study mode and ask it to find your gaps on that topic.</li><li>Work through two or three exam-style questions with hints only.</li><li>Finish by asking for a five-question quiz with no hints, and write down anything you missed.</li><li>Review those missed points two days later.</li></ol><p>Thirty minutes of this beats two hours of re-reading. To schedule it across all your subjects, use <a href=\"blog-how-to-use-ai-to-make-a-study-plan\">an AI study plan</a>.</p>"
+   "html": "<ol><li>Read the topic in your notes first, for ten minutes, without AI.</li><li>Open study mode and ask it to find your gaps on that topic.</li><li>Work through two or three exam-style questions with hints only.</li><li>Finish by asking for a five-question quiz with no hints, and write down anything you missed.</li><li>Review those missed points two days later.</li></ol><p>To schedule it across all your subjects, use <a href=\"blog-how-to-use-ai-to-make-a-study-plan\">an AI study plan</a>.</p>"
   }
  ],
  "faq": [
   {
    "q": "Is ChatGPT study mode free?",
-   "a": "Yes. Study mode is included on every ChatGPT plan, including the free one, at no extra charge."
+   "a": "Yes. OpenAI says study mode is available across ChatGPT plans, including free. It uses the same message limits as a normal chat."
   },
   {
    "q": "How do I turn on study mode in ChatGPT?",
@@ -63,20 +63,20 @@
  ],
  "sources": [
   {
-   "title": "OpenAI unveils Study Mode, Implicator",
-   "url": "https://www.implicator.ai/openai-unveils-study-mode-to-curb-cheating-and-reclaim-trust-in-the-classroom/"
+   "title": "Using study mode in ChatGPT, OpenAI",
+   "url": "https://help.openai.com/en/articles/11780217-study-mode-faq"
   },
   {
-   "title": "What is Gemini's Guided Learning and ChatGPT's Study mode?, Pearson",
-   "url": "https://pearson.com/international-schools/international-schools-blog/2026/02/what-is-gemini_s-guided-learning-and-chatgpts-study-mode-.html"
+   "title": "Introducing study mode, OpenAI",
+   "url": "https://openai.com/index/chatgpt-study-mode/"
   },
   {
-   "title": "AI study modes compared, Glasp",
-   "url": "https://glasp.ai/articles/ai-study-modes-compared"
+   "title": "Use learning tools in Gemini Apps, Google",
+   "url": "https://support.google.com/gemini/answer/16448384?hl=en"
   },
   {
-   "title": "Which AI assistants have a study or learning mode?, Echai",
-   "url": "https://echai.ventures/how-founders-use-ai/learning-with-ai/which-ai-assistants-have-a-study-or-learning-mode-and-how-do-i-turn-it-on"
+   "title": "Configure and use styles, Anthropic",
+   "url": "https://support.claude.com/en/articles/10181068-configure-and-use-styles"
   }
  ],
  "related": [

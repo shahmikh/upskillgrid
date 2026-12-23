@@ -9,6 +9,8 @@ Follow the SEO skill in `blog-routine/seo/` every time.
 2. **Read the rules.** `blog-routine/seo/SKILL.md`, `references/content-playbook.md`, `references/technical-schema.md`, and `blog-routine/topics.md`.
 3. **Pick the topic.** First unused topic in the backlog that does not overlap an existing post. If fewer than 4 remain, add 6 new ones across the four categories: `ai-tools`, `how-to`, `free-courses`, `career-skills`.
 4. **Research with real sources.** Official pages first (the company, university or platform). Use only URLs you actually fetched this run. Check every price, trial length, pass mark and date against the page. If a fact cannot be verified, leave it out.
+   - Limits, prices, exam rules, dates and percentages need a first-party page (the provider, exam board or university). If only a blog has the number, leave the number out or say plainly that it is a third-party report. Never cite test or staging hosts.
+   - For exams, check the current exam year and whether it is digital or on paper.
 5. **Non-commodity angle.** A comparison table, a decision framework, tested steps, or a clear opinion with the reason. Label example numbers as examples.
 6. **Write the post** as `blog-routine/posts/<slug>.json`, copying the shape of an existing file. Rules:
    - Title at most 60 characters. Description 140 to 160 characters. Category is one of the four above.
@@ -16,6 +18,9 @@ Follow the SEO skill in `blog-routine/seo/` every time.
    - 900 to 1,800 words. Never pad.
    - No invented statistics, studies, quotes, reviews or success stories. No first-person anecdotes that are not plainly true.
    - Confirmed author facts only: Preply Super Tutor, top 10% of computer science tutors on Preply, Oxford University Press trained, mechatronics engineering background, teaches IGCSE, GCSE, Cambridge AS & A Level, IB (SL & HL) and AP (CSA & CSP) Computer Science, Python and Java. Do not use the old "top 15%" figure.
+   - Do not write "in my lessons", "my students" or "I see" lines. Only the owner can supply those.
+   - Give the reader one thing to try, with an answer in `<details>`. Run every code sample or query first and state the date. Never say something was tested if it was not.
+   - Keep the lead, takeaways, body, FAQ, tables and images consistent when a fact changes. Rerun `images.py --force` if takeaways changed.
    - No banned filler (see build.py), no em or en dashes, US English.
    - Set `published` and `modified` to today's date and add `"pin": 1`, so the new post is listed at the top with the other pinned posts.
    - Optional `tutor_tip`: one or two sentences of practical study advice from the author, written as advice, never as an invented story about a student.
@@ -40,3 +45,7 @@ Follow the SEO skill in `blog-routine/seo/` every time.
 
 ## Listing order
 Posts sort by `pin` first, then publish date (newest first). Posts with `"pin": 1` are listed above the rest on the blog and home pages, whatever their date. Remove the field to return a post to normal date order.
+
+## Static pages
+- About, contact, editorial policy, privacy and terms show the date in `blog-routine/static_lastmod.json`, which the sitemap also uses. Change it only when the page text really changes.
+- Add a line under "Recent corrections" in the editorial policy when a published fact is corrected.

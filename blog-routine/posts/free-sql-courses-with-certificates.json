@@ -5,8 +5,8 @@
  "h1": "Free SQL Courses With Certificates: Four Where the Certificate Is Free Too",
  "description": "Four SQL courses where the certificate is free too: CS50 SQL, freeCodeCamp Relational Databases, Oracle Dev Gym and Kaggle, with a table to pick the right one.",
  "published": "2026-12-15",
- "modified": "2026-12-15",
- "read_min": 7,
+ "modified": "2026-12-23",
+ "read_min": 8,
  "pin": 1,
  "card_summary": "CS50 SQL, freeCodeCamp, Oracle Dev Gym and Kaggle all give a free SQL certificate. Compare effort, database and best fit.",
  "lead": "Four well-known SQL courses give you a certificate without paying anything: Harvard's CS50 Introduction to Databases with SQL, freeCodeCamp's Relational Databases certification, Oracle Dev Gym's Databases for Developers: Foundations, and Kaggle's Intro to SQL. Pick by goal: Kaggle for a quick start in data analysis, Oracle for short weekly practice, freeCodeCamp for a verified exam-based certificate, and CS50 SQL for the deepest grounding in database design.",
@@ -48,6 +48,11 @@
    "id": "choose",
    "h2": "Which free SQL course should you take first?",
    "html": "<p>Start with the course that matches your goal and the time you really have each week. Use this quick decision guide:</p><ol><li><strong>You have 30 minutes a week and no SQL at all:</strong> Oracle Dev Gym Foundations.</li><li><strong>You want to analyze data for a project or job soon:</strong> Kaggle Intro to SQL, then Advanced SQL.</li><li><strong>You are aiming at developer roles:</strong> freeCodeCamp Relational Databases, since the exam and projects carry more weight.</li><li><strong>You study computer science, or want to design databases properly:</strong> CS50 SQL. It is the hardest, and it covers schema design, optimization and scaling, which the short courses skip.</li></ol><p>You can also stack them. A sensible order is Oracle or Kaggle to learn the basic queries, then CS50 SQL or freeCodeCamp for depth and a stronger certificate.</p>"
+  },
+  {
+   "id": "challenge",
+   "h2": "Can you solve this short SQL challenge?",
+   "html": "<p>Use this original exercise to check your level before you pick a course. List every student with the number of papers they passed (50 or more), including students who passed none.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>students.id</th><th>students.name</th></tr></thead><tbody><tr><td>1</td><td>Ana</td></tr><tr><td>2</td><td>Ben</td></tr><tr><td>3</td><td>Chi</td></tr><tr><td>4</td><td>Dev</td></tr></tbody></table></div><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>results.student_id</th><th>results.paper</th><th>results.mark</th></tr></thead><tbody><tr><td>1</td><td>P1</td><td>72</td></tr><tr><td>1</td><td>P2</td><td>55</td></tr><tr><td>2</td><td>P1</td><td>48</td></tr><tr><td>2</td><td>P2</td><td>61</td></tr><tr><td>3</td><td>P1</td><td>39</td></tr></tbody></table></div><details><summary>Show the answer and two common mistakes</summary><pre><code>SELECT s.name, COUNT(r.mark) AS passes\nFROM students s\nLEFT JOIN results r\n  ON r.student_id = s.id AND r.mark &gt;= 50\nGROUP BY s.id\nORDER BY s.name;</code></pre><p>Result: Ana 2, Ben 1, Chi 0, Dev 0. We ran all three versions in SQLite 3.53.1 on 23 December 2026.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Change</th><th>Result</th><th>Why</th></tr></thead><tbody><tr><td>Move <code>r.mark &gt;= 50</code> into a <code>WHERE</code> clause</td><td>Ana 2, Ben 1</td><td><code>WHERE</code> runs after the join and removes the rows with no pass, so Chi and Dev disappear</td></tr><tr><td>Use <code>COUNT(*)</code></td><td>Ana 2, Ben 1, Chi 1, Dev 1</td><td><code>COUNT(*)</code> counts the empty joined row; <code>COUNT(r.mark)</code> ignores it</td></tr></tbody></table></div><p>If the first mistake surprised you, choose a course that spends time on joins, such as Oracle Dev Gym or CS50 SQL.</p></details>"
   },
   {
    "id": "value",

@@ -5,13 +5,13 @@
  "h1": "Cisco IT Essentials vs CompTIA A+: which one do you need?",
  "description": "Cisco IT Essentials is a course and CompTIA A+ is a certification. Learn how they differ, what each costs, and why IT Essentials is a route into the A+ exams.",
  "published": "2026-11-08",
- "modified": "2026-11-09",
+ "modified": "2026-12-23",
  "read_min": 7,
  "card_summary": "IT Essentials is a Cisco course and A+ is a CompTIA certification. Here is how they differ and how to use one to get the other.",
  "lead": "Cisco IT Essentials and CompTIA A+ are not alternatives. IT Essentials is a training course from Cisco Networking Academy that ends with a Cisco digital badge, and Cisco says it helps you prepare for CompTIA A+. CompTIA A+ is the certification itself: two exams, Core 1 (220-1201) and Core 2 (220-1202), that employers ask for in IT support job ads. If you want a job, A+ is the credential to aim for, and IT Essentials is one structured way to study for it.",
  "takeaways": [
   "IT Essentials is a course with a Cisco badge. A+ is an industry certification.",
-  "Cisco lists IT Essentials at about 70 hours with no prerequisites, and says it helps you prepare for CompTIA A+.",
+  "Cisco's 2025 pathway lists a IT Support Career Path (30 hours, self-paced) and IT Support Essentials (56 hours, instructor-led), so check which version your academy runs.",
   "A+ needs two exams: Core 1 (pass mark 675/900) and Core 2 (pass mark 700/900), each up to 90 questions in 90 minutes.",
   "An A+ exam voucher costs $265 per exam in the US, so the full certification is about $530 before discounts.",
   "Best route for most beginners: study with IT Essentials or another course, then sit both A+ exams."
@@ -20,12 +20,12 @@
   {
    "id": "difference",
    "h2": "What is the difference between Cisco IT Essentials and CompTIA A+?",
-   "html": "<p>The short answer: one teaches, the other tests. Here is how they compare side by side:</p><figure class=\"post-figure post-shot\"><img src=\"img/cisco-it-essentials-vs-comptia-a-plus-shot1.webp\" alt=\"CompTIA A+ V15 exam details for Core 1 and Core 2\" width=\"1084\" height=\"518\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of CompTIA's A+ page, taken 17 December 2026. A+ needs two paid exams, unlike Cisco's free IT Essentials course.</figcaption></figure><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th></th><th>Cisco IT Essentials</th><th>CompTIA A+</th></tr></thead><tbody><tr><th>What it is</th><td>A training course</td><td>A professional certification (two exams)</td></tr><tr><th>Made by</th><td>Cisco Networking Academy</td><td>CompTIA</td></tr><tr><th>What you get</th><td>A Cisco digital badge</td><td>The CompTIA A+ certification, valid for 3 years</td></tr><tr><th>How long</th><td>About 70 hours of study</td><td>Two 90-minute exams, up to 90 questions each</td></tr><tr><th>How you pass</th><td>Finish the course and its assessments</td><td>675/900 on Core 1 and 700/900 on Core 2</td></tr><tr><th>Cost</th><td>Depends on the academy that runs it</td><td>$265 per exam voucher in the US</td></tr><tr><th>Asked for in job ads</th><td>Rarely by name</td><td>Often, for help desk and IT support roles</td></tr></tbody></table></div><p>A common question from people who finish IT Essentials is whether their Cisco badge counts as A+. It does not. The badge shows you completed a Cisco course. A+ is a separate, vendor-neutral certification you only get by passing CompTIA's two exams.</p>"
+   "html": "<p>The short answer: one teaches, the other tests. Here is how they compare side by side:</p><figure class=\"post-figure post-shot\"><img src=\"img/cisco-it-essentials-vs-comptia-a-plus-shot1.webp\" alt=\"CompTIA A+ V15 exam details for Core 1 and Core 2\" width=\"1084\" height=\"518\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of CompTIA's A+ page, taken 17 December 2026. A+ needs two paid exams, unlike Cisco's free IT Essentials course.</figcaption></figure><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th></th><th>Cisco IT Essentials</th><th>CompTIA A+</th></tr></thead><tbody><tr><th>What it is</th><td>A training course</td><td>A professional certification (two exams)</td></tr><tr><th>Made by</th><td>Cisco Networking Academy</td><td>CompTIA</td></tr><tr><th>What you get</th><td>A Cisco digital badge</td><td>The CompTIA A+ certification, valid for 3 years</td></tr><tr><th>How long</th><td>Depends on the version; see below</td><td>Two 90-minute exams, up to 90 questions each</td></tr><tr><th>How you pass</th><td>Finish the course and its assessments</td><td>675/900 on Core 1 and 700/900 on Core 2</td></tr><tr><th>Cost</th><td>Depends on the academy that runs it</td><td>$265 per exam voucher in the US</td></tr><tr><th>Asked for in job ads</th><td>Rarely by name</td><td>Often, for help desk and IT support roles</td></tr></tbody></table></div><p>A common question from people who finish IT Essentials is whether their Cisco badge counts as A+. It does not. The badge shows you completed a Cisco course. A+ is a separate, vendor-neutral certification you only get by passing CompTIA's two exams.</p>"
   },
   {
    "id": "it-essentials",
    "h2": "What is Cisco IT Essentials?",
-   "html": "<p>IT Essentials is Cisco Networking Academy's course on computer hardware, software, operating systems, networking basics and security, plus the soft skills used in IT support. Cisco's <a href=\"https://prelogin-test.netacad.com/ja/courses/os-it/it-essentials\" rel=\"noopener\">IT Essentials course page</a> lists it at about 70 hours, with no prerequisites or prior computer knowledge needed, and says it helps you prepare for the CompTIA A+ certification. It also uses Cisco's simulation tools so you can practise troubleshooting hands-on.</p><p>When you finish, you get the IT Essentials digital badge. Cisco's <a href=\"https://credly.com/org/cisco/badge/it-essentials\" rel=\"noopener\">badge listing on Credly</a> describes it as confirming that you completed the course and earned this student-level credential. It is a good thing to show on LinkedIn, but it is a course badge, not a professional certification.</p><p>The course is often run by schools and colleges that are Networking Academy members, so cost and format depend on where you take it. If you want something free and self-paced first, Cisco's shorter courses such as Computer Hardware Basics and Operating System Basics are also aimed at A+ preparation, according to <a href=\"https://unstop.com/blog/cisco-free-upskilling-courses/amp\" rel=\"noopener\">Unstop's guide to Cisco's free courses</a>.</p>"
+   "html": "<p>IT Essentials is Cisco Networking Academy's course on computer hardware, software, operating systems, networking basics and security, plus the soft skills used in IT support. It is aimed at beginners and has long been used as preparation for CompTIA A+.</p><p><strong>Check the version.</strong> A <a href=\"https://www.netacad.com/authoring-resources/courses/ff9e491c-49be-4734-803e-a79e6e83dab1/850c6c9b-b788-4915-b7d1-ac915f584548/en-US/assets/IPD%20-%20Shaping%20Future%20Tech%20Careers%20Empowering%20Educators%20with%20Cisco%20Certification-Aligned%20Pathways_en-US_1755107650203.pdf\" rel=\"noopener\">2025 Cisco Networking Academy pathway document</a> lists two courses for IT support: the IT Support Career Path (self-paced, 30 hours) and IT Support Essentials (instructor-led, 56 hours plus optional labs). If your school still says \"IT Essentials\", ask which course and which A+ exam version it matches.</p><p>When you finish, you get the IT Essentials digital badge. Cisco's <a href=\"https://credly.com/org/cisco/badge/it-essentials\" rel=\"noopener\">badge listing on Credly</a> describes it as confirming that you completed the course and earned this student-level credential. It is a good thing to show on LinkedIn, but it is a course badge, not a professional certification.</p><p>The course is often run by schools and colleges that are Networking Academy members, so cost and format depend on where you take it. If you want something free and self-paced first, Cisco's shorter courses such as Computer Hardware Basics and Operating System Basics are also aimed at A+ preparation, according to <a href=\"https://unstop.com/blog/cisco-free-upskilling-courses/amp\" rel=\"noopener\">Unstop's guide to Cisco's free courses</a>.</p>"
   },
   {
    "id": "comptia-a-plus",
@@ -59,10 +59,6 @@
  ],
  "sources": [
   {
-   "title": "IT Essentials course page, Cisco Networking Academy",
-   "url": "https://prelogin-test.netacad.com/ja/courses/os-it/it-essentials"
-  },
-  {
    "title": "IT Essentials badge, Cisco on Credly",
    "url": "https://credly.com/org/cisco/badge/it-essentials"
   },
@@ -81,6 +77,10 @@
   {
    "title": "About the CompTIA A+ certification, Open Exam Prep",
    "url": "https://open-exam-prep.com/study-guides/comptia-a-plus/introduction/about-comptia-a-plus"
+  },
+  {
+   "title": "Certification-aligned pathways (PDF, 2025), Cisco Networking Academy",
+   "url": "https://www.netacad.com/authoring-resources/courses/ff9e491c-49be-4734-803e-a79e6e83dab1/850c6c9b-b788-4915-b7d1-ac915f584548/en-US/assets/IPD%20-%20Shaping%20Future%20Tech%20Careers%20Empowering%20Educators%20with%20Cisco%20Certification-Aligned%20Pathways_en-US_1755107650203.pdf"
   }
  ],
  "related": [

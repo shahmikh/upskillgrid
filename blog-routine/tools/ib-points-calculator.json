@@ -13,7 +13,7 @@
  "h1": "IB points calculator: your diploma score out of 45",
  "description": "Free IB points calculator. Enter your 6 subject grades, TOK and extended essay to get your total out of 45 and check every IB diploma pass condition.",
  "published": "2026-11-07",
- "modified": "2026-11-07",
+ "modified": "2026-12-23",
  "read_min": 6,
  "card_summary": "Enter your 6 subject grades plus TOK and EE to see your total out of 45 and whether you meet every diploma condition.",
  "lead": "Enter a grade from 1 to 7 for each of your six subjects, choose HL or SL, then add your theory of knowledge (TOK) and extended essay (EE) grades. The calculator adds your subject points (up to 42) to your core points (up to 3) for a total out of 45, and checks all eight conditions the IB uses to decide whether you are awarded the diploma.",
@@ -37,7 +37,7 @@
   {
    "id": "pass-conditions",
    "h2": "What do you need to pass the IB diploma?",
-   "html": "<p>The IB lists these conditions on its <a href=\"https://ibo.org/about-the-ib/what-it-means-to-be-an-ib-student/recognizing-student-achievement/about-assessment/dp-passing-criteria/\" rel=\"noopener\">passing criteria page</a>. You must meet all of them, and the calculator checks each one for you:</p><ul><li>CAS requirements are met.</li><li>At least 24 points in total.</li><li>A grade in every subject, TOK and the extended essay, with no E in TOK or the EE.</li><li>No grade 1 in any subject.</li><li>No more than two grade 2s.</li><li>No more than three grades of 3 or below.</li><li>At least 12 points at HL. If you take four HL subjects, your three highest HL grades count.</li><li>At least 9 points at SL. If you take two SL subjects, you need at least 5 points at SL.</li></ul><p>This is why a student can have 26 points and still miss the diploma: HL grades of 5, 4 and 2 add up to only 11.</p>"
+   "html": "<p>The IB lists these conditions on its <a href=\"https://ibo.org/about-the-ib/what-it-means-to-be-an-ib-student/recognizing-student-achievement/about-assessment/dp-passing-criteria/\" rel=\"noopener\">passing criteria page</a>. You must meet all of them, and the calculator checks each one for you:</p><ul><li>CAS requirements are met.</li><li>At least 24 points in total.</li><li>A grade in every subject, TOK and the extended essay, with no E in TOK or the EE.</li><li>No grade 1 in any subject.</li><li>No more than two grade 2s.</li><li>No more than three grades of 3 or below.</li><li>At least 12 points at HL. If you take four HL subjects, your three highest HL grades count.</li><li>At least 9 points at SL. If you take two SL subjects, you need at least 5 points at SL. The calculator switches between the two rules for you.</li></ul><p>This is why a student can have 26 points and still miss the diploma: HL grades of 5, 4 and 2 add up to only 11.</p>"
   },
   {
    "id": "good-score",
@@ -47,17 +47,17 @@
   {
    "id": "use-predicted",
    "h2": "How should you use this calculator with predicted grades?",
-   "html": "<p>Enter your predicted grades first, then set a target score. The calculator shows how many grade steps you still need and which conditions you are close to failing.</p><ul><li><strong>Look at the HL line first.</strong> A low HL grade causes more failed diplomas than a low total, because the 12-point HL rule is easy to miss.</li><li><strong>Do not ignore the core.</strong> Moving TOK and the EE from C and C to B and B adds 1 point, which is often easier than raising a subject grade.</li><li><strong>Plan for one grade lower.</strong> Final grades can come in below predictions, so make sure you still pass with one subject one grade lower.</li></ul><p>If you take IB Computer Science, our <a href=\"ap-computer-science-score-calculator\">AP Computer Science score calculator</a> may also help if you are comparing AP and IB options.</p>"
+   "html": "<p>Enter your predicted grades first, then set a target score. The calculator shows how many grade steps you still need and which conditions you are close to failing.</p><ul><li><strong>Look at the HL line first.</strong> The 12-point HL rule is separate from your total, so it is easy to miss.</li><li><strong>Do not ignore the core.</strong> Moving TOK and the EE from C and C to B and B adds 1 point, which is often easier than raising a subject grade.</li><li><strong>Plan for one grade lower.</strong> Final grades can come in below predictions, so make sure you still pass with one subject one grade lower.</li></ul><p>If you take IB Computer Science, our <a href=\"ap-computer-science-score-calculator\">AP Computer Science score calculator</a> may also help if you are comparing AP and IB options.</p>"
   }
  ],
  "faq": [
   {
    "q": "Is 24 points enough to pass the IB diploma?",
-   "a": "Only if you also meet every other condition. You also need at least 12 points at HL, at least 9 at SL, no grade 1, no more than two grade 2s, no more than three grades of 3 or below, no E in TOK or the extended essay, and CAS completed."
+   "a": "Only if you also meet every other condition: at least 12 points at HL, at least 9 points at SL (or at least 5 if you take only two SL subjects), no grade 1, no more than two grade 2s, no more than three grades of 3 or below, no E in TOK or the extended essay, and CAS completed."
   },
   {
    "q": "Do HL subjects count for more points than SL?",
-   "a": "No. A grade at HL and the same grade at SL add the same number of points. HL only matters for the separate rule that you need at least 12 points across your HL subjects."
+   "a": "No. A grade at HL and the same grade at SL add the same number of points. HL matters for a separate rule: you need at least 12 points from HL subjects, and if you take four, only your three highest HL grades count towards that 12."
   },
   {
    "q": "How many core points do a B in TOK and a C in the extended essay give?",

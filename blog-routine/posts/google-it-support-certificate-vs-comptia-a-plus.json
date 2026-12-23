@@ -5,7 +5,7 @@
  "h1": "Google IT Support Certificate vs CompTIA A+: Which Is Better for Beginners?",
  "description": "Google IT Support Certificate or CompTIA A+? Compare cost, time, exams and how employers see each one, and learn why many beginners end up doing both in order.",
  "published": "2026-08-17",
- "modified": "2026-12-08",
+ "modified": "2026-12-23",
  "read_min": 7,
  "card_summary": "One is a guided course with no exam; the other is a proctored certification. See which suits your budget and goal.",
  "lead": "The Google IT Support Certificate is a guided online course, while CompTIA A+ is a proctored certification that employers list in job adverts. Google's certificate is cheaper and easier to start: about US$49 a month on Coursera, with no final exam. A+ needs two exams and more self-study, but it carries more weight on a CV. Many beginners take the Google course to learn, then sit A+ to prove it.",
@@ -24,7 +24,7 @@
   {
    "id": "google",
    "h2": "What does the Google IT Support Certificate involve?",
-   "html": "<p>According to <a href=\"https://onlinecerthub.com/google-it-support-certificate-jobs/\" rel=\"noopener\">Online Cert Hub's 2026 review</a>, the programme costs US$49 a month on Coursera in the US and Canada after a seven-day free trial, and Coursera's suggested pace of 10 hours a week finishes it in about three months. It covers troubleshooting, networking, operating systems, system administration and security, plus a short course on job searching.</p><p>Because you pay monthly, your speed decides the price. <a href=\"https://meritamerica.org/blog/google-it-support-certificate-worth-it/\" rel=\"noopener\">Merit America</a> points out that Coursera's own 2023 learner report found only 14% of US users complete a professional certificate, so set a weekly schedule before you subscribe. Coursera also offers financial aid on request.</p>"
+   "html": "<p><a href=\"https://grow.google/enroll-certificates/it-support-low/\" rel=\"noopener\">Google's certificate page</a> gives a subscription cost of US$49 a month in the US and Canada after a seven-day free trial. It is self-paced, and Google says many learners finish in three to six months. At that pace the total is about US$147 to US$294. Prices differ in other countries.</p><p>Because you pay monthly, your speed decides the price, so set a weekly schedule before you subscribe. Coursera also offers financial aid on request.</p>"
   },
   {
    "id": "aplus-official",
@@ -39,17 +39,17 @@
   {
    "id": "aplus",
    "h2": "What does CompTIA A+ involve?",
-   "html": "<p>A+ requires two exams, Core 1 (220-1201) and Core 2 (220-1202), each with up to 90 questions in 90 minutes. There is no required course, so you pick your own books, videos and practice tests. Exam vouchers are the main cost, and prices change by region, so check CompTIA's store before you budget. <a href=\"https://dreambound.com/blog/google-it-support-certificate-vs-comptia-a-plus\" rel=\"noopener\">Dreambound's comparison</a> confirms the basic picture: the Google route is cheaper by a wide margin, and A+ is the one that needs two paid exams.</p><p>If you want free preparation for A+, a Cisco Networking Academy course is a good start. We cover that in <a href=\"blog-cisco-it-essentials-vs-comptia-a-plus\">Cisco IT Essentials vs CompTIA A+</a>.</p>"
+   "html": "<p>A+ requires two exams, Core 1 (220-1201) and Core 2 (220-1202), each with up to 90 questions in 90 minutes. There is no required course, so you pick your own books, videos and practice tests. Exam vouchers are the main cost, and prices change by region, so check CompTIA's store before you budget. To compare fairly, add two exam vouchers and any study material, then set that against three to six months of the Google subscription.</p><p>If you want free preparation for A+, a Cisco Networking Academy course is a good start. We cover that in <a href=\"blog-cisco-it-essentials-vs-comptia-a-plus\">Cisco IT Essentials vs CompTIA A+</a>.</p>"
   },
   {
    "id": "employers",
    "h2": "Which one do employers prefer?",
-   "html": "<p>For help desk and IT support adverts, A+ is named far more often, because it is vendor-neutral, exam-based and has existed for decades. The Google certificate is well known and shows you finished structured training, but there is no supervised exam behind it, so some employers treat it as a course, not a certification.</p><p>That does not make the Google certificate weak. For a complete beginner it explains the material better than most A+ books do, and it gives you projects and vocabulary for interviews.</p>"
+   "html": "<p>For help desk and IT support adverts, A+ is named far more often, because it is vendor-neutral, exam-based and has existed for decades. The Google certificate is well known and shows you finished structured training, but there is no supervised exam behind it, so some employers treat it as a course, not a certification.</p><p>That does not make the Google certificate weak. For a complete beginner it gives you guided lessons, labs and vocabulary for interviews.</p>"
   },
   {
    "id": "overlap",
    "h2": "How much do the two overlap?",
-   "html": "<p>A lot. Both cover hardware basics, operating systems, networking, security fundamentals and troubleshooting method. The Google course spends more time on customer service, Linux command line and system administration tasks such as managing users. A+ goes further into hardware details, mobile devices, printers and the exact steps of CompTIA's troubleshooting model.</p><p>In practice, a student who finishes the Google certificate properly has seen roughly two thirds of what A+ tests. The gap is mostly memorisation: port numbers, cable and connector types, RAM and storage standards, and Windows tools. Budget four to eight extra weeks with an A+ book or video series and a bank of practice questions to close it.</p><p>Whichever route you take, practise on a real machine. Install a virtual machine, break something on purpose and fix it. Interviewers for help desk roles ask how you solved a problem far more often than they ask for definitions.</p>"
+   "html": "<p>A lot. Both cover hardware basics, operating systems, networking, security fundamentals and troubleshooting method. The Google course spends more time on customer service, Linux command line and system administration tasks such as managing users. A+ goes further into hardware details, mobile devices, printers and the exact steps of CompTIA's troubleshooting model.</p><p>Google and CompTIA also announced <a href=\"https://blog.google/outreach-initiatives/grow-with-google/-it-support-comptia/\" rel=\"noopener\">a shared digital badge</a> for people who finish the Google certificate and pass the A+ exams. That announcement is from 2019, so check it is still offered before you count on it. To find your own gaps, go through the A+ exam objectives and mark every line you cannot explain.</p><p>Whichever route you take, practise on a real machine. Install a virtual machine, break something on purpose and fix it. Interviewers for help desk roles ask how you solved a problem far more often than they ask for definitions.</p>"
   },
   {
    "id": "choose",
@@ -73,20 +73,20 @@
  ],
  "sources": [
   {
-   "title": "Is the Google IT Support Certificate worth it?, Merit America",
-   "url": "https://meritamerica.org/blog/google-it-support-certificate-worth-it/"
-  },
-  {
-   "title": "Google IT Support Certificate vs CompTIA A+, Dreambound",
-   "url": "https://dreambound.com/blog/google-it-support-certificate-vs-comptia-a-plus"
-  },
-  {
    "title": "CompTIA A+ Core 1 and 2 (V15)",
    "url": "https://www.comptia.org/en-us/certifications/a/core-1-and-2-v15/"
   },
   {
    "title": "CompTIA A+ exam details",
    "url": "https://www.comptia.org/en-za/certifications/a/core-1-and-2-v15/"
+  },
+  {
+   "title": "Google IT Support Certificate, Google",
+   "url": "https://grow.google/enroll-certificates/it-support-low/"
+  },
+  {
+   "title": "Google and CompTIA dual credential, Google",
+   "url": "https://blog.google/outreach-initiatives/grow-with-google/-it-support-comptia/"
   }
  ],
  "related": [

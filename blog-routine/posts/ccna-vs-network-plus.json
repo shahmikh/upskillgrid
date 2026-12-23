@@ -34,7 +34,7 @@
   {
    "id": "harder",
    "h2": "Is CCNA harder than Network+?",
-   "html": "<p>Yes, for most people. CCNA covers more depth, takes longer and includes configuration tasks that you cannot guess your way through. Students I teach for CCNA usually need a lab tool such as Cisco Packet Tracer and several weeks of typing commands before the topics stick.</p><p>Network+ is easier to pass by reading and practice questions alone, but its subnetting and troubleshooting questions still catch people out. A fair rule: if you can already subnet quickly and explain what a VLAN and a default gateway do, you are ready to start CCNA. If those terms are new, Network+ level study comes first, whether or not you sit the exam.</p>"
+   "html": "<p>Yes, for most people. CCNA covers more depth, takes longer and includes configuration tasks that you cannot guess your way through. Plan to use a lab tool such as Cisco Packet Tracer and to spend several weeks typing commands.</p><p>Network+ is easier to pass by reading and practice questions alone, but its subnetting and troubleshooting questions still catch people out. A fair rule: if you can already subnet quickly and explain what a VLAN and a default gateway do, you are ready to start CCNA. If those terms are new, Network+ level study comes first, whether or not you sit the exam.</p>"
   },
   {
    "id": "v2",

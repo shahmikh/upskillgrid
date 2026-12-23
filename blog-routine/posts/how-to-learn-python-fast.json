@@ -5,8 +5,8 @@
  "h1": "How to Learn Python Fast: A 30-Day Plan for Complete Beginners",
  "description": "A tutor's 30-day plan to learn Python from zero: what to learn each week, free courses to follow, the mistakes that slow beginners down and projects to build.",
  "published": "2026-08-03",
- "modified": "2026-12-08",
- "read_min": 7,
+ "modified": "2026-12-23",
+ "read_min": 8,
  "card_summary": "A week-by-week plan to go from no coding to small working Python projects, using only free resources.",
  "lead": "The fastest way to learn Python is to write code every day, follow one free course instead of many, and build small projects from the second week. In 30 days of about an hour a day, a complete beginner can learn variables, conditions, loops, functions, lists, dictionaries and files, and finish two or three small programs. You will not be an expert in a month, but you will be able to solve real problems.",
  "takeaways": [
@@ -45,6 +45,11 @@
    "id": "example",
    "h2": "What does a first real program look like?",
    "html": "<p>By the end of week two you should be able to write something like this without help:</p><pre><code>import random\n\nsecret = random.randint(1, 20)\nguesses = 0\n\nwhile True:\n    guess = int(input(\"Guess a number from 1 to 20: \"))\n    guesses += 1\n    if guess &lt; secret:\n        print(\"Too low\")\n    elif guess &gt; secret:\n        print(\"Too high\")\n    else:\n        print(\"Correct in\", guesses, \"guesses\")\n        break</code></pre><p>It uses a module, a variable, a loop, input, type conversion and selection. Now improve it: limit the player to five guesses, handle non-numeric input, and add a play-again option. Extending a working program teaches more than starting a new tutorial.</p>"
+  },
+  {
+   "id": "weekly-checks",
+   "h2": "How do you know you are ready for the next week?",
+   "html": "<p>Write each function from a blank file, then test it with the inputs shown. We ran a solution to each one on 23 December 2026 to confirm the outputs.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>After</th><th>Write this</th><th>It should give</th></tr></thead><tbody><tr><td>Week 2</td><td><code>grade(mark)</code>: A from 70, Pass from 50, Fail below that, Invalid outside 0 to 100</td><td>70 gives A, 69 gives Pass, 50 gives Pass, 0 gives Fail, 101 gives Invalid</td></tr><tr><td>Week 3</td><td><code>count_words(text)</code>: a dictionary of words, ignoring capital letters</td><td>\"the cat and The dog\" gives the: 2, cat: 1, and: 1, dog: 1. Empty text gives an empty dictionary</td></tr><tr><td>Week 4</td><td><code>total_file(path)</code>: add up one number per line, skipping blank lines</td><td>Lines 12.5, 7, a blank line and 0.5 give 20.0. An empty file gives 0</td></tr></tbody></table></div><details><summary>Show one solution for week 3</summary><pre><code>def count_words(text):\n    counts = {}\n    for word in text.lower().split():\n        counts[word] = counts.get(word, 0) + 1\n    return counts</code></pre></details><p>If a boundary case fails, such as 50 or an empty file, repeat that week's project before you move on.</p>"
   },
   {
    "id": "next",

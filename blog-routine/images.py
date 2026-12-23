@@ -82,7 +82,7 @@ li{display:flex;gap:22px;align-items:flex-start;background:#fff;border:2px solid
 li b{flex:none;width:46px;height:46px;border-radius:50%%;background:%(acc)s;color:#0F172A;display:grid;place-items:center;font-family:J;font-weight:800;font-size:22px;margin-top:-2px}
 .src{margin-top:26px;font-size:19px;color:#64748B}
 </style></head><body><div class="top"><span class="tag">At a glance</span><div class="brand"><i>U</i>UpskillGrid</div></div>
-<h2>%(title)s</h2><ol>%(items)s</ol><p class="src">Checked against official sources · full guide at upskillgrid.com</p></body></html>"""
+<h2>%(title)s</h2><ol>%(items)s</ol><p class="src">Sources listed in the guide · full guide at upskillgrid.com</p></body></html>"""
 
 
 def plain(s):
