@@ -11,6 +11,8 @@ Follow the SEO skill in `blog-routine/seo/` every time.
 4. **Research with real sources.** Official pages first (the company, university or platform). Use only URLs you actually fetched this run. Check every price, trial length, pass mark and date against the page. If a fact cannot be verified, leave it out.
    - Limits, prices, exam rules, dates and percentages need a first-party page (the provider, exam board or university). If only a blog has the number, leave the number out or say plainly that it is a third-party report. Never cite test or staging hosts.
    - For exams, check the current exam year and whether it is digital or on paper.
+   - Coursera financial aid is a discount and can't cover the full cost (official help page, checked 23 December 2026). Never call an aid route free.
+   - Find the gap: compare the top results with forum questions, and answer at least two real questions those pages miss. Label forum answers as forum answers. No link exchanges.
 5. **Non-commodity angle.** A comparison table, a decision framework, tested steps, or a clear opinion with the reason. Label example numbers as examples.
 6. **Write the post** as `blog-routine/posts/<slug>.json`, copying the shape of an existing file. Rules:
    - Title at most 60 characters. Description 140 to 160 characters. Category is one of the four above.

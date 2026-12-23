@@ -5,16 +5,16 @@
  "h1": "5 free Python courses where the certificate is also free",
  "description": "Five free Python courses where the certificate is free too: Harvard CS50P, freeCodeCamp, University of Helsinki, Kaggle and Cisco. What each takes to finish.",
  "published": "2026-11-07",
- "modified": "2026-12-08",
+ "modified": "2026-12-23",
  "read_min": 8,
  "card_summary": "Many Python courses are free to watch but charge for the certificate. These five give you the certificate for free too.",
- "lead": "The five best Python courses where both the course and the certificate are free are Harvard's CS50P, freeCodeCamp's Python Certification, the University of Helsinki Python MOOC, Kaggle's Python course and Cisco's Python Essentials 1. Many other \"free\" Python courses only let you watch for free and then charge for the certificate. Below is what each of these five takes to finish and which one suits your goal.",
+ "lead": "The five best Python courses where both the course and the certificate are free are Harvard's CS50P, freeCodeCamp's Python Certification, the University of Helsinki Python MOOC, Kaggle's Python course and Cisco's Python Essentials 1. Many other \"free\" Python courses only let you watch for free and then charge for the certificate. Below is what each one takes to finish, which have deadlines, and a short check to find your level.",
  "takeaways": [
-  "Harvard CS50P gives a free certificate through Harvard's own CS50 site. The same course on edX charges for its certificate.",
+  "Harvard CS50P gives a free certificate through CS50. You register with edX, but you do not pay for its certificate.",
   "freeCodeCamp's Python Certification, launched in December 2025, needs 5 projects and a 50-question exam.",
   "The University of Helsinki MOOC is the most demanding: you must pass an online exam on a set date.",
   "Kaggle (about 5 hours) is the fastest. Cisco Python Essentials 1 prepares you for the paid PCEP exam.",
-  "A certificate shows you finished a course. Your own projects show you can code, so build at least one."
+  "CS50P's current term ends on 30 June 2027, and the last listed Helsinki beginner exam is on 16 January 2027."
  ],
  "sections": [
   {
@@ -25,7 +25,7 @@
   {
    "id": "cs50p",
    "h2": "Is Harvard's CS50P certificate really free?",
-   "html": "<p>Yes, if you take it the right way. CS50P is Harvard's introduction to programming with Python, taught by David J. Malan. Harvard Online lists it at 10 weeks and 3 to 9 hours a week, and on edX you can audit it for free, but the edX certificate is a paid upgrade, according to the <a href=\"https://harvardonline.harvard.edu/course/cs50s-introduction-programming-python\" rel=\"noopener\">Harvard Online course page</a>.</p><p>The free certificate comes from Harvard's own CS50 site, not edX. <a href=\"https://classcentral.com/report/?p=80669\" rel=\"noopener\">Class Central's guide to CS50P</a> explains the rule: score at least 70% on every problem set and on the final project, and you get a free certificate of completion.</p><p>Why I recommend it to most beginners: the lectures are excellent, and the problem sets make you write real programs from week one. It covers functions, loops, exceptions, libraries, unit tests, file input and output, regular expressions and object-oriented programming.</p>"
+   "html": "<p>Yes, if you take it the right way. CS50P is Harvard's introduction to programming with Python, taught by David J. Malan. Harvard Online lists it at 10 weeks and 3 to 9 hours a week, and on edX you can audit it for free, but the edX certificate is a paid upgrade, according to the <a href=\"https://harvardonline.harvard.edu/course/cs50s-introduction-programming-python\" rel=\"noopener\">Harvard Online course page</a>.</p><p>The free certificate comes from CS50 itself, not edX. The <a href=\"https://cs50.harvard.edu/python/faqs/\" rel=\"noopener\">CS50P FAQ</a> says you need at least 70% on every required assignment, so finishing 70% of the problems is not enough. You still have to register with edX, but the free option is all you need. A claim link then appears in your CS50 gradebook within about four hours of your last score. The steps match our guide to <a href=\"blog-how-to-get-cs50-certificate\">getting the free CS50 certificate</a>.</p><p>Why I recommend it to most beginners: the lectures are excellent, and the problem sets make you write real programs from week one. It covers functions, loops, exceptions, libraries, unit tests, file input and output, regular expressions and object-oriented programming.</p>"
   },
   {
    "id": "freecodecamp",
@@ -33,14 +33,29 @@
    "html": "<p>freeCodeCamp launched its new Python Certification on December 15, 2025. To earn it you complete the curriculum, build five certification projects and pass a timed, closed-book 50-question exam, as described in <a href=\"https://www.freecodecamp.org/news/freecodecamps-new-python-certification-is-now-live/\" rel=\"noopener\">freeCodeCamp's announcement</a>. Module quizzes have 20 questions and you need 18 correct to pass.</p><p>You can take the exam once a week, and staff review passing exams before the result is released. You need a laptop or desktop for the exam. Everything, including the certification, is free.</p><p>This is the best choice if you want a certificate that shows you can build working programs, because the projects are graded automatically against tests.</p>"
   },
   {
+   "id": "retake",
+   "h2": "Why does my freeCodeCamp exam say Retake Required?",
+   "html": "<p>It means the attempt was not accepted, which is different from a low score. In a <a href=\"https://forum.freecodecamp.org/t/ubject-python-certification-exam-attempt-stuck-in-pen/785770\" rel=\"noopener\">freeCodeCamp forum thread</a>, a learner was told that Retake Required means something was detected that made the attempt invalid, so it was not graded. The same reply says you wait seven days before a new attempt.</p><p>In another <a href=\"https://forum.freecodecamp.org/t/python-certification/792009\" rel=\"noopener\">thread</a>, the reply pointed to a lot of time spent outside the exam app. To avoid this, close other windows, turn off notifications, and stay in the exam app from start to finish. These are forum answers, not a published rulebook, so ask on the forum if your result looks wrong.</p>"
+  },
+  {
    "id": "helsinki",
    "h2": "How do you pass the University of Helsinki Python MOOC?",
-   "html": "<p>The Helsinki MOOC is a real university course put online. It has 14 parts: parts 1 to 7 are Introduction to Programming and parts 8 to 14 are the Advanced Course in Programming. The 2026 version stays open until the end of 2026.</p><p>To pass, you need at least 25% of the exercise points in each part and at least 50% of the exam points, with exercises and exam each counting for half of your grade, according to the course's <a href=\"https://programming-26.mooc.fi/grading-and-exams\" rel=\"noopener\">grading and exams page</a>. The exam is online and lasts four hours. Upcoming Introduction to Programming exam dates are 5 December 2026 and 16 January 2027.</p><p>Once you pass, you can download your certificate from your mooc.fi profile. Choose this course if you want depth and do not mind text-based lessons without videos.</p>"
+   "html": "<p>The Helsinki MOOC is a real university course put online. It has 14 parts: parts 1 to 7 are Introduction to Programming and parts 8 to 14 are the Advanced Course in Programming.</p><p>To pass, you need at least 25% of the exercise points in each part and at least 50% of the exam points, with exercises and exam each counting for half of your grade, according to the course's <a href=\"https://programming-26.mooc.fi/grading-and-exams\" rel=\"noopener\">grading and exams page</a>. The exam is online and lasts four hours. The last listed Introduction to Programming exam is on 16 January 2027.</p><p>Once you pass, you can download your certificate from your mooc.fi profile. Choose this course if you want depth and do not mind text-based lessons without videos.</p>"
   },
   {
    "id": "kaggle-cisco",
    "h2": "Which free Python course is fastest: Kaggle or Cisco?",
-   "html": "<p><strong>Kaggle Python</strong> is the fastest. It takes about 5 hours, is free, and gives you a certificate of completion from Kaggle, according to <a href=\"https://www.shiksha.com/online-courses/python-course-kaggl2\" rel=\"noopener\">Shiksha's course listing</a>. Lessons run in your browser, so you do not need to install anything. It leads straight into Kaggle's free pandas and machine learning courses, so pick it if you are heading toward data science.</p><p><strong>Cisco Python Essentials 1</strong> is free, takes about 30 hours and gives you a digital badge from Cisco Networking Academy, as summarised by <a href=\"https://opportunitiesfeed.com/?p=12643\" rel=\"noopener\">Opportunities Feed</a>. It is built with the OpenEDG Python Institute to prepare you for the PCEP entry-level Python certification. The course is free, but the PCEP exam itself is paid.</p>"
+   "html": "<p><strong>Kaggle Python</strong> is the fastest. It takes about 5 hours, is free, and gives you a certificate of completion from Kaggle, according to <a href=\"https://www.shiksha.com/online-courses/python-course-kaggl2\" rel=\"noopener\">Shiksha's course listing</a>. Lessons run in your browser, so you do not need to install anything. It leads straight into Kaggle's free pandas and machine learning courses, so pick it if you are heading toward data science.</p><p><strong>Cisco Python Essentials 1</strong> is free, takes about 30 hours and gives you a digital badge from Cisco Networking Academy, according to its <a href=\"https://www.netacad.com/courses/python-essentials-1?courseLang=en-US\" rel=\"noopener\">Cisco course page</a>. It is built with the OpenEDG Python Institute to prepare you for the PCEP entry-level Python certification. The course is free, but the PCEP exam itself is paid.</p>"
+  },
+  {
+   "id": "deadlines",
+   "h2": "Which free Python certificates have a deadline?",
+   "html": "<p>Two of the five do: CS50P and the Helsinki MOOC. Check these dates before you choose, because a course you cannot finish in time will not give you a certificate.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Course</th><th>Date to know (checked 23 December 2026)</th></tr></thead><tbody><tr><td>Harvard CS50P</td><td>Current term ends 30 June 2027, 23:59 UTC</td></tr><tr><td>Helsinki, Introduction</td><td>Last listed exam: 16 January 2027</td></tr><tr><td>Helsinki, Advanced</td><td>Last listed exams: 23 January and 27 February 2027</td></tr><tr><td>freeCodeCamp</td><td>No end date found; seven days between exam attempts</td></tr><tr><td>Kaggle, Cisco</td><td>No end date found for the self-paced courses</td></tr></tbody></table></div><p>The year on a CS50P certificate is the year it is issued, not the year you did the work, according to the <a href=\"https://cs50.harvard.edu/python/faqs/\" rel=\"noopener\">FAQ</a>. If you have finished and want 2026 on it, claim it by 31 December 2026. If you miss the June deadline and the course is extended, assignments you passed in the current term carry over.</p><p>For Helsinki, you can sit more than one exam and your best grade counts. A new learner is unlikely to finish seven parts before 16 January, so watch the <a href=\"https://programming-26.mooc.fi/grading-and-exams\" rel=\"noopener\">exam page</a> for the next round.</p>"
+  },
+  {
+   "id": "level-check",
+   "h2": "Which course fits your level? Try this five-line check",
+   "html": "<p>Predict what each line prints before you open the answers. It takes about three minutes and shows where to start.</p><ol><li><code>a = [3, 1, 2]; print(sorted(a)[0], a[0])</code></li><li><code>w = \"python\"; print(w[1:4], len(w))</code></li><li><code>print(sum(n for n in range(1, 5) if n % 2 == 0))</code></li><li><code>print(round(2.5))</code></li><li><code>x = [1, 2]; y = x; y.append(3); print(len(x))</code></li></ol><details><summary>Show the answers</summary><ol><li><code>1 3</code>. <code>sorted()</code> makes a new list, so <code>a</code> keeps its order.</li><li><code>yth 6</code>. A slice stops before the end index.</li><li><code>6</code>, from 2 + 4. <code>range(1, 5)</code> stops at 4.</li><li><code>2</code>. Python rounds an exact half to the nearest even number.</li><li><code>3</code>. <code>x</code> and <code>y</code> are two names for the same list.</li></ol><p>We ran all five lines in Python 3 on 23 December 2026.</p></details><ul><li><strong>0 or 1 right:</strong> start with CS50P or Cisco Python Essentials 1.</li><li><strong>2 or 3 right:</strong> go for freeCodeCamp, and use the projects to fill the gaps.</li><li><strong>4 or 5 right:</strong> skip the basics. Try Kaggle's pandas course or Helsinki's advanced parts.</li></ul><p>These cut-offs are our suggestion, not a formal placement test.</p>"
   },
   {
    "id": "which-one",
@@ -56,7 +71,7 @@
  "faq": [
   {
    "q": "Can I really get a Harvard Python certificate for free?",
-   "a": "Yes. Take CS50P through Harvard's own CS50 site and score at least 70% on every problem set and the final project. The edX version of the same course charges for its verified certificate."
+   "a": "Yes. Register with edX for free, submit your work through CS50, and score at least 70% on every required assignment and the final project. Only edX's own verified certificate costs money."
   },
   {
    "q": "Which free Python certificate is the hardest to earn?",
@@ -77,20 +92,20 @@
    "url": "https://programming-26.mooc.fi/grading-and-exams"
   },
   {
-   "title": "CS50's Introduction to Programming with Python, Harvard Online",
-   "url": "https://harvardonline.harvard.edu/course/cs50s-introduction-programming-python"
+   "title": "CS50P: frequently asked questions, Harvard",
+   "url": "https://cs50.harvard.edu/python/faqs/"
   },
   {
-   "title": "Harvard's Intro to Python: earn a free certificate, Class Central",
-   "url": "https://classcentral.com/report/?p=80669"
+   "title": "Python Essentials 1, Cisco Networking Academy",
+   "url": "https://www.netacad.com/courses/python-essentials-1?courseLang=en-US"
   },
   {
    "title": "Python course by Kaggle, Shiksha",
    "url": "https://www.shiksha.com/online-courses/python-course-kaggl2"
   },
   {
-   "title": "Cisco's free Python Essentials 1 course, Opportunities Feed",
-   "url": "https://opportunitiesfeed.com/?p=12643"
+   "title": "Python exam attempts and Retake Required, freeCodeCamp forum",
+   "url": "https://forum.freecodecamp.org/t/ubject-python-certification-exam-attempt-stuck-in-pen/785770"
   }
  ],
  "related": [

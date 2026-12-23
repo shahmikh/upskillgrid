@@ -44,7 +44,7 @@
   {
    "id": "value",
    "h2": "Is a free CS50 certificate worth putting on a CV?",
-   "html": "<p>Yes, with honest wording. List it as a course certificate from CS50, Harvard University's introduction to computer science, not as a Harvard degree or qualification. The verified certificate carries identity checks, so it may be seen as more authentic, and CS50 says so itself.</p><p>What impresses people most is the final project. CS50x ends with a project of your own design, so link to it. For university applications, a completed CS50 course is good evidence of interest in computing, and it pairs well with subject choices such as <a href=\"blog-ap-computer-science-a-vs-principles\">AP Computer Science A or Principles</a>.</p>"
+   "html": "<p>Yes, with honest wording. List it as a course certificate from CS50, Harvard University's introduction to computer science, not as a Harvard degree or qualification. The verified certificate carries identity checks, so it may be seen as more authentic, and CS50 says so itself.</p><p>What impresses people most is the final project. CS50x ends with a project of your own design, so link to it. For university applications, a completed CS50 course is good evidence of interest in computing, and it pairs well with subject choices such as <a href=\"blog-ap-computer-science-a-vs-principles\">AP Computer Science A or Principles</a>. For a UK application, our <a href=\"blog-computer-science-personal-statement-ucas\">personal statement guide</a> shows how to write about a course like this.</p>"
   }
  ],
  "faq": [
@@ -90,7 +90,7 @@
   },
   {
    "href": "blog-how-to-get-coursera-courses-free",
-   "title": "How to get Coursera courses for free"
+   "title": "What is still free on Coursera"
   }
  ],
  "pin": 1,

@@ -13,7 +13,7 @@
   "The Google certificate costs about US$49 a month on Coursera and takes most learners three to six months.",
   "It has no proctored exam and never expires; A+ needs two exams and renewal every three years.",
   "A+ is the more recognised credential for help desk job adverts.",
-  "Coursera offers financial aid, so the Google course can cost little or nothing if you qualify."
+  "Coursera financial aid can lower the price of the Google course, but it can't cover the full cost."
  ],
  "sections": [
   {
@@ -24,7 +24,7 @@
   {
    "id": "google",
    "h2": "What does the Google IT Support Certificate involve?",
-   "html": "<p><a href=\"https://grow.google/enroll-certificates/it-support-low/\" rel=\"noopener\">Google's certificate page</a> gives a subscription cost of US$49 a month in the US and Canada after a seven-day free trial. It is self-paced, and Google says many learners finish in three to six months. At that pace the total is about US$147 to US$294. Prices differ in other countries.</p><p>Because you pay monthly, your speed decides the price, so set a weekly schedule before you subscribe. Coursera also offers financial aid on request.</p>"
+   "html": "<p><a href=\"https://grow.google/enroll-certificates/it-support-low/\" rel=\"noopener\">Google's certificate page</a> gives a subscription cost of US$49 a month in the US and Canada after a seven-day free trial. It is self-paced, and Google says many learners finish in three to six months. At that pace the total is about US$147 to US$294. Prices differ in other countries.</p><p>Because you pay monthly, your speed decides the price, so set a weekly schedule before you subscribe. Coursera also offers financial aid, which <a href=\"blog-how-to-get-coursera-courses-free\">lowers the price but can't cover all of it</a>.</p>"
   },
   {
    "id": "aplus-official",
@@ -54,13 +54,13 @@
   {
    "id": "choose",
    "h2": "Which should you choose?",
-   "html": "<ul><li><strong>Choose the Google certificate</strong> if you are new to IT, want guided lessons and have a small budget.</li><li><strong>Choose A+</strong> if you already know the basics and want the credential that appears in job adverts.</li><li><strong>Do both in order</strong> if you can: learn with Google's course, then use that knowledge to pass A+ with less extra study.</li></ul><p>After either one, the usual next steps are networking and security. See <a href=\"blog-which-it-certification-first\">CompTIA A+ vs Network+</a> for the next decision.</p>"
+   "html": "<ul><li><strong>Choose the Google certificate</strong> if you are new to IT, want guided lessons and have a small budget.</li><li><strong>Choose A+</strong> if you already know the basics and want the credential that appears in job adverts.</li><li><strong>Do both in order</strong> if you can: learn with Google's course, then use that knowledge to pass A+ with less extra study.</li></ul><p>After either one, the usual next steps are networking and security. See <a href=\"blog-which-it-certification-first\">CompTIA A+ vs Network+</a> for the next decision. If networking is the part you enjoy, compare <a href=\"blog-ccna-vs-network-plus\">CCNA and Network+</a> as your next step.</p>"
   }
  ],
  "faq": [
   {
    "q": "Is the Google IT Support Certificate free?",
-   "a": "Not by default. It costs about US$49 a month on Coursera after a seven-day trial. Coursera offers financial aid, which can reduce the cost or remove it if your application is approved."
+   "a": "Not by default. It costs about US$49 a month on Coursera after a seven-day trial. Coursera financial aid can lower the price if you are approved, but it can't cover the full cost."
   },
   {
    "q": "Does the Google IT Support Certificate have an exam?",

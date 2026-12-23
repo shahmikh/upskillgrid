@@ -5,10 +5,10 @@
  "h1": "Free Google Courses With Certificates: What Is Free and What Is Not",
  "description": "Google offers free certificates through Skillshop and free skill badges on Google Skills, but its Career Certificates cost money. See exactly which is which.",
  "published": "2026-09-02",
- "modified": "2026-12-08",
+ "modified": "2026-12-23",
  "read_min": 7,
  "card_summary": "Skillshop certificates and many Google Skills badges are free. Career Certificates are not. Here is the full picture.",
- "lead": "Google does offer free certificates, mainly in two places. Skillshop gives free certifications for Google products such as Google Ads and Analytics, and Google Skills, the platform that replaced Cloud Skills Boost, gives free badges for many cloud and AI courses. Google Career Certificates, including IT Support, Data Analytics, Cybersecurity and AI Essentials, are different: they run on Coursera and need a paid subscription or approved financial aid.",
+ "lead": "Google does offer free certificates, mainly in two places. Skillshop gives free certifications for Google products such as Google Ads and Analytics, and Google Skills, the platform that replaced Cloud Skills Boost, gives free badges for many cloud and AI courses. Google Career Certificates, including IT Support, Data Analytics, Cybersecurity and AI Essentials, are different: they run on Coursera and need a paid subscription, which financial aid can reduce but not remove.",
  "takeaways": [
   "Skillshop certifications for Google Ads and Analytics are free to study and free to sit.",
   "Google Skills offers free introductory courses and badges in cloud and generative AI.",
@@ -19,7 +19,7 @@
   {
    "id": "platforms",
    "h2": "Where does Google offer free courses?",
-   "html": "<p>Google's training is spread across several sites, which is why lists online disagree. <a href=\"https://meshworld.in/blog/reference/learning/free-google-certificates-badges/\" rel=\"noopener\">MeshWorld's guide to free Google certificates</a> counts five separate learning platforms, among them Skillshop, Google Skills (formerly Cloud Skills Boost) and Grow with Google, and says that between them more than 1,000 courses include a free certificate or badge.</p><figure class=\"post-figure post-shot\"><img src=\"img/free-google-courses-with-certificates-shot1.webp\" alt=\"Google AI Essentials FAQ describing the course length and certificate\" width=\"1004\" height=\"264\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of Google's AI Essentials page, taken 17 December 2026.</figcaption></figure><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Platform</th><th>Topics</th><th>Cost of the credential</th></tr></thead><tbody><tr><td>Skillshop</td><td>Google Ads, Analytics, marketing tools</td><td>Free</td></tr><tr><td>Google Skills</td><td>Cloud, data, generative AI</td><td>Many free badges; some labs need credits</td></tr><tr><td>Grow with Google on Coursera</td><td>Career Certificates</td><td>Paid subscription or financial aid</td></tr></tbody></table></div><p><a href=\"https://pasqualepillitteri.it/en/news/13907/free-ai-courses-openai-google\" rel=\"noopener\">A 2026 overview of free AI courses</a> reports that Google merged Cloud Skills Boost, DeepMind learning material and Grow with Google into the single Google Skills platform in early 2026. If an old link sends you to Cloud Skills Boost, you will be redirected.</p>"
+   "html": "<p>Google's training is spread across several sites, which is why lists online disagree. <a href=\"https://meshworld.in/blog/reference/learning/free-google-certificates-badges/\" rel=\"noopener\">MeshWorld's guide to free Google certificates</a> counts five separate learning platforms, among them Skillshop, Google Skills (formerly Cloud Skills Boost) and Grow with Google, and says that between them more than 1,000 courses include a free certificate or badge.</p><figure class=\"post-figure post-shot\"><img src=\"img/free-google-courses-with-certificates-shot1.webp\" alt=\"Google AI Essentials FAQ describing the course length and certificate\" width=\"1004\" height=\"264\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of Google's AI Essentials page, taken 17 December 2026.</figcaption></figure><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Platform</th><th>Topics</th><th>Cost of the credential</th></tr></thead><tbody><tr><td>Skillshop</td><td>Google Ads, Analytics, marketing tools</td><td>Free</td></tr><tr><td>Google Skills</td><td>Cloud, data, generative AI</td><td>Many free badges; some labs need credits</td></tr><tr><td>Grow with Google on Coursera</td><td>Career Certificates</td><td>Paid subscription; aid can lower it</td></tr></tbody></table></div><p><a href=\"https://pasqualepillitteri.it/en/news/13907/free-ai-courses-openai-google\" rel=\"noopener\">A 2026 overview of free AI courses</a> reports that Google merged Cloud Skills Boost, DeepMind learning material and Grow with Google into the single Google Skills platform in early 2026. If an old link sends you to Cloud Skills Boost, you will be redirected.</p>"
   },
   {
    "id": "skillshop-steps",
@@ -39,12 +39,12 @@
   {
    "id": "career",
    "h2": "Are Google Career Certificates free?",
-   "html": "<p>No. This is the most common confusion. Google's own <a href=\"https://grow.google/enroll-certificates/ai-essentials-low\" rel=\"noopener\">AI Essentials enrolment page</a> shows the course is a paid Coursera programme after a short free trial, with pricing that varies by country. The same is true of the IT Support, Data Analytics, Cybersecurity, Project Management and UX Design certificates.</p><p>You have two honest ways to get them without paying. One is Coursera financial aid, explained in <a href=\"blog-how-to-get-coursera-courses-free\">how to get Coursera courses for free</a>. The other is a scholarship through a school, charity or government programme that partners with Google, which exist in many countries. For how one of these certificates compares with an industry exam, see <a href=\"blog-google-it-support-certificate-vs-comptia-a-plus\">Google IT Support Certificate vs CompTIA A+</a>.</p>"
+   "html": "<p>No. This is the most common confusion. Google's own <a href=\"https://grow.google/enroll-certificates/ai-essentials-low\" rel=\"noopener\">AI Essentials enrolment page</a> shows the course is a paid Coursera programme after a short free trial, with pricing that varies by country. The same is true of the IT Support, Data Analytics, Cybersecurity, Project Management and UX Design certificates.</p><p>There are two honest ways to pay less. One is Coursera financial aid, which lowers the price but can't cover all of it, as explained in <a href=\"blog-how-to-get-coursera-courses-free\">how to get Coursera courses for free</a>. The other is a scholarship through a school, charity or government programme that partners with Google, which exist in many countries. For how one of these certificates compares with an industry exam, see <a href=\"blog-google-it-support-certificate-vs-comptia-a-plus\">Google IT Support Certificate vs CompTIA A+</a>.</p>"
   },
   {
    "id": "choose",
    "h2": "Which free Google course should you take?",
-   "html": "<ul><li><strong>For AI basics:</strong> Introduction to Generative AI on Google Skills. It is short and gives a badge.</li><li><strong>For marketing or your own website:</strong> the Google Analytics certification on Skillshop.</li><li><strong>For cloud careers:</strong> the cloud fundamentals courses on Google Skills, then compare with <a href=\"blog-az-900-vs-aws-cloud-practitioner\">AZ-900 and AWS Cloud Practitioner</a>.</li><li><strong>For a job-ready programme:</strong> a Career Certificate through financial aid, one course at a time.</li></ul><p>Whichever you choose, be precise when you list it. Write the exact name and the platform, for example 'Google Analytics Certification, Skillshop'. A badge for a one-hour course should not be described as a Google certification.</p>"
+   "html": "<ul><li><strong>For AI basics:</strong> Introduction to Generative AI on Google Skills. It is short and gives a badge.</li><li><strong>For marketing or your own website:</strong> the Google Analytics certification on Skillshop.</li><li><strong>For cloud careers:</strong> the cloud fundamentals courses on Google Skills, then compare with <a href=\"blog-az-900-vs-aws-cloud-practitioner\">AZ-900 and AWS Cloud Practitioner</a>.</li><li><strong>For a job-ready programme:</strong> a Career Certificate, with financial aid to lower the price, one course at a time.</li></ul><p>Whichever you choose, be precise when you list it. Write the exact name and the platform, for example 'Google Analytics Certification, Skillshop'. A badge for a one-hour course should not be described as a Google certification.</p>"
   },
   {
    "id": "value",
@@ -55,7 +55,7 @@
  "faq": [
   {
    "q": "Is Google AI Essentials free?",
-   "a": "No. Google AI Essentials is a paid Coursera programme after a free trial. You can apply for Coursera financial aid, or take Google's free Introduction to Generative AI course instead."
+   "a": "No. Google AI Essentials is a paid Coursera programme after a free trial. Financial aid can lower the price, or you can take Google's free Introduction to Generative AI course instead."
   },
   {
    "q": "Are Google Skillshop certifications free?",
@@ -91,7 +91,7 @@
   },
   {
    "href": "blog-how-to-get-coursera-courses-free",
-   "title": "How to get Coursera courses for free"
+   "title": "What is still free on Coursera"
   },
   {
    "href": "blog-google-it-support-certificate-vs-comptia-a-plus",

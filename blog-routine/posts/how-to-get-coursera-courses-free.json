@@ -1,40 +1,41 @@
 {
  "slug": "how-to-get-coursera-courses-free",
  "category": "how-to",
- "title": "How to Get Coursera Courses for Free in 2026",
- "h1": "How to Get Coursera Courses for Free in 2026 (Preview, Financial Aid and More)",
- "description": "Coursera replaced free auditing with course previews. Learn what is still free in 2026, how financial aid works step by step, and the best free alternatives.",
+ "title": "Is Coursera Free in 2026? What You Can Still Get",
+ "h1": "Is Coursera free in 2026? What you can still get without paying",
+ "description": "Is Coursera still free? See what you get for nothing in 2026, why financial aid no longer covers the full cost, and the mistake that cancels an application.",
  "published": "2026-09-12",
- "modified": "2026-12-08",
+ "modified": "2026-12-23",
  "read_min": 7,
- "card_summary": "Auditing has gone, but financial aid still gives full access and a certificate. Here is how to use it properly.",
- "lead": "You can still study on Coursera for free, but not the old way. Coursera has replaced the audit option with a preview that lets you try the first module of most courses. To finish a course and earn the certificate without paying, you need financial aid, which Coursera still offers on most courses if you apply and qualify. A free trial, your university's licence or a different free platform are the other routes.",
+ "card_summary": "Auditing has gone and financial aid is now a discount, not a free pass. Here is what still costs nothing.",
+ "lead": "Coursera is only partly free in 2026. You can preview the first module of most courses, take a small set of courses in full without a certificate, and use a seven-day trial on subscription programs. Financial aid still exists, but Coursera now says it lowers the price and can't cover the full cost, so older guides that promise a free certificate through aid are out of date.",
  "takeaways": [
-  "Coursera's audit option has been replaced by a free preview of the first module.",
-  "Financial aid still gives full course access and a certificate at no cost or a reduced cost.",
-  "A seven-day free trial works for short courses, but you must cancel in time.",
-  "Harvard CS50, freeCodeCamp, Kaggle and Cisco Networking Academy give free certificates with no application."
+  "Coursera replaced auditing with a free preview of the first module of most courses.",
+  "Financial aid is now a discount. Coursera says it can't cover the full cost of a course.",
+  "Starting a free trial while your aid application is in review cancels the application.",
+  "Aid covers one course at a time, takes up to 16 days to review and gives you 180 days to finish.",
+  "For a free certificate with no application, use Harvard CS50, freeCodeCamp, Kaggle or Cisco Networking Academy."
  ],
  "sections": [
   {
    "id": "changed",
-   "h2": "What changed with free Coursera courses?",
-   "html": "<p>For years you could click Audit and watch almost every Coursera course for free, without a certificate. That option has gone. In its announcement of the <a href=\"https://blog.coursera.org/introducing-courseras-new-course-preview-experience\" rel=\"noopener\">new course preview experience</a>, Coursera says the new model replaces auditing and lets learners preview the first module of nearly every course for free.</p><p>According to <a href=\"https://learnwithpath.com/blog/coursera-alternatives-for-self-learners-2026\" rel=\"noopener\">Learn With Path's 2026 review</a> of Coursera's help pages, a free account now gets the first module only for most courses, including its assessments, with later modules locked and no certificate. A smaller set of selected courses still gives full access to the material without a certificate.</p><p>So if an older article or video tells you to look for the Audit link, it is out of date.</p>"
-  },
-  {
-   "id": "aid-steps",
-   "h2": "How do you apply for Coursera financial aid, step by step?",
-   "html": "<p>You apply from the course page, write a short application, and wait for a decision. Coursera's <a href=\"https://www.coursera.support/s/article/learner-000001455\" rel=\"noopener\">help article</a> lists the steps: next to Financial aid available, click Learn more, continue to the application, then fill it out and submit it. The application asks about your educational background, career goals and financial circumstances, and it has a minimum word count of 150 words.</p><figure class=\"post-figure post-shot\"><img src=\"img/how-to-get-coursera-courses-free-shot1.webp\" alt=\"Coursera course page showing the Financial aid available, learn more link\" width=\"1364\" height=\"304\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of a Coursera course page, taken 17 December 2026. The financial aid link sits in the More questions box near the bottom of the page.</figcaption></figure><p>Coursera's <a href=\"https://www.coursera.support/s/article/learner-000001158?language=en_US\" rel=\"noopener\">troubleshooting article</a> says the review can take up to 16 days, and that you can submit a new application after a free trial or subscription has been cancelled. If you are approved, you can access all of the course content and earn the certificate.</p><ul><li><strong>Be specific.</strong> Name the course and say exactly how it fits your study or job plan.</li><li><strong>Be honest about money.</strong> Explain your situation plainly; you do not need to exaggerate.</li><li><strong>Plan for the wait.</strong> Use the free preview while you wait, so you are ready to move quickly when you are approved.</li></ul>"
+   "h2": "What is still free on Coursera?",
+   "html": "<p>Four routes still cost nothing, but the preview and the free courses do not include a certificate. This table compares them with financial aid, which now costs something:</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Route</th><th>What you pay</th><th>What you can study</th><th>Certificate</th></tr></thead><tbody><tr><td>Course preview</td><td>Nothing</td><td>First module of most courses</td><td>No</td></tr><tr><td>Community Impact courses</td><td>Nothing</td><td>A small set of full courses</td><td>Not included</td></tr><tr><td>Seven-day trial</td><td>Nothing if you cancel in time</td><td>Programs sold by subscription</td><td>Yes, if you finish in time</td></tr><tr><td>School, employer or library access</td><td>Nothing to you</td><td>Whatever your organization has licensed</td><td>Usually</td></tr><tr><td>Financial aid</td><td>A reduced price</td><td>One full course per application</td><td>Yes</td></tr></tbody></table></div><p>The old Audit button is not hidden. It has gone. Coursera's <a href=\"https://blog.coursera.org/introducing-courseras-new-course-preview-experience\" rel=\"noopener\">preview announcement</a> says the new model replaces auditing and opens the first module of nearly every course, including its videos and assessments. The same post describes free Community Impact courses on subjects such as mental health, refugee support and public health.</p><p>If a video or article tells you to look for an Audit link, it was made before this change.</p>"
   },
   {
    "id": "aid",
-   "h2": "How does Coursera financial aid work?",
-   "html": "<p>Financial aid is the main way to complete a course for free. Coursera's own announcement confirms that eligible learners can still apply to get full access to course content and certificates for free or at a reduced cost. The steps are simple:</p><ol><li>Open the page of a single course, not a whole Specialization or Professional Certificate. Aid is granted course by course.</li><li>Look for the financial aid link near the Enrol button. If there is none, that course does not offer aid.</li><li>Fill in the form: your education, income, and two short answers on why you need aid and how the course helps your goals.</li><li>Submit and wait for the decision. Coursera reviews applications before granting access, so apply early.</li><li>Once approved, finish the course within the deadline shown, then apply for the next course in the series.</li></ol><p>Write your answers yourself and be specific. Say what you study or do, why you cannot pay, and what you will do with the skill. Honest, concrete answers work better than copied templates, and copied answers can be rejected.</p>"
+   "h2": "Does Coursera financial aid still make a course free?",
+   "html": "<p>No. Coursera's <a href=\"https://www.coursera.support/s/article/learner-000001455\" rel=\"noopener\">financial aid page</a>, checked on 23 December 2026, says aid can lower the cost of a course but \"can't cover the full cost\". An approved application gives you a discount, and the size can depend on your answers and where you live.</p><p>This matters because a lot of advice online, including an earlier version of this guide, said aid could bring the price to zero. Coursera does not publish the discount levels, so treat any exact percentage you read as one person's experience.</p><p>These rules catch people out:</p><ul><li><strong>A free trial cancels your application.</strong> If you start a trial for a subscription while you wait, the application is canceled. Cancel the trial, let it end, then apply again.</li><li><strong>One application, one course.</strong> For a Specialization, you apply for the first course, finish it, then apply for the next one. Aid cannot be moved to a different course.</li><li><strong>You have 180 days.</strong> The clock starts when you are approved. If you run out of time, you can apply again.</li><li><strong>A denial is not final.</strong> Coursera emails the reason, and you can fix the problem and reapply.</li></ul>"
+  },
+  {
+   "id": "aid-steps",
+   "h2": "How do you apply for Coursera financial aid?",
+   "html": "<p>Apply on the website, from the page of one course, before you enroll. The option is not available in the mobile app.</p><ol><li>Open the course page and scroll to the FAQ. If aid is offered, it is listed under More questions.</li><li>Next to Financial aid available, choose Learn more, then Continue to application.</li><li>Describe your education, career goals and finances. The minimum is 150 words.</li><li>Submit, then wait up to 16 days. Do not start a subscription trial in that time.</li><li>If you are approved, check the reduced price in the email before you commit.</li></ol><figure class=\"post-figure post-shot\"><img src=\"img/how-to-get-coursera-courses-free-shot1.webp\" alt=\"Coursera course page showing the Financial aid available, learn more link\" width=\"1364\" height=\"304\" loading=\"lazy\" decoding=\"async\"><figcaption>Screenshot of a Coursera course page, taken 17 December 2026. The financial aid link sits in the More questions box near the bottom of the page.</figcaption></figure><p>Specific answers are easier to assess than general ones. Use this outline and replace every bracket with your own facts:</p><ul><li><strong>Education:</strong> I am studying [subject] at [school], and I have finished [related course or project].</li><li><strong>Goal:</strong> I want to use [skill from this course] to [apply for, build or pass something], by [month].</li><li><strong>Money:</strong> My income or allowance is [amount], and the course price is [share] of that. I can pay [amount].</li><li><strong>Plan:</strong> I will study [hours] a week and finish by [date].</li></ul><p>Coursera's <a href=\"https://www.coursera.support/s/article/learner-000001158?language=en_US\" rel=\"noopener\">troubleshooting page</a> also warns that sending several applications at once can hit an application limit, so start with the course you need most.</p>"
   },
   {
    "id": "trial",
    "h2": "What about the free trial and Coursera Plus?",
-   "html": "<p>Most paid programmes start with a seven-day free trial. If a course is short, you can sometimes finish it inside the trial and keep the certificate. You need a payment card to start, and you will be charged if you forget to cancel, so set a reminder on day five.</p><p>Coursera Plus is a subscription that covers most of the catalogue. It is not free, but if you plan to complete several certificates in a few months it costs less than paying for each one. Also check with your school, university or employer: many have a Coursera licence that gives students full access.</p>"
+   "html": "<p>If you have no school or employer access, a trial is the one route that can still end in a certificate for nothing, and only if you finish within seven days. Coursera's <a href=\"https://www.coursera.support/s/article/learner-000001269?language=en_US\" rel=\"noopener\">payment page</a> says a subscription starts with a free trial that you can cancel at any time, and that you are charged for the first month when it ends.</p><p>It suits a short course you have already previewed. A nine-course certificate will not fit in a week. Set a reminder for day five, and do not start a trial if you are waiting for a financial aid decision.</p><p>Before you pay for anything, ask your school, university, employer or library whether it has a Coursera license. That can cost you nothing and has no weekly deadline.</p>"
   },
   {
    "id": "alternatives",
@@ -43,22 +44,22 @@
   },
   {
    "id": "worth",
-   "h2": "Is a Coursera certificate worth the effort?",
-   "html": "<p>A Coursera certificate from a known name such as Google, IBM or a university shows that you finished structured training. It will not get you a job alone, but it helps a student CV, a university application or a career change when you pair it with a project.</p><p>My advice to students is to pick one course that matches a clear goal, apply for aid, and finish it before starting another. One completed certificate with a small project beats five half-finished courses. A simple weekly timetable helps: see <a href=\"blog-how-to-use-ai-to-make-a-study-plan\">how to use AI to make a study plan</a>.</p>"
+   "h2": "Should you pay for Coursera or use a free course?",
+   "html": "<p>Pay for Coursera only when you need that exact certificate. If you mainly want the skill, a free course does the same job.</p><ul><li><strong>A job advert or program names the certificate:</strong> apply for aid first, then compare the reduced price with a month of subscription.</li><li><strong>You want to learn Python, SQL or web development:</strong> use a free course and put the time into a project.</li><li><strong>You are not sure about the subject:</strong> take the free first module and decide after that.</li></ul><p>Speed changes the price on a subscription, so plan your weeks before you pay. See <a href=\"blog-how-to-use-ai-to-make-a-study-plan\">how to use AI to make a study plan</a>.</p>"
   }
  ],
  "faq": [
   {
    "q": "Can you still audit Coursera courses for free?",
-   "a": "Mostly no. Coursera replaced auditing with a preview that opens the first module of most courses. A small number of selected courses still give full access without a certificate."
+   "a": "No, not as you could before. Coursera replaced auditing with a preview of the first module of most courses. A small set of courses is still free in full, without a certificate."
   },
   {
-   "q": "Is Coursera financial aid really free?",
-   "a": "Yes, if approved. Financial aid gives full access to one course and its certificate for free or at a reduced cost. You apply separately for each course."
+   "q": "Does Coursera financial aid cover 100% of the cost?",
+   "a": "No. Coursera's help page says financial aid can lower the cost of a course but can't cover the full cost. The amount can depend on your application and location."
   },
   {
-   "q": "Do I need a credit card for Coursera financial aid?",
-   "a": "No. Financial aid is an application, not a trial, so you do not enter payment details. The seven-day free trial does need a card."
+   "q": "Can I start a free trial while I wait for financial aid?",
+   "a": "No. Coursera cancels a pending financial aid application if you start a free trial for a subscription. Wait for the decision, which can take up to 16 days."
   }
  ],
  "sources": [
@@ -77,6 +78,10 @@
   {
    "title": "Coursera Help: Solve problems with financial aid",
    "url": "https://www.coursera.support/s/article/learner-000001158?language=en_US"
+  },
+  {
+   "title": "Coursera Help: Pay for learning content",
+   "url": "https://www.coursera.support/s/article/learner-000001269?language=en_US"
   }
  ],
  "related": [
