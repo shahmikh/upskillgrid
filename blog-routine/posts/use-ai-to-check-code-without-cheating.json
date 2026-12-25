@@ -1,0 +1,112 @@
+{
+ "slug": "use-ai-to-check-code-without-cheating",
+ "category": "ai-tools",
+ "title": "How to Use AI to Check Your Code Without Cheating",
+ "h1": "How to Use AI to Check Your Code Without Cheating: A Student's Guide",
+ "description": "Use AI to check your code without breaking the rules: what JCQ, the IB, AP and CS50 allow, a prompt that finds bugs without fixing them, and how to credit it.",
+ "published": "2026-12-25",
+ "modified": "2026-12-25",
+ "read_min": 8,
+ "pin": 1,
+ "card_summary": "What exam boards and courses allow, a prompt that points to bugs without writing the fix, how to acknowledge AI help in coursework, and a bug to find yourself.",
+ "lead": "You can use AI to check your code without cheating if your course allows AI help, the AI explains problems instead of writing the fix, and you acknowledge the help where the rules ask you to. The line is crossed when code you submit was written by the AI, or when you use AI on a task whose rules ban it. Rules differ a lot: JCQ and the IB allow acknowledged AI use in coursework, AP CSP allows it as a learning aid, and CS50 bans third-party AI tools outright.",
+ "takeaways": [
+  "Checking your code with AI is allowed by some courses and banned by others, so read your task rules first.",
+  "JCQ permits AI in coursework only when it is acknowledged, with the tool name, date, prompts and output kept as evidence.",
+  "The IB does not ban AI but does not count AI-produced work as yours and requires credit in the text and bibliography.",
+  "Ask the AI to point to the problem and explain it, never to rewrite your code, and fix it yourself.",
+  "If you cannot explain every line you submit, the AI did too much of the work."
+ ],
+ "sections": [
+  {
+   "id": "cheating",
+   "h2": "Is it cheating to use AI to check your code?",
+   "html": "<p>It is not cheating when your course allows AI help and the code you hand in is still your own work. It is cheating when the task bans AI, when the AI writes code you submit as yours, or when you hide AI help that the rules say you must declare.</p><p>There is no single rule for every student. A GCSE or A Level student doing a programming project, an IB student writing an internal assessment, an AP student and a university student on an online course can each face different rules for the same tool. The safe order is: your teacher's or course's rules first, then your exam board's rules, then the habits below.</p><p>Keep one test in mind for every task: could you explain every line you submit, and rebuild it without the AI? If the answer is no, the AI did work that was meant to be yours.</p>"
+  },
+  {
+   "id": "rules",
+   "h2": "What do exam boards and courses actually allow?",
+   "html": "<p>Most boards allow some AI use with conditions, and a few courses ban it. The table summarizes the official pages we checked on 25 December 2026. Your school or teacher can set stricter rules than these, and those rules apply to you.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Body or course</th><th>Is AI use allowed?</th><th>What you must do</th></tr></thead><tbody><tr><th>JCQ (GCSE, A Level coursework in England, Wales and Northern Ireland)</th><td>Yes, if properly acknowledged and referenced</td><td>Name the tool and date, keep prompts and output as screenshots, explain how you used it. You get no credit for work that is not your own.</td></tr><tr><th>IB</th><td>Not banned</td><td>Credit AI in the body of the text and reference it in the bibliography. The IB does not treat AI-produced work as your own.</td></tr><tr><th>AP Computer Science Principles (2026-27)</th><td>Yes, as a supplementary resource</td><td>Review and understand any code co-written with AI and be ready to explain it in detail.</td></tr><tr><th>CS50 (example: CS50's Introduction to AI with Python)</th><td>Only CS50's own AI tools</td><td>Third-party tools that suggest answers or lines of code, such as ChatGPT or GitHub Copilot, are not allowed.</td></tr></tbody></table></div><p>The details come from the <a href=\"https://jcq.org.uk/exams-office/malpractice/artificial-intelligence\" rel=\"noopener\">JCQ guidance on AI use in assessments</a> (revised 20 November 2026), the <a href=\"https://ibo.org/news/news-about-the-ib/statement-from-the-ib-about-chatgpt-and-artificial-intelligence-in-assessment-and-education/\" rel=\"noopener\">IB statement on AI in assessment</a> (last updated 19 February 2026), the <a href=\"https://apcentral.collegeboard.org/exam-administration-ordering-scores/administering-exams/exam-policies/artificial-intelligence-tools\" rel=\"noopener\">College Board AI guidance for 2026-27</a> and the <a href=\"https://cs50.harvard.edu/ai/honesty/\" rel=\"noopener\">CS50 AI academic honesty policy</a>.</p><p>Two details catch students out. JCQ says citing only \"AI\" or \"ChatGPT\" is not enough, and failing to acknowledge AI use counts as malpractice even for small help such as spelling and grammar. CS50 allows its own AI tool for questions, but you still may not present its answers as your own.</p>"
+  },
+  {
+   "id": "line",
+   "h2": "Where is the line between checking code and getting it written?",
+   "html": "<p>Checking means the AI tells you what is wrong or why; writing means the AI hands you the code. Use this decision framework before you open any AI tool on a graded task.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>What you ask the AI</th><th>Practice work</th><th>Assessed work where AI is allowed</th><th>Task or course that bans AI</th></tr></thead><tbody><tr><td>Explain what an error message means</td><td>Fine</td><td>Usually fine, acknowledge it</td><td>Not allowed</td></tr><tr><td>Point to the line with a bug, without fixing it</td><td>Fine</td><td>Usually fine, acknowledge it</td><td>Not allowed</td></tr><tr><td>Suggest test cases you then run yourself</td><td>Fine</td><td>Check with your teacher, acknowledge it</td><td>Not allowed</td></tr><tr><td>Rewrite or fix your code</td><td>Fine if you study the change</td><td>No credit for that code, and risky</td><td>Not allowed</td></tr><tr><td>Write a function or a whole solution</td><td>Learn from it, then write your own</td><td>Not your own work</td><td>Not allowed</td></tr></tbody></table></div><p>This table is our own framework built from the rules above, not an official list. JCQ, for example, gives no list of approved uses for computer science, and only names \"generating, explaining and debugging computer code\" as things AI tools can do. When a row says \"check with your teacher\", that is a real step, not a formality.</p>"
+  },
+  {
+   "id": "prompt",
+   "h2": "How do you ask AI to check code without getting the answer?",
+   "html": "<p>Tell the AI exactly what it may not do. Most chatbots will rewrite your code by default, so the prompt has to forbid that and ask for hints in small steps.</p><p>A prompt you can copy:</p><pre><code>I am a student learning Python. Do not rewrite my code and do not give me corrected code.\nMy function should return the average of a list, but the result is wrong.\n1. Tell me which line the problem is on.\n2. Ask me one question that helps me see the problem.\nOnly explain the fix if I ask for it.\n\n[paste your code and the output you got]</code></pre><p>Then use a hint ladder. Ask for the next level only after you have tried the previous one for a few minutes:</p><ol><li><strong>Location:</strong> which line or block is wrong?</li><li><strong>Question:</strong> what should I check about that line?</li><li><strong>Concept:</strong> what idea am I missing, explained without my code?</li><li><strong>Fix:</strong> only as a last resort on practice work, then delete it and type your own version from memory.</li></ol><p>Tools built for learning make this easier. Our guide to <a href=\"blog-chatgpt-study-mode-guide\">ChatGPT study mode</a> covers a mode that asks questions instead of handing over answers. If you use GitHub Copilot, turning off inline suggestions during practice stops it writing code for you; our <a href=\"blog-github-copilot-free-for-students\">Copilot for students guide</a> covers what the free Student plan includes.</p>"
+  },
+  {
+   "id": "acknowledge",
+   "h2": "How do you acknowledge AI help in coursework?",
+   "html": "<p>Record the tool, the date, what you asked and what it said, then say how you used it. Do this as you work, not at the end, because rebuilding a record from memory is hard.</p><p>For JCQ coursework, the <a href=\"https://jcq.org.uk/exams-office/malpractice/artificial-intelligence\" rel=\"noopener\">JCQ guidance</a> gives acknowledgment examples in this format: tool name, where it was used, and date, such as \"GPT 5.5 (https://chatGPT.com) 01/07/2026\". It also asks you to keep your prompts and the AI output in a non-editable form such as a screenshot, and to keep your original version if the AI changed your work directly.</p><p>For the IB, the <a href=\"https://ibo.org/news/news-about-the-ib/statement-from-the-ib-about-chatgpt-and-artificial-intelligence-in-assessment-and-education/\" rel=\"noopener\">IB statement</a> asks for the AI to be credited in the body of the text and referenced in the bibliography, the same way you would treat any other source.</p><p>A simple log, kept in a document next to your project, covers both. One row per AI use:</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Date</th><th>Tool</th><th>What I asked</th><th>What I did with the answer</th></tr></thead><tbody><tr><td>Example: 14/01/2027</td><td>Example: tool name and site</td><td>Why does my loop skip the first item?</td><td>It pointed to the range() line; I changed the loop myself and retested</td></tr></tbody></table></div><p>The row is an example of the format, not a real record. Save the screenshot with the same date in its file name so you can match them later.</p>"
+  },
+  {
+   "id": "privacy",
+   "h2": "Should you paste your code into an AI tool at all?",
+   "html": "<p>Paste practice code freely, but think twice about code you do not own. Work code, a teacher's starter files or a group project may not be yours to share with an AI company.</p><p>This comes up on programming forums. In a <a href=\"https://forum.freecodecamp.org/t/should-junior-web-developer-not-use-chat-gpt-when-the-debug/691809.md\" rel=\"noopener\">freeCodeCamp forum thread</a>, a junior developer asked whether to use ChatGPT for debugging after a manager said no. Forum replies, not official advice, made two points that apply to students too: less experienced programmers may not spot when the AI is wrong, and some companies ban pasting code into chatbots because of intellectual property concerns. One reply suggested describing the error instead of sharing the code.</p><p>That suggestion works well for learning. Writing down what you expected, what happened and the exact error message often shows you the bug before the AI replies.</p>"
+  },
+  {
+   "id": "try",
+   "h2": "Can you find this bug before an AI does?",
+   "html": "<p>Try it yourself first. This function should return the average of a list, so <code>average([4, 8, 6])</code> should give 6.0. Find the bug without running the code or asking an AI.</p><pre><code>def average(nums):\n    total = 0\n    for i in range(1, len(nums)):\n        total += nums[i]\n    return total / len(nums)\n\nprint(average([4, 8, 6]))</code></pre><details><summary>Show the answer</summary><p>It prints 4.666666666666667 instead of 6.0. <code>range(1, len(nums))</code> starts at index 1, so the first item, 4, is never added: the total is 14, and 14 divided by 3 is about 4.67.</p><pre><code>def average(nums):\n    total = 0\n    for n in nums:\n        total += n\n    return total / len(nums)</code></pre><p>The fixed version prints 6.0. We ran both versions in Python 3.13 on 25 December 2026. A second question to ask yourself: what happens with an empty list? Both versions raise <code>ZeroDivisionError</code>, so decide what your program should do in that case.</p><p>If you needed a hint, the prompt above would have asked an AI for the line number only, and you would still have written the fix.</p></details>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is using ChatGPT to debug code cheating?",
+   "a": "It depends on your task rules. JCQ and the IB allow acknowledged AI use in coursework, while courses such as CS50 ban third-party AI tools. Even where it is allowed, you get no credit for code the AI wrote."
+  },
+  {
+   "q": "Can AI detectors tell if AI checked my code?",
+   "a": "Do not rely on detectors either way. JCQ says detection tools must be part of a wider approach, and teachers can ask you to explain your code. Being able to explain every line is the protection that matters."
+  },
+  {
+   "q": "Do I need to acknowledge AI if it only explained an error?",
+   "a": "Under JCQ rules, yes: failing to acknowledge AI use counts as malpractice even for small help such as spelling and grammar. If your course rules are unclear, acknowledge it anyway and ask your teacher."
+  }
+ ],
+ "sources": [
+  {
+   "title": "AI Use in Assessments: Your role in protecting the integrity of qualifications, JCQ",
+   "url": "https://jcq.org.uk/exams-office/malpractice/artificial-intelligence"
+  },
+  {
+   "title": "Statement from the IB about ChatGPT and artificial intelligence in assessment and education, IB",
+   "url": "https://ibo.org/news/news-about-the-ib/statement-from-the-ib-about-chatgpt-and-artificial-intelligence-in-assessment-and-education/"
+  },
+  {
+   "title": "Artificial Intelligence Tools: AI Guidance for the 2026-27 Academic Year, College Board",
+   "url": "https://apcentral.collegeboard.org/exam-administration-ordering-scores/administering-exams/exam-policies/artificial-intelligence-tools"
+  },
+  {
+   "title": "Academic Honesty, CS50's Introduction to AI with Python",
+   "url": "https://cs50.harvard.edu/ai/honesty/"
+  },
+  {
+   "title": "Should junior web developer not use ChatGPT when they debug?, freeCodeCamp Forum",
+   "url": "https://forum.freecodecamp.org/t/should-junior-web-developer-not-use-chat-gpt-when-the-debug/691809.md"
+  }
+ ],
+ "related": [
+  {
+   "href": "blog-do-ai-detectors-work",
+   "title": "Do AI detectors work?"
+  },
+  {
+   "href": "blog-chatgpt-study-mode-guide",
+   "title": "How to use ChatGPT study mode"
+  },
+  {
+   "href": "blog-github-copilot-free-for-students",
+   "title": "How students get GitHub Copilot free"
+  },
+  {
+   "href": "blog#ai-tools",
+   "title": "More AI tools guides"
+  }
+ ],
+ "tutor_tip": "Before you ask an AI anything, write one sentence saying what you expected the code to do and what it did instead. Half the time that sentence shows you the bug, and when it does not, it makes a much better prompt."
+}
