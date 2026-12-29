@@ -1,0 +1,116 @@
+{
+ "slug": "microsoft-copilot-free-vs-pro-for-students",
+ "category": "ai-tools",
+ "title": "Microsoft Copilot Free vs Pro for Students: What to Pick",
+ "h1": "Microsoft Copilot Free vs Copilot Pro for Students: What Replaced Pro and What to Pick",
+ "description": "Copilot Pro is no longer sold. Compare free Microsoft Copilot, Microsoft 365 Personal with the student discount, Premium and school Copilot Chat in one table.",
+ "published": "2026-12-29",
+ "modified": "2026-12-29",
+ "read_min": 7,
+ "pin": 1,
+ "card_summary": "Copilot Pro is gone. What free Copilot does, what the student deal on Microsoft 365 Personal adds, when Premium is worth it, and the free Copilot your school account may already include.",
+ "lead": "Microsoft no longer sells Copilot Pro, so the real choice for students is free Microsoft Copilot, Microsoft 365 Personal at the student discount, or Microsoft 365 Premium. Most students should start with free Copilot or the Copilot Chat in their school account, and pay only if they want Copilot inside Word, Excel and PowerPoint.",
+ "takeaways": [
+  "Copilot Pro is no longer sold; Microsoft 365 Premium at US$19.99 a month replaced it and includes everything Copilot Pro had.",
+  "Free Microsoft Copilot covers chat, web answers and some image creation, but Microsoft publishes no fixed daily prompt limit.",
+  "University and college students can get Microsoft 365 Personal at 50% off, which adds Copilot in Word, Excel, PowerPoint, OneNote and Outlook.",
+  "If your school uses Microsoft 365 Education, you may already have Copilot Chat and the Study and Learn agent at no extra cost, from age 13.",
+  "Premium is only worth it if you need the Researcher and Analyst agents or regularly hit the Personal plan's usage limits."
+ ],
+ "sections": [
+  {
+   "id": "pro-gone",
+   "h2": "Can you still buy Copilot Pro?",
+   "html": "<p>No. Microsoft stopped selling Copilot Pro when it launched Microsoft 365 Premium, so a student searching for Copilot Pro today will not find a sign-up page for it.</p><p>The <a href=\"https://microsoft.com/microsoft-365/blog/2025-10-01/meet-microsoft-365-premium-your-ai-and-productivity-powerhouse\" rel=\"noopener\">Microsoft 365 Premium announcement</a> says plainly: \"we'll no longer sell Copilot Pro.\" It describes Premium as combining everything in Microsoft 365 Family and Copilot Pro for US$19.99 a month, and says existing Copilot Pro subscribers can switch to Premium.</p><p>That leaves three routes for a student who wants Microsoft's AI: the free Copilot app, a Microsoft 365 subscription that has Copilot built in, or the Copilot Chat that comes with many school accounts. The rest of this guide compares them.</p>"
+  },
+  {
+   "id": "compare",
+   "h2": "How do the Copilot options compare for students?",
+   "html": "<p>Free Copilot is enough for chat and quick research; a paid Microsoft 365 plan adds Copilot inside the Office apps and higher usage. The table uses US prices from the <a href=\"https://www.microsoft.com/copilot/pricing/individuals\" rel=\"noopener\">Microsoft Copilot pricing page for individuals</a>, checked on 29 December 2026. Prices differ by country, and Microsoft often runs a cheaper first month or year.</p><div class=\"table-wrap\"><table class=\"post-table\"><thead><tr><th>Option</th><th>US price</th><th>Copilot in Word, Excel, PowerPoint</th><th>Usage</th><th>Best for</th></tr></thead><tbody><tr><th>Free Microsoft Copilot</th><td>US$0</td><td>No</td><td>Limited, \"subject to available capacity and limits\"</td><td>Chat, explanations, web answers</td></tr><tr><th>School account Copilot Chat (Microsoft 365 Education)</th><td>No extra cost if your school has it</td><td>No (chat only)</td><td>Set by your school</td><td>Students whose school already uses Microsoft 365</td></tr><tr><th>Microsoft 365 Personal</th><td>US$9.99 a month or US$99.99 a year; students 50% off</td><td>Yes, for the subscription owner</td><td>Higher than free</td><td>Writing and spreadsheets with AI help</td></tr><tr><th>Microsoft 365 Premium</th><td>US$19.99 a month or US$199.99 a year</td><td>Yes, for the subscription owner</td><td>Extensive, plus limited agent use</td><td>Heavy users who want Researcher and Analyst</td></tr></tbody></table></div><p>The pricing page also lists Microsoft 365 Family at US$12.99 a month, but its footnote says Copilot is for the subscription owner only, so sharing a family plan does not give each student Copilot in the Office apps. A new Microsoft 365 Pro plan at US$99.99 a month sits above Premium, which is far more than a student needs.</p><p>One detail to check at checkout: the same pricing page lists Personal with \"desktop apps with Microsoft Copilot\" but also labels Word, Excel and PowerPoint \"web and mobile only\" in its app list. Microsoft's support article on <a href=\"https://support.microsoft.com/Microsoft-365-Copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365\" rel=\"noopener\">free Copilot versus Copilot in Microsoft 365</a> (updated November 2026) says owners of Personal, Family and Premium have Copilot in the desktop apps, so we treat that as the current rule.</p>"
+  },
+  {
+   "id": "free",
+   "h2": "What does free Microsoft Copilot let students do?",
+   "html": "<p>Free Copilot lets you chat with the AI, get answers based on web search and summarize web pages, with no subscription. It does not put Copilot inside Word, Excel or PowerPoint.</p><p>The <a href=\"https://support.microsoft.com/Microsoft-365-Copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365\" rel=\"noopener\">Microsoft support article</a> says signing in is optional, but signing in with a personal account gives you chat history. For revision, that history matters: you can come back to an explanation the night before a test.</p><p>The question most comparison pages skip is how much free use you get. Microsoft does not give a number. On Microsoft Q&amp;A, a forum where a user asked in October 2026 how limited free Copilot on Windows 11 is, a Microsoft External Staff moderator replied that <a href=\"https://learn.microsoft.com/answers/a/13019702\" rel=\"noopener\">Microsoft does not currently publish one fixed number of free prompts per day</a>, and that after heavier use access may be restricted for a while rather than switched off. That is a forum answer, not a published limit, but it matches the pricing page's own wording that the free version is subject to capacity and limits.</p><p>The same thread answers a second common worry: installing or updating the Copilot app on Windows 11 does not start a paid subscription.</p>"
+  },
+  {
+   "id": "student-deal",
+   "h2": "What does the student discount on Microsoft 365 Personal include?",
+   "html": "<p>Enrolled university and college students can get Microsoft 365 Personal at 50% off, and it includes Copilot in the Office apps. School-age students are not covered by this offer.</p><p>The <a href=\"https://microsoft.com/en-us/microsoft-copilot/for-individuals/ai-for-students\" rel=\"noopener\">Microsoft student offer page</a> says full-time and part-time students at accredited institutions are eligible, that you must verify your student status, and that you need a personal Microsoft account, not a school EDU account. After the first month you keep paying the discounted price while you stay eligible, and the price rises to the full monthly price if you are no longer a student.</p><p>The page did not show the discounted figure in text when we checked, so confirm the exact price on the checkout screen. Personal also includes 1 TB of cloud storage, which is useful for coursework backups whatever you think of the AI.</p><p>Copilot in Excel needs a file saved to OneDrive with AutoSave on, according to the footnotes on Microsoft's <a href=\"https://www.microsoft.com/en-GB/microsoft-365/college-student-pricing\" rel=\"noopener\">UK student pricing page</a>. If Copilot in Excel looks greyed out, that is the first thing to check.</p>"
+  },
+  {
+   "id": "school",
+   "h2": "Does your school account already include Copilot?",
+   "html": "<p>Possibly, at no extra cost. Students aged 13 and over on Microsoft 365 Education A1, A3 or A5 licenses can use Microsoft 365 Copilot Chat, including a learning agent called Study and Learn.</p><p>A Microsoft Education Blog post on <a href=\"https://techcommunity.microsoft.com/blog/educationblog/lock-copilot-chat-to-study-and-learn-for-students/4576011\" rel=\"noopener\">locking Copilot Chat to Study and Learn</a> (published 23 November 2026, updated 16 December 2026) says Study and Learn \"asks before it tells\" and coaches students instead of handing over finished work. Students under 13 cannot use Copilot Chat, and for students aged 13 to 17 in schools, an admin has to turn it on first.</p><p>School admins can also lock students to Study and Learn so other Copilot Chat modes are blocked. That setting is on by default for K-12 schools and off by default for universities, so two students with the same license can see different Copilot screens.</p><p>To check, sign in at your school's Microsoft 365 portal and look for Copilot. If it is not there, ask your IT team rather than buying a plan you may not need. Whatever tool you use, follow your school's rules on AI in assessed work; our guide to <a href=\"blog-use-ai-to-check-code-without-cheating\">using AI without cheating</a> covers what exam boards allow.</p>"
+  },
+  {
+   "id": "premium",
+   "h2": "When is Microsoft 365 Premium worth it for a student?",
+   "html": "<p>Rarely. Premium makes sense only if you use Copilot every day, hit the Personal plan's limits often, or need the Researcher and Analyst agents for long research projects.</p><p>According to the <a href=\"https://microsoft.com/microsoft-365/blog/2025-10-01/meet-microsoft-365-premium-your-ai-and-productivity-powerhouse\" rel=\"noopener\">Premium announcement</a>, Premium adds the Researcher and Analyst agents, early access to features such as Agent Mode, and higher usage limits on select Copilot features. The <a href=\"https://www.microsoft.com/copilot/pricing/individuals\" rel=\"noopener\">pricing page</a> adds that Premium and Pro subscribers in the US can buy Copilot Credits for extra usage, and that when you reach a limit, the feature may be unavailable until your allowance resets.</p><p>Our opinion: for a student, the jump from Personal at the student price to Premium at full price is hard to justify. Premium has no student discount on the offer page we checked. If you need a second opinion on a long essay or project, free plans from other tools may cover it; our <a href=\"blog-chatgpt-vs-gemini-vs-claude-free-plans\">ChatGPT vs Gemini vs Claude free plans</a> comparison shows what each gives without paying.</p>"
+  },
+  {
+   "id": "try",
+   "h2": "Which Copilot option fits each of these students?",
+   "html": "<p>Test the decision yourself. Pick the cheapest option that meets each student's needs, using the table above.</p><ol><li>A 15-year-old IGCSE student whose school uses Microsoft 365 Education wants help understanding binary and logic gates.</li><li>A first-year university student wants Copilot to summarize long Word documents and suggest Excel formulas for a lab report.</li><li>An adult learner, not enrolled anywhere, wants to ask a few questions a week about Python errors.</li></ol><details><summary>Show the answers</summary><ol><li><strong>School account Copilot Chat</strong>, if the school admin has turned it on for students aged 13 to 17. Study and Learn suits concept questions. If it is off, free Copilot works for explanations.</li><li><strong>Microsoft 365 Personal with the student discount.</strong> Summarizing in Word and help in Excel need Copilot inside the apps, which free Copilot does not offer. Premium is not needed for this.</li><li><strong>Free Microsoft Copilot.</strong> A few questions a week is light use, and the student discount does not apply to someone who is not enrolled.</li></ol></details>"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is Copilot Pro free for students?",
+   "a": "No. Copilot Pro is no longer sold at all. Enrolled university and college students can get Microsoft 365 Personal, which includes Copilot in the Office apps, at 50% off instead."
+  },
+  {
+   "q": "Is free Microsoft Copilot good enough for homework help?",
+   "a": "For explanations, practice questions and quick research, usually yes. It does not work inside Word or Excel, and Microsoft publishes no fixed daily limit, so heavy use may be paused until your allowance recovers."
+  },
+  {
+   "q": "Can I use Copilot with my school email?",
+   "a": "If your school has Microsoft 365 Education and allows it, you can use Copilot Chat with your school account from age 13. The student discount on Microsoft 365 Personal is different: it needs a personal Microsoft account, not an EDU account."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Meet Microsoft 365 Premium: your AI and productivity powerhouse, Microsoft 365 Blog",
+   "url": "https://microsoft.com/microsoft-365/blog/2025-10-01/meet-microsoft-365-premium-your-ai-and-productivity-powerhouse"
+  },
+  {
+   "title": "Microsoft Copilot pricing for individuals, Microsoft",
+   "url": "https://www.microsoft.com/copilot/pricing/individuals"
+  },
+  {
+   "title": "What's the difference between Microsoft Copilot (free) and Copilot in Microsoft 365?, Microsoft Support",
+   "url": "https://support.microsoft.com/Microsoft-365-Copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365"
+  },
+  {
+   "title": "AI for students: Microsoft 365 Personal student offer, Microsoft",
+   "url": "https://microsoft.com/en-us/microsoft-copilot/for-individuals/ai-for-students"
+  },
+  {
+   "title": "Lock Copilot Chat to Study and Learn for students, Microsoft Education Blog",
+   "url": "https://techcommunity.microsoft.com/blog/educationblog/lock-copilot-chat-to-study-and-learn-for-students/4576011"
+  },
+  {
+   "title": "How limited is the free version of Copilot for Windows 11?, Microsoft Q&A forum",
+   "url": "https://learn.microsoft.com/answers/a/13019702"
+  }
+ ],
+ "related": [
+  {
+   "href": "blog-best-free-ai-tools-for-students",
+   "title": "Best free AI tools for students"
+  },
+  {
+   "href": "blog-chatgpt-vs-gemini-vs-claude-free-plans",
+   "title": "ChatGPT vs Gemini vs Claude free plans"
+  },
+  {
+   "href": "blog-github-copilot-free-for-students",
+   "title": "How students get GitHub Copilot free"
+  },
+  {
+   "href": "blog#ai-tools",
+   "title": "More AI tools guides"
+  }
+ ],
+ "tutor_tip": "Before paying for any AI plan, use the free version for two normal school weeks and note each time it actually stopped you. If it never did, the subscription is buying convenience, not learning."
+}
