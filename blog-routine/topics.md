@@ -2,12 +2,12 @@
 
 ## Backlog (AI tools, how-tos, free courses, career skills)
 - Which Google certification courses are actually free (free-courses) [Search Console demand] [passed over 2026-11-24: overlaps free-google-courses-with-certificates; consider refreshing that post for this query instead]
-- How to revise for A Level Computer Science Paper 1 (how-to)
 - Free Java courses with certificates (free-courses)
 - Free Linux courses with certificates: Linux Foundation, Cisco and more (free-courses)
 - Is the Google Data Analytics Certificate worth it in 2027 (career-skills)
 
 ## Published
+- 2027-01-01 how-to-revise-a-level-computer-science-paper-1 (how-to) [linked from anki-spaced-repetition-computer-science; covers AQA 7517, OCR H446/01 and Cambridge 9618 Paper 1; June 2027 dates from AQA and OCR timetables; section timings from AQA June 2023 paper; re-check specs each September]
 - 2026-12-29 microsoft-copilot-free-vs-pro-for-students (ai-tools) [linked from best-free-ai-tools-for-students; Copilot Pro no longer sold (Premium replaced it Oct 2025); Microsoft 365 pricing page lists Personal apps as both desktop and web/mobile only; student discounted price not shown in page text; re-check prices quarterly]
 - 2026-12-25 use-ai-to-check-code-without-cheating (ai-tools) [linked from github-copilot-free-for-students; JCQ guidance revised 20 Nov 2026, College Board AI guidance is for 2026-27, re-check each September]
 - 2026-12-22 google-cybersecurity-certificate-vs-security-plus (career-skills) [linked from free-cybersecurity-courses-with-certificates; Google grad Security+ discount amount not published; Security+ US$439 via StationX, re-check quarterly]
